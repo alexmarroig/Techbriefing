@@ -1,145 +1,209 @@
 import { getCollection } from 'astro:content';
 import { client } from '../sanity/lib/client';
-import { archiveQuery, allArticlesQuery } from '../sanity/lib/queries';
-import { resolveArticleImage } from './articleImage';
+import { allArticlesQuery } from '../sanity/lib/queries';
+import { resolveArticleImage, isUsableImageUrl } from './articleImage';
 
-type ArticleRecord = {
+export type MergedArticle = {
+  _id?: string;
   slug: string;
   href: string;
+  url: string;
   title: string;
-  description?: string;
-  category?: string;
-  author?: string;
-  date?: string | Date;
-  readTime?: string;
-  featured?: boolean;
-  image?: string;
-  tags?: string[];
+  description: string;
+  category: string;
+  author: string;
+  date: string;
+  readTime: string;
+  featured: boolean;
+  image: string;
+  tags: string[];
+  faq?: Array<{ question: string; answer: string }>;
+  discussionPrompts?: string[];
   sourceUrl?: string;
   sourceName?: string;
-  editorialScore?: number;
-  canonicalKeyword?: string;
   editorialType?: string;
-  discussionPrompts?: string[];
-  type?: string;
+  source: 'local' | 'sanity';
 };
 
-function normalizeLocalArticle(entry: Awaited<ReturnType<typeof getCollection<'articles'>>>[number]): ArticleRecord {
+function toIsoDate(value: unknown) {
+  const date = value ? new Date(value as string | Date) : new Date();
+  return Number.isNaN(date.valueOf()) ? new Date().toISOString() : date.toISOString();
+}
+
+function normalizeLocalArticle(entry: any): MergedArticle {
   const slug = entry.id;
+  const data = entry.data || {};
+  const href = `/artigos/${slug}/`;
   return {
+    _id: `local-${slug}`,
     slug,
-    href: `/artigos/${slug}`,
-    title: entry.data.title,
-    description: entry.data.description,
-    category: entry.data.category,
-    author: entry.data.author,
-    date: entry.data.date,
-    readTime: entry.data.readTime,
-    featured: entry.data.featured,
+    href,
+    url: href,
+    title: data.title,
+    description: data.description,
+    category: data.category || 'IA Aplicada',
+    author: data.author || 'Equipe Tech Briefing',
+    date: toIsoDate(data.date),
+    readTime: data.readTime || '6 min',
+    featured: Boolean(data.featured),
     image: resolveArticleImage({
       slug,
-      image: entry.data.image,
-      title: entry.data.title,
-      category: entry.data.category,
+      image: data.image,
+      title: data.title,
+      category: data.category,
     }),
-    tags: entry.data.tags,
-    sourceUrl: entry.data.sourceUrl,
-    sourceName: entry.data.sourceName,
-    editorialScore: entry.data.editorialScore,
-    canonicalKeyword: entry.data.canonicalKeyword,
-    editorialType: entry.data.editorialType,
-    discussionPrompts: entry.data.discussionPrompts,
-    type: 'article',
+    tags: Array.isArray(data.tags) ? data.tags : [],
+    faq: Array.isArray(data.faq) ? data.faq : [],
+    discussionPrompts: Array.isArray(data.discussionPrompts) ? data.discussionPrompts : [],
+    sourceUrl: data.sourceUrl,
+    sourceName: data.sourceName,
+    editorialType: data.editorialType,
+    source: 'local',
   };
 }
 
-function normalizeSanityArticle(entry: Record<string, unknown>): ArticleRecord {
-  const slug = String(entry.slug || '');
+function normalizeSanityArticle(entry: any, existing?: MergedArticle): MergedArticle {
+  const slug = String(entry.slug || '').trim();
+  const href = `/artigos/${slug}/`;
+  const title = entry.title || existing?.title || '';
+  const category = entry.category || existing?.category || 'IA Aplicada';
+
+  // Prefer usable local curated image or usable Sanity image without losing valid assets to null duplicates
+  const candidateImage =
+    (existing?.source === 'local' && isUsableImageUrl(existing.image) ? existing.image : null) ||
+    (isUsableImageUrl(entry.image) ? entry.image : null) ||
+    (existing && isUsableImageUrl(existing.image) ? existing.image : null);
+
   return {
+    _id: entry._id || existing?._id || `sanity-${slug}`,
     slug,
-    href: `/artigos/${slug}`,
-    title: String(entry.title || ''),
-    description: String(entry.description || ''),
-    category: String(entry.category || ''),
-    author: String(entry.author || ''),
-    date: entry.date as string | Date | undefined,
-    readTime: String(entry.readTime || ''),
-    featured: Boolean(entry.featured),
+    href,
+    url: href,
+    title,
+    description: entry.description || existing?.description || '',
+    category,
+    author: entry.author || existing?.author || 'Equipe Tech Briefing',
+    date: toIsoDate(entry.date || existing?.date),
+    readTime: entry.readTime || existing?.readTime || '6 min',
+    featured: Boolean(entry.featured ?? existing?.featured),
     image: resolveArticleImage({
       slug,
-      image: entry.image,
-      title: String(entry.title || ''),
-      category: String(entry.category || ''),
+      image: candidateImage,
+      title,
+      category,
     }),
-    tags: Array.isArray(entry.tags) ? entry.tags.map(String) : [],
-    sourceUrl: String(entry.sourceUrl || ''),
-    sourceName: String(entry.sourceName || ''),
-    editorialScore: typeof entry.editorialScore === 'number' ? entry.editorialScore : undefined,
-    canonicalKeyword: String(entry.canonicalKeyword || ''),
-    editorialType: String(entry.editorialType || ''),
-    discussionPrompts: Array.isArray(entry.discussionPrompts) ? entry.discussionPrompts.map(String) : [],
-    type: String(entry._type || 'article'),
+    tags: Array.isArray(entry.tags) && entry.tags.length > 0 ? entry.tags : (existing?.tags || []),
+    faq: Array.isArray(entry.faq) && entry.faq.length > 0 ? entry.faq : (existing?.faq || []),
+    discussionPrompts:
+      Array.isArray(entry.discussionPrompts) && entry.discussionPrompts.length > 0
+        ? entry.discussionPrompts
+        : (existing?.discussionPrompts || []),
+    source: 'sanity',
   };
 }
 
-export async function getMergedArticles(): Promise<ArticleRecord[]> {
-  const [sanityArticles, localArticles] = await Promise.all([
-    client.fetch(allArticlesQuery),
+export async function getMergedArticles(): Promise<MergedArticle[]> {
+  const [localArticles, sanityArticles] = await Promise.all([
     getCollection('articles'),
+    client.fetch(allArticlesQuery).catch(() => []),
   ]);
 
-  const bySlug = new Map<string, ArticleRecord>();
+  const bySlug = new Map<string, MergedArticle>();
 
   for (const entry of localArticles) {
+    if (entry.data?.editorialType === 'automated-news-analysis') continue;
     bySlug.set(entry.id, normalizeLocalArticle(entry));
   }
 
-  for (const entry of sanityArticles) {
-    bySlug.set(String(entry.slug), normalizeSanityArticle(entry));
+  for (const entry of sanityArticles || []) {
+    if (!entry?.slug) continue;
+    const slug = String(entry.slug).trim();
+    const existing = bySlug.get(slug);
+    bySlug.set(slug, normalizeSanityArticle(entry, existing));
   }
 
   return [...bySlug.values()].sort(
-    (a, b) => new Date(b.date || 0).valueOf() - new Date(a.date || 0).valueOf(),
+    (a, b) => new Date(b.date).valueOf() - new Date(a.date).valueOf()
   );
 }
 
-export async function getMergedArchiveItems(): Promise<ArticleRecord[]> {
-  const [sanityItems, localArticles] = await Promise.all([
-    client.fetch(archiveQuery),
-    getCollection('articles'),
+export async function getMergedArchiveItems() {
+  const [articles, localComparativos, sanityComparativos] = await Promise.all([
+    getMergedArticles(),
+    getCollection('comparativos').catch(() => []),
+    client.fetch(`
+      *[_type == "comparativo"] | order(date desc) {
+        _id,
+        title,
+        "slug": slug.current,
+        description,
+        category,
+        author,
+        date,
+        readTime,
+        featured,
+        "image": image.asset->url,
+        tools
+      }
+    `).catch(() => []),
   ]);
 
-  const bySlug = new Map<string, ArticleRecord>();
+  const compBySlug = new Map<string, any>();
 
-  for (const entry of localArticles) {
-    bySlug.set(entry.id, normalizeLocalArticle(entry));
-  }
-
-  for (const entry of sanityItems) {
-    const slug = String(entry.slug || '');
-    const href = entry._type === 'comparativo' ? `/comparativos/${slug}` : `/artigos/${slug}`;
-    bySlug.set(`${entry._type}:${slug}`, {
+  for (const entry of localComparativos) {
+    const slug = entry.id.replace(/\.md$/i, '');
+    const data = entry.data || {};
+    compBySlug.set(slug, {
+      _id: `comp-local-${slug}`,
       slug,
-      href,
-      title: String(entry.title || ''),
-      description: String(entry.description || ''),
-      category: String(entry.category || ''),
-      author: String(entry.author || ''),
-      date: entry.date as string | Date | undefined,
-      readTime: String(entry.readTime || ''),
-      featured: Boolean(entry.featured),
+      title: data.title,
+      description: data.description,
+      category: 'Comparativo',
+      author: data.author || 'Equipe Tech Briefing',
+      date: toIsoDate(data.date),
+      readTime: data.readTime || '8 min',
+      featured: Boolean(data.featured),
       image: resolveArticleImage({
         slug,
-        image: entry.image,
-        title: String(entry.title || ''),
-        category: String(entry.category || ''),
+        image: data.image,
+        title: data.title,
+        category: 'Comparativo',
       }),
-      tags: Array.isArray(entry.tags) ? entry.tags.map(String) : [],
-      type: String(entry._type || 'article'),
+      tags: Array.isArray(data.tools) ? data.tools : [],
+      url: `/comparativos/${slug}/`,
     });
   }
 
-  return [...bySlug.values()].sort(
-    (a, b) => new Date(b.date || 0).valueOf() - new Date(a.date || 0).valueOf(),
-  );
+  for (const entry of sanityComparativos || []) {
+    if (!entry?.slug) continue;
+    const slug = String(entry.slug).trim();
+    const existing = compBySlug.get(slug);
+    compBySlug.set(slug, {
+      _id: entry._id || existing?._id || `comp-${slug}`,
+      slug,
+      title: entry.title || existing?.title,
+      description: entry.description || existing?.description,
+      category: 'Comparativo',
+      author: entry.author || existing?.author || 'Equipe Tech Briefing',
+      date: toIsoDate(entry.date || existing?.date),
+      readTime: entry.readTime || existing?.readTime || '8 min',
+      featured: Boolean(entry.featured ?? existing?.featured),
+      image: resolveArticleImage({
+        slug,
+        image: isUsableImageUrl(entry.image) ? entry.image : existing?.image,
+        title: entry.title || existing?.title,
+        category: 'Comparativo',
+      }),
+      tags: Array.isArray(entry.tools) ? entry.tools : (existing?.tags || []),
+      url: `/comparativos/${slug}/`,
+    });
+  }
+
+  return [
+    ...articles.map((entry) => ({
+      ...entry,
+      url: `/artigos/${entry.slug}/`,
+    })),
+    ...compBySlug.values(),
+  ].sort((a, b) => new Date(b.date).valueOf() - new Date(a.date).valueOf());
 }

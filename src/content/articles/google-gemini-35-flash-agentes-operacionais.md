@@ -1,12 +1,16 @@
-﻿---
-title: "Google aposta em agentes, não em chatbots: o que muda para negócios"
-description: "O Gemini 3.5 Flash reforça uma virada importante: IA deixa de ser apenas conversa e passa a executar tarefas, pesquisar, programar e operar fluxos reais."
-category: "Agentes de IA"
-author: "Mariana Costa"
-date: 2026-05-19
-readTime: "8 min"
+---
+title: 'Google aposta em agentes, não em chatbots: o que muda para negócios'
+description: >-
+  O Gemini 3.5 Flash reforça uma virada importante: IA deixa de ser apenas
+  conversa e passa a executar tarefas, pesquisar, programar e operar fluxos
+  reais.
+category: Agentes de IA
+author: Mariana Costa
+date: 2026-05-19T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/google-gemini-35-flash-agentes-operacionais.svg"
+image: >-
+  https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200
 tags:
   - Google
   - Gemini

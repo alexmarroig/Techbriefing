@@ -1,12 +1,17 @@
 ---
-title: "Agent 365 mostra o novo problema das empresas: governar agentes como se fossem usuários"
-description: "Com agentes circulando por documentos, dados e sistemas, governança, identidade e auditoria deixam de ser detalhe técnico."
-category: "Governança"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+title: >-
+  Agent 365 mostra o novo problema das empresas: governar agentes como se fossem
+  usuários
+description: >-
+  Com agentes circulando por documentos, dados e sistemas, governança,
+  identidade e auditoria deixam de ser detalhe técnico.
+category: Governança
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: true
-image: "/images/news/microsoft-agent-365-governanca-agentes.svg"
+image: >-
+  https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1200
 tags:
   - Microsoft Agent 365
   - Governança

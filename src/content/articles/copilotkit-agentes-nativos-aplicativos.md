@@ -1,12 +1,15 @@
-﻿---
-title: "CopilotKit: US$ 27M para agentes dentro de apps"
-description: "A tese da startup é simples: agentes não podem viver só em caixas de texto, precisam atuar dentro da interface real do produto."
-category: "Desenvolvimento"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: 'CopilotKit: US$ 27M para agentes dentro de apps'
+description: >-
+  A tese da startup é simples: agentes não podem viver só em caixas de texto,
+  precisam atuar dentro da interface real do produto.
+category: Desenvolvimento
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/copilotkit-agentes-nativos-aplicativos.svg"
+image: >-
+  https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1200
 tags:
   - CopilotKit
   - Agentes

@@ -1,12 +1,15 @@
 ---
-title: "Como integrar inteligência artificial no seu negócio: roteiro prático"
-description: "Guia completo para integrar IA no seu negócio de forma estratégica: diagnóstico, planejamento, implementação e gestão de mudança. Do zero ao primeiro resultado."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-04-12
-readTime: "10 min"
+title: 'Como integrar inteligência artificial no seu negócio: roteiro prático'
+description: >-
+  Guia completo para integrar IA no seu negócio de forma estratégica:
+  diagnóstico, planejamento, implementação e gestão de mudança. Do zero ao
+  primeiro resultado.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-04-12T00:00:00.000Z
+readTime: 10 min
 featured: true
-image: "/images/news/como-integrar-ia-no-negocio.svg"
+image: /images/article-api-dev.png
 tags:
   - IA Prática
   - Negócios

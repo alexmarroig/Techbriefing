@@ -1,12 +1,15 @@
 ---
-title: "12 movimentos de IA para acompanhar"
-description: "Uma curadoria em portugues com as notecias de tecnologia mais relevantes do dia, traduzidas em impacto pretico, oportunidade e preximo passo."
-category: "Tech News"
-author: "Lucas Andrade"
-date: 2026-05-14
-readTime: "14 min"
+title: 12 movimentos de IA para acompanhar
+description: >-
+  Uma curadoria em portugues com as notecias de tecnologia mais relevantes do
+  dia, traduzidas em impacto pretico, oportunidade e preximo passo.
+category: Tech News
+author: Lucas Andrade
+date: 2026-05-14T00:00:00.000Z
+readTime: 14 min
 featured: true
-image: "/images/radar/radar-tech-2026-05-14.svg"
+image: >-
+  https://images.unsplash.com/photo-1531297172864-742c65f84b65?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes de IA
   - VentureBeat AI

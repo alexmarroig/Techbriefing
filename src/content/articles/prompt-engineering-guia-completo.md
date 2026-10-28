@@ -1,12 +1,14 @@
 ---
-title: "Prompt engineering: guia completo para resultados melhores com IA"
-description: "Aprenda prompt engineering do básico ao avançado: técnicas, padrões e exemplos práticos para obter respostas muito melhores de qualquer modelo de linguagem."
-category: "IA Prática"
-author: "Mariana Costa"
-date: 2026-04-23
-readTime: "12 min"
+title: 'Prompt engineering: guia completo para resultados melhores com IA'
+description: >-
+  Aprenda prompt engineering do básico ao avançado: técnicas, padrões e exemplos
+  práticos para obter respostas muito melhores de qualquer modelo de linguagem.
+category: IA Prática
+author: Mariana Costa
+date: 2026-04-23T00:00:00.000Z
+readTime: 12 min
 featured: true
-image: "/images/news/prompt-engineering-guia-completo.svg"
+image: /images/article-prompt-engineering.png
 tags:
   - Prompt Engineering
   - IA Prática

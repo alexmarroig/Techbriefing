@@ -1,18 +1,30 @@
 ---
-title: "n8n vs Make: Automação Open Source vs SaaS Visual"
-description: "Descubra se o n8n vale o esforço de hospedagem própria ou se a interface visual perfeita do Make vence a batalha das automações de IA."
-author: "Thiago Mendes"
-date: 2026-05-23
-readTime: "6 min"
+title: 'n8n vs Make: Automação Open Source vs SaaS Visual'
+description: >-
+  Descubra se o n8n vale o esforço de hospedagem própria ou se a interface
+  visual perfeita do Make vence a batalha das automações de IA.
+author: Thiago Mendes
+date: 2026-05-23T00:00:00.000Z
+readTime: 6 min
 featured: true
-tools: ["n8n", "Make"]
+tools:
+  - n8n
+  - Make
 faq:
-  - question: "Qual é mais barato entre n8n e Make?"
-    answer: "Os custos variam com o nível de uso. Acesse a seção de 'Preço' acima para o detalhamento dos planos atualizados."
-  - question: "n8n é melhor para iniciantes?"
-    answer: "A curva de aprendizado depende muito da sua bagagem técnica. Detalhamos essa resposta na seção 'Facilidade de uso' deste artigo."
-  - question: "Posso integrar essas ferramentas via API?"
-    answer: "Sim, ambas possuem endpoints robustos, embora os limites de rate e autenticação difiram."
+  - question: Qual é mais barato entre n8n e Make?
+    answer: >-
+      Os custos variam com o nível de uso. Acesse a seção de 'Preço' acima para
+      o detalhamento dos planos atualizados.
+  - question: n8n é melhor para iniciantes?
+    answer: >-
+      A curva de aprendizado depende muito da sua bagagem técnica. Detalhamos
+      essa resposta na seção 'Facilidade de uso' deste artigo.
+  - question: Posso integrar essas ferramentas via API?
+    answer: >-
+      Sim, ambas possuem endpoints robustos, embora os limites de rate e
+      autenticação difiram.
+image: /images/article-n8n-vs-make.png
+category: Comparativo
 ---
 
 ## Resumo rápido

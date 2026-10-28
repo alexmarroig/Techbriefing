@@ -83,7 +83,6 @@ const seoDescription = "A maior galeria de memes de TI, programação, inteligê
             <div class="meme-card">
               <div class="meme-img-wrap">
                 <img src={meme.src} alt={meme.en.replace(/\n/g, ' ')} loading="lazy" />
-                <div class="meme-generator-text" data-pt={meme.pt} data-en={meme.en}>{meme.pt}</div>
               </div>
               <div class="meme-overlay">
                 <span class="meme-title-text" data-pt={meme.pt.replace(/\n/g, ' ')} data-en={meme.en.replace(/\n/g, ' ')}>{meme.pt.replace(/\n/g, ' ')}</span>
@@ -450,7 +449,5 @@ const seoDescription = "A maior galeria de memes de TI, programação, inteligê
   .submit-meme-box a code {
     font-size: 1.1em;
     font-weight: 600;
-  }
-</style>lor: var(--text-muted);
   }
 </style>

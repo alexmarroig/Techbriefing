@@ -186,17 +186,11 @@ export function resolveRadarImage(dateIso) {
 
 export function shouldReplaceImage(image = '', slug = '') {
   if (!image) return true;
-  if (isUnsplashUrl(image)) return true;
+  if (isLikelyPlaceholder(image)) return true;
 
   if (isLocalImagePath(image)) {
     if (!localImageExists(image)) return true;
-    const expectedNews = newsSvgPath(slug);
-    if (image !== expectedNews && image.startsWith('/images/article-')) return true;
-    if (image.endsWith('.png')) return true;
-    if (slug.startsWith('radar-tech-') && !image.startsWith('/images/radar/')) return true;
-    if (existsSync(path.join(PUBLIC_DIR, 'images', 'news', `${slug}.svg`)) && image !== expectedNews) {
-      return true;
-    }
+    if (image.startsWith('/images/news/')) return true;
   }
 
   return false;

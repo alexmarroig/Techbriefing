@@ -1,12 +1,14 @@
-﻿---
-title: "O erro que faz 90% das automações com IA quebrarem"
-description: "A maioria das automações com IA quebra porque começa pela ferramenta, não pelo processo. Veja como evitar esse erro antes de escalar."
-category: "Automação"
-author: "Lucas Andrade"
-date: 2026-05-12
-readTime: "7 min"
+---
+title: O erro que faz 90% das automações com IA quebrarem
+description: >-
+  A maioria das automações com IA quebra porque começa pela ferramenta, não pelo
+  processo. Veja como evitar esse erro antes de escalar.
+category: Automação
+author: Lucas Andrade
+date: 2026-05-12T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/erro-automacoes-com-ia-quebram.svg"
+image: /images/article-blocks.png
 tags:
   - Automação com IA
   - Processos

@@ -1,12 +1,15 @@
-﻿---
-title: "IA para pequenas empresas: por onde começar sem complicar"
-description: "Guia prático de inteligência artificial para pequenas empresas: as melhores ferramentas, casos de uso acessíveis e como começar sem equipe técnica ou grande investimento."
-category: "IA Prática"
-author: "Mariana Costa"
-date: 2026-04-28
-readTime: "9 min"
+---
+title: 'IA para pequenas empresas: por onde começar sem complicar'
+description: >-
+  Guia prático de inteligência artificial para pequenas empresas: as melhores
+  ferramentas, casos de uso acessíveis e como começar sem equipe técnica ou
+  grande investimento.
+category: IA Prática
+author: Mariana Costa
+date: 2026-04-28T00:00:00.000Z
+readTime: 9 min
 featured: false
-image: "/images/news/ia-para-pequenas-empresas.svg"
+image: /images/article-ai-small-business.png
 tags:
   - Pequenas Empresas
   - IA Prática

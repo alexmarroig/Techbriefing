@@ -7,11 +7,11 @@ const FEATURE_ART = {
   tags:[{l:'Agentes de IA',v:'c'},{l:'Framework',v:''}],
   title:'AutoGPT, CrewAI ou LangGraph? Guia definitivo para escolher o framework certo em 2026',
   excerpt:'O ecossistema de frameworks para agentes de IA cresceu muito em pouco tempo. Mas qual usar? Testamos os três em cenários reais — automação, análise de dados e suporte ao cliente — e comparamos performance, custo e complexidade.',
-  author:'Lucas Faria',
+  author:'Lucas Andrade',
   date:'28 abr 2026',
   readTime:'14 min',
   href:'/artigos/autogpt-crewai-langgraph',
-  image:'/images/editorial/agents-operations.svg',
+  image:'/images/article-frameworks-comparison.png',
 };
 
 const ASIDE = [
@@ -50,7 +50,7 @@ const ARTS = [
     date:'26 abr',
     rt:'10 min',
     href:'/artigos/como-criar-agente-ia-sem-codigo',
-    image:'/images/editorial/agents-operations.svg'
+    image:'/images/article-n8n-agents.png'
   },
   {
     tag:'Agentes',
@@ -60,7 +60,7 @@ const ARTS = [
     date:'23 abr',
     rt:'12 min',
     href:'/artigos/agentes-ia-nao-sao-chatbots',
-    image:'/images/editorial/api-components.svg'
+    image:'/images/article-autonomous-agents.png'
   },
   {
     tag:'Análise',
@@ -70,7 +70,7 @@ const ARTS = [
     date:'20 abr',
     rt:'7 min',
     href:'/artigos/erro-automacoes-com-ia-quebram',
-    image:'/images/editorial/failure-blocks.svg'
+    image:'/images/article-blocks.png'
   },
 ];
 
@@ -135,7 +135,7 @@ const GUIDES = [
     v:'',
     title:'Comparativo completo: AutoGPT vs CrewAI vs LangGraph vs Relevance',
     desc:'Testamos os quatro em 6 cenários diferentes. Veja os resultados.',
-    href:'/comparativo'
+    href:'/comparativos/crewai-vs-langgraph/'
   },
   {
     tag:'Tutorial',
@@ -204,7 +204,7 @@ function SH({num, label, more, moreHref}) {
         <>
           <div className="sh-rule" style={{flex:'0 0 20px'}}/>
           <a href={moreHref || "/arquivo"} className="sh-more">
-            {more} -&gt;
+            {more} →
           </a>
         </>
       )}
@@ -277,11 +277,17 @@ function CategoryHero() {
       </div>
 
       <div className="cat-hero-bar wrap">
-        {['Todos os artigos','Guias','Comparativos','Ferramentas','Mais recentes'].map((l,i)=>(
-          <div key={l} className={`cat-hero-bar-item ${i===0 ? 'active' : ''}`}>
+        {[
+          { label: 'Todos os artigos', href: '#recentes' },
+          { label: 'Guias', href: '#guias' },
+          { label: 'Comparativos', href: '/comparativos/crewai-vs-langgraph/' },
+          { label: 'Ferramentas', href: '#ferramentas' },
+          { label: 'Mais recentes', href: '/arquivo' },
+        ].map((item,i)=>(
+          <a key={item.label} href={item.href} className={`cat-hero-bar-item ${i===0 ? 'active' : ''}`} style={{textDecoration:'none', color:'inherit'}}>
             <div className="cat-hero-bar-dot"/>
-            <span>{l}</span>
-          </div>
+            <span>{item.label}</span>
+          </a>
         ))}
       </div>
     </section>
@@ -325,7 +331,7 @@ function FeaturedArticle() {
             </div>
 
             <a href={FEATURE_ART.href} className="arrow-link">
-              Ler artigo completo -&gt;
+              Ler artigo completo →
             </a>
           </div>
 
@@ -352,7 +358,7 @@ function FeaturedArticle() {
 
 function RecentArticles() {
   return (
-    <section className="recent">
+    <section className="recent" id="recentes">
       <div className="wrap">
         <SH num="02" label="Artigos recentes" more="Ver todos"/>
 
@@ -415,7 +421,7 @@ function RecentArticles() {
 
 function GuidesSection() {
   return (
-    <section className="guides">
+    <section className="guides" id="guias">
       <div className="wrap">
         <SH
           num="03"
@@ -465,8 +471,8 @@ function GuidesSection() {
             ))}
 
             <div className="rank-foot">
-              <a href="/comparativo" className="arrow-link" style={{fontSize:11}}>
-                Ver comparativo completo -&gt;
+              <a href="/comparativos/crewai-vs-langgraph/" className="arrow-link" style={{fontSize:11}}>
+                Ver comparativo completo →
               </a>
             </div>
           </div>
@@ -478,7 +484,7 @@ function GuidesSection() {
 
 function ToolsSection() {
   return (
-    <section className="tools">
+    <section className="tools" id="ferramentas">
       <div className="wrap">
         <SH
           num="04"

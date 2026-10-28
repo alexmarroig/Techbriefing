@@ -1,16 +1,19 @@
 ---
-title: "Agentes de Voz para Atendimento Automático (Vapi e Bland AI)"
-description: "A nova era dos call centers movidos a inteligência artificial. Como as plataformas Vapi, Ring Central e Bland AI estão automatizando até 80% das chamadas corporativas."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "9 min"
+title: Agentes de Voz para Atendimento Automático (Vapi e Bland AI)
+description: >-
+  A nova era dos call centers movidos a inteligência artificial. Como as
+  plataformas Vapi, Ring Central e Bland AI estão automatizando até 80% das
+  chamadas corporativas.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 9 min
 featured: true
 tags:
   - Agentes de voz
   - Atendimento com IA
   - Automação
-image: "/images/news/agentes-voz-atendimento-ring-vapi.svg"
+image: /images/vapi-voice-cover.png
 ---
 
 ## Resumo rápido

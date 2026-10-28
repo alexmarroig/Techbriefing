@@ -1,12 +1,17 @@
-﻿---
-title: "OpenAI e Dell levam Codex para empresas: agentes de código entram na infraestrutura"
-description: "A parceria entre OpenAI e Dell mostra que agentes de programação estão virando parte da operação corporativa, com foco em ambientes híbridos e on-premise."
-category: "Software"
-author: "Lucas Andrade"
-date: 2026-05-19
-readTime: "7 min"
+---
+title: >-
+  OpenAI e Dell levam Codex para empresas: agentes de código entram na
+  infraestrutura
+description: >-
+  A parceria entre OpenAI e Dell mostra que agentes de programação estão virando
+  parte da operação corporativa, com foco em ambientes híbridos e on-premise.
+category: Software
+author: Lucas Andrade
+date: 2026-05-19T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/openai-dell-codex-enterprise-agentes-corporativos.svg"
+image: >-
+  https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200
 tags:
   - OpenAI
   - Codex

@@ -1,17 +1,31 @@
 ---
-title: "Como criar seu avatar na HeyGen em 5 minutos"
-description: "Economize horas de gravação e cenário. Aprenda o passo a passo para escanear seu rosto e voz no HeyGen e gerar vídeos infinitos a partir de scripts de texto."
-image: "/images/news/como-criar-avatar-heygen.svg"
-readTime: "6 min"
-date: 2026-05-24
-author: "Lucas Andrade"
-category: "Guias"
-tags: ["Vídeo", "HeyGen", "Avatares", "Criação de Conteúdo"]
+title: Como criar seu avatar na HeyGen em 5 minutos
+description: >-
+  Economize horas de gravação e cenário. Aprenda o passo a passo para escanear
+  seu rosto e voz no HeyGen e gerar vídeos infinitos a partir de scripts de
+  texto.
+image: /images/heygen-cover.png
+readTime: 6 min
+date: 2026-05-24T00:00:00.000Z
+author: Lucas Andrade
+category: Guias
+tags:
+  - Vídeo
+  - HeyGen
+  - Avatares
+  - Criação de Conteúdo
 faq:
-  - question: "Qual a diferença entre o Instant Avatar e o Studio Avatar da HeyGen?"
-    answer: "O Instant Avatar é feito na hora com a webcam do celular ou notebook (2 minutos) e já tem qualidade excelente. O Studio Avatar exige que você mande filmagens 4K gravadas em estúdio com chroma-key, garantindo hiper-realismo corporativo e iluminação perfeita."
-  - question: "A HeyGen clona a minha voz junto com o rosto?"
-    answer: "Sim. Ao gravar o vídeo de treinamento de 2 minutos para o Avatar, a HeyGen extrai o áudio e treina um modelo de voz no fundo, sincronizando automaticamente seus lábios com qualquer texto digitado depois."
+  - question: Qual a diferença entre o Instant Avatar e o Studio Avatar da HeyGen?
+    answer: >-
+      O Instant Avatar é feito na hora com a webcam do celular ou notebook (2
+      minutos) e já tem qualidade excelente. O Studio Avatar exige que você
+      mande filmagens 4K gravadas em estúdio com chroma-key, garantindo
+      hiper-realismo corporativo e iluminação perfeita.
+  - question: A HeyGen clona a minha voz junto com o rosto?
+    answer: >-
+      Sim. Ao gravar o vídeo de treinamento de 2 minutos para o Avatar, a HeyGen
+      extrai o áudio e treina um modelo de voz no fundo, sincronizando
+      automaticamente seus lábios com qualquer texto digitado depois.
 ---
 
 Gravar vídeos exige cenário, câmera, luz, microfone, arrumar o cabelo, maquiagem, tempo livre, paz e silêncio.

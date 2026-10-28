@@ -1,27 +1,48 @@
 ---
-title: "O que são Agentes de IA: Guia Completo e Definitivo"
-description: "Entenda o que são agentes de inteligência artificial, como eles funcionam na prática, quando usar, limitações, melhores ferramentas e passo a passo para criar o seu."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-05-23
-readTime: "8 min"
+title: 'O que são Agentes de IA: Guia Completo e Definitivo'
+description: >-
+  Entenda o que são agentes de inteligência artificial, como eles funcionam na
+  prática, quando usar, limitações, melhores ferramentas e passo a passo para
+  criar o seu.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-05-23T00:00:00.000Z
+readTime: 8 min
 featured: true
-image: "/images/news/o-que-sao-agentes-de-ia.svg"
+image: /images/article-ai-agent.png
 tags:
   - Agentes de IA
   - Inteligência Artificial
   - Automação
 faq:
-  - question: "Qual a diferença entre um chatbot e um agente de IA?"
-    answer: "Um chatbot reage a estímulos e responde perguntas de forma passiva. Um agente de IA tem autonomia, ferramentas e memória para agir ativamente sobre problemas, tomar decisões e concluir tarefas sem supervisão humana contínua."
-  - question: "É preciso saber programar para criar um agente de IA?"
-    answer: "Não necessariamente. Existem plataformas no-code (como Flowise e plataformas em cima do n8n) que permitem a criação visual de agentes. No entanto, para controle total, frameworks em Python (CrewAI, LangGraph) são os mais recomendados."
-  - question: "Quanto custa rodar um agente de IA?"
-    answer: "O custo depende do LLM utilizado como cérebro do agente (GPT-4, Claude 3, etc.) e do número de chamadas de API (tokens) que ele faz enquanto pensa e age. Pode variar de poucos centavos a vários dólares por tarefa complexa."
-  - question: "Agentes de IA são seguros?"
-    answer: "A segurança depende da implementação. Agentes autônomos nunca devem ter acesso não supervisionado a infraestruturas críticas ou bases de dados sensíveis sem o padrão 'Human in the Loop' (permissão humana antes de agir)."
-  - question: "Qual o melhor LLM para atuar como cérebro de um agente?"
-    answer: "Atualmente, modelos focados em raciocínio e 'function calling' se destacam. GPT-4o, Claude 3.5 Sonnet e Gemini 1.5 Pro são excelentes, mas o Claude 3.5 Sonnet tem liderado benchmarks de autonomia para programação."
+  - question: Qual a diferença entre um chatbot e um agente de IA?
+    answer: >-
+      Um chatbot reage a estímulos e responde perguntas de forma passiva. Um
+      agente de IA tem autonomia, ferramentas e memória para agir ativamente
+      sobre problemas, tomar decisões e concluir tarefas sem supervisão humana
+      contínua.
+  - question: É preciso saber programar para criar um agente de IA?
+    answer: >-
+      Não necessariamente. Existem plataformas no-code (como Flowise e
+      plataformas em cima do n8n) que permitem a criação visual de agentes. No
+      entanto, para controle total, frameworks em Python (CrewAI, LangGraph) são
+      os mais recomendados.
+  - question: Quanto custa rodar um agente de IA?
+    answer: >-
+      O custo depende do LLM utilizado como cérebro do agente (GPT-4, Claude 3,
+      etc.) e do número de chamadas de API (tokens) que ele faz enquanto pensa e
+      age. Pode variar de poucos centavos a vários dólares por tarefa complexa.
+  - question: Agentes de IA são seguros?
+    answer: >-
+      A segurança depende da implementação. Agentes autônomos nunca devem ter
+      acesso não supervisionado a infraestruturas críticas ou bases de dados
+      sensíveis sem o padrão 'Human in the Loop' (permissão humana antes de
+      agir).
+  - question: Qual o melhor LLM para atuar como cérebro de um agente?
+    answer: >-
+      Atualmente, modelos focados em raciocínio e 'function calling' se
+      destacam. GPT-4o, Claude 3.5 Sonnet e Gemini 1.5 Pro são excelentes, mas o
+      Claude 3.5 Sonnet tem liderado benchmarks de autonomia para programação.
 ---
 
 ## Resumo rápido

@@ -1,23 +1,41 @@
 ---
-title: "Automação com IA Local: Privacidade Absoluta Usando n8n e Ollama"
-description: "Aprenda por que empresas estão abandonando as APIs de gigantes tech e rodando IAs locais com n8n e Ollama para garantir privacidade total dos dados corporativos."
-category: "Automação"
-author: "Lucas Andrade"
-date: 2026-05-25
-readTime: "7 min"
+title: 'Automação com IA Local: Privacidade Absoluta Usando n8n e Ollama'
+description: >-
+  Aprenda por que empresas estão abandonando as APIs de gigantes tech e rodando
+  IAs locais com n8n e Ollama para garantir privacidade total dos dados
+  corporativos.
+category: Automação
+author: Lucas Andrade
+date: 2026-05-25T00:00:00.000Z
+readTime: 7 min
 featured: true
-image: "/images/news/ia-local-privacidade-n8n-ollama.svg"
+image: >-
+  https://images.unsplash.com/photo-1518932945647-7a1c969f8be2?auto=format&fit=crop&q=80&w=1200
 tags:
   - Automação
   - n8n
   - Open Source
 faq:
-  - question: "Por que rodar inteligência artificial localmente (IA Local)?"
-    answer: "Rodar IA localmente evita o envio de dados confidenciais (financeiros, jurídicos ou segredos comerciais) para servidores de terceiros como OpenAI ou Google. Além da privacidade zero-trust, a IA local elimina custos mensais por token e permite funcionamento sem conexão com a internet (offline)."
-  - question: "O que é o Ollama?"
-    answer: "Ollama é uma ferramenta de código aberto que permite empacotar e executar Grandes Modelos de Linguagem (LLMs), como o Llama 3 da Meta ou Mistral, de forma extremamente simples diretamente no seu próprio hardware (Windows, Mac ou Linux), sem precisar de conhecimento profundo em infraestrutura de machine learning."
-  - question: "Como conectar o Ollama ao n8n para automação?"
-    answer: "O n8n (plataforma de automação workflow) possui nós nativos ou integrações via requisições HTTP locais que permitem enviar dados de um e-mail ou banco de dados diretamente para o Ollama rodando no 'localhost'. A resposta gerada é então devolvida ao fluxo sem nunca sair do seu servidor."
+  - question: Por que rodar inteligência artificial localmente (IA Local)?
+    answer: >-
+      Rodar IA localmente evita o envio de dados confidenciais (financeiros,
+      jurídicos ou segredos comerciais) para servidores de terceiros como OpenAI
+      ou Google. Além da privacidade zero-trust, a IA local elimina custos
+      mensais por token e permite funcionamento sem conexão com a internet
+      (offline).
+  - question: O que é o Ollama?
+    answer: >-
+      Ollama é uma ferramenta de código aberto que permite empacotar e executar
+      Grandes Modelos de Linguagem (LLMs), como o Llama 3 da Meta ou Mistral, de
+      forma extremamente simples diretamente no seu próprio hardware (Windows,
+      Mac ou Linux), sem precisar de conhecimento profundo em infraestrutura de
+      machine learning.
+  - question: Como conectar o Ollama ao n8n para automação?
+    answer: >-
+      O n8n (plataforma de automação workflow) possui nós nativos ou integrações
+      via requisições HTTP locais que permitem enviar dados de um e-mail ou
+      banco de dados diretamente para o Ollama rodando no 'localhost'. A
+      resposta gerada é então devolvida ao fluxo sem nunca sair do seu servidor.
 ---
 
 Desde que o ChatGPT democratizou a IA corporativa, a maior barreira para a adoção em larga escala em bancos, hospitais e governos não é a falta de tecnologia, mas o **medo do vazamento de dados**. 

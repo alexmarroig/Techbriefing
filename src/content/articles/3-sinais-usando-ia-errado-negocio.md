@@ -1,12 +1,16 @@
 ---
-title: "3 provas de que você está usando IA errado no negócio"
-description: "Você usa ChatGPT, testa automações e ainda sente que nada virou resultado? Veja 3 provas práticas de que a IA está sendo usada do jeito errado no seu negócio."
-category: "IA Prática"
-author: "Thiago Mendes"
-date: 2026-05-12
-readTime: "7 min"
+title: 3 provas de que você está usando IA errado no negócio
+description: >-
+  Você usa ChatGPT, testa automações e ainda sente que nada virou resultado?
+  Veja 3 provas práticas de que a IA está sendo usada do jeito errado no seu
+  negócio.
+category: IA Prática
+author: Thiago Mendes
+date: 2026-05-12T00:00:00.000Z
+readTime: 7 min
 featured: true
-image: "/images/news/3-sinais-usando-ia-errado-negocio.svg"
+image: >-
+  https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=1200
 tags:
   - IA para negócios
   - Automação

@@ -1,12 +1,17 @@
-﻿---
-title: "Gemini Robotics-ER 1.6 coloca raciocínio físico no centro da corrida por robôs úteis"
-description: "O avanço do Google DeepMind em robótica mostra que agentes físicos precisam entender espaço, instrumentos e sucesso de tarefa."
-category: "Robótica"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: >-
+  Gemini Robotics-ER 1.6 coloca raciocínio físico no centro da corrida por robôs
+  úteis
+description: >-
+  O avanço do Google DeepMind em robótica mostra que agentes físicos precisam
+  entender espaço, instrumentos e sucesso de tarefa.
+category: Robótica
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/google-gemini-robotics-er-16-raciocinio-fisico.svg"
+image: >-
+  https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200
 tags:
   - Google DeepMind
   - Robótica

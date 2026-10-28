@@ -73,20 +73,20 @@ const MANUAL_TRACKS = [
 ];
 
 const RANKING = [
-  {n:'01',name:'Claude 3.5 Sonnet',sub:'Raciocínio avançado e código',score:'9.8',gold:true},
-  {n:'02',name:'GPT-4o',sub:'Multimodal, versátil',score:'9.5',gold:false},
-  {n:'03',name:'Gemini 1.5 Pro',sub:'Contexto longo (2M tokens)',score:'9.3',gold:false},
-  {n:'04',name:'DeepSeek-V3',sub:'Custo-benefício imbatível',score:'9.0',gold:false},
+  {n:'01',name:'Claude 3.5 Sonnet',sub:'Raciocínio avançado e código',score:'9.8',gold:true,href:'/artigos/guia-claude-3-5-sonnet/'},
+  {n:'02',name:'GPT-4o',sub:'Multimodal, versátil',score:'9.5',gold:false,href:'/comparativos/chatgpt-vs-claude/'},
+  {n:'03',name:'Gemini 1.5 Pro',sub:'Contexto longo (2M tokens)',score:'9.3',gold:false,href:'/comparativos/chatgpt-vs-gemini/'},
+  {n:'04',name:'DeepSeek-V3',sub:'Custo-benefício imbatível',score:'9.0',gold:false,href:'/artigos/comparativo-frameworks-agentes-ia-2026/'},
 ];
 
 const TOOLS = [
-  {ico:'⚡',name:'n8n',desc:'Automação visual agent-ready. O queridinho dos operadores avançados.',stars:'★★★★★',aff:true},
-  {ico:'🔗',name:'Make',desc:'Automação visual no-code. Melhor interface para fluxos multietapas.',stars:'★★★★★',aff:true},
-  {ico:'🤖',name:'Relevance AI',desc:'Crie e orquestre agentes de IA sem programar. Templates prontos.',stars:'★★★★☆',aff:true},
-  {ico:'💻',name:'Cursor',desc:'O editor de código com IA que está mudando o desenvolvimento.',stars:'★★★★★',aff:false},
+  {ico:'⚡',name:'n8n',desc:'Automação visual agent-ready. O queridinho dos operadores avançados.',stars:'★★★★★',aff:true,href:'/ferramentas'},
+  {ico:'🔗',name:'Make',desc:'Automação visual no-code. Melhor interface para fluxos multietapas.',stars:'★★★★★',aff:true,href:'/ferramentas'},
+  {ico:'🤖',name:'Relevance AI',desc:'Crie e orquestre agentes de IA sem programar. Templates prontos.',stars:'★★★★☆',aff:true,href:'/comparativos/relevance-ai-vs-voiceflow/'},
+  {ico:'💻',name:'Cursor',desc:'O editor de código com IA que está mudando o desenvolvimento.',stars:'★★★★★',aff:false,href:'/artigos/como-usar-o-cursor-ai/'},
 ];
 
-const FALLBACK_ARTICLE_IMAGE = '/images/editorial/tech-radar.svg';
+const FALLBACK_ARTICLE_IMAGE = '/images/article-strategy-business.png';
 
 function formatArticleDate(date, opts = { day: '2-digit', month: 'short' }) {
   if (!date) return '';
@@ -387,7 +387,7 @@ function GuidesSection(){
             </div>
 
             {RANKING.map((r,i)=>(
-              <a className="rank-item" key={i} href={r.href || '/artigos/'}>
+              <a className="rank-item" key={i} href={r.href || '/arquivo'}>
                 <div className={`rank-n ${r.gold ? 'g' : ''}`}>{r.n}</div>
                 <div>
                   <div className="rank-name">{r.name}</div>
@@ -570,9 +570,13 @@ function NewsletterSection(){
 /* APP ────────────────────────────────────────────────── */
 
 function App({ articles = [], tools = [], apps = [], ebooks = [] }){
+  const getHref = (a) => a?.href || (a?.slug ? `/artigos/${a.slug}/` : '/arquivo');
   const featuredArticle = articles.find((a)=>a.featured) || articles[0];
+  const usedSlugs = new Set();
 
   if (featuredArticle) {
+    const featHref = getHref(featuredArticle);
+    usedSlugs.add(featuredArticle.slug || featHref);
     FEATURED.title = featuredArticle.title;
     FEATURED.excerpt = featuredArticle.description;
     FEATURED.author = featuredArticle.author;
@@ -582,11 +586,14 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
       year: 'numeric'
     });
     FEATURED.readTime = featuredArticle.readTime;
-    FEATURED.href = featuredArticle.href;
+    FEATURED.href = featHref;
     FEATURED.image = featuredArticle.image || FEATURED.image;
     FEATURED.tags = [{l: featuredArticle.category || 'Agentes', v: 'c'}];
 
-    ASIDE.splice(0, ASIDE.length, ...articles.slice(1, 4).map((a)=>({
+    const asideCandidates = articles.filter((a) => !usedSlugs.has(a.slug || getHref(a))).slice(0, 3);
+    asideCandidates.forEach((a) => usedSlugs.add(a.slug || getHref(a)));
+
+    ASIDE.splice(0, ASIDE.length, ...asideCandidates.map((a)=>({
       tag: a.category || 'IA Aplicada',
       v: a.category?.includes('Agente') ? 'c' : 'a',
       title: a.title,
@@ -595,7 +602,7 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
         month: 'short'
       }),
       rt: a.readTime,
-      href: a.href,
+      href: getHref(a),
     })));
   }
 
@@ -604,13 +611,16 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
       ico: t.icon,
       name: t.name,
       desc: t.description,
-      stars: '★'.repeat(Math.round(t.rating)) + '☆'.repeat(Math.max(0, 5 - Math.round(t.rating))),
+      stars: '★'.repeat(Math.round(t.rating || 5)) + '☆'.repeat(Math.max(0, 5 - Math.round(t.rating || 5))),
       aff: t.affiliate,
+      href: t.url || '/ferramentas',
     })));
   }
 
   const tweaks = TWEAK_DEFAULTS;
-  const latestArticles = articles.filter((article)=>article.href !== FEATURED.href);
+  const latestArticles = articles
+    .filter((article) => !usedSlugs.has(article.slug || getHref(article)))
+    .map((article) => ({ ...article, href: getHref(article) }));
 
   return (
     <>

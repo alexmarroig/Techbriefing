@@ -1,12 +1,15 @@
-﻿---
-title: "Como a IA reduz custos operacionais na prática: números reais"
-description: "Descubra como empresas usam IA para reduzir custos operacionais com dados reais, casos práticos e estratégias para calcular o ROI das iniciativas de IA."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-04-20
-readTime: "9 min"
+---
+title: 'Como a IA reduz custos operacionais na prática: números reais'
+description: >-
+  Descubra como empresas usam IA para reduzir custos operacionais com dados
+  reais, casos práticos e estratégias para calcular o ROI das iniciativas de IA.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-04-20T00:00:00.000Z
+readTime: 9 min
 featured: false
-image: "/images/news/como-ia-reduz-custos-operacionais.svg"
+image: >-
+  https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1200
 tags:
   - Custos
   - ROI

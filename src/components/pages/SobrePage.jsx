@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 
 const VALUES = [
   {n:'01',title:'Pragmatismo Operacional',desc:'Ignoramos o hype. Se a IA não resolve um gargalo, não reduz custo ou não gera ROI, ela não tem espaço em nossa pauta.'},
@@ -209,31 +209,31 @@ function App(){
               ))}
             </div>
 
-            <div className="Tech Briefing-box">
-              <div className="Tech Briefing-box-label">Iniciativa Tech Briefing</div>
+            <div className="nexora-box">
+              <div className="nexora-box-label">Iniciativa Nexora Systems</div>
 
-              <div className="Tech Briefing-box-title">
+              <div className="nexora-box-title">
                 O ecossistema por trás do portal
               </div>
 
-              <div className="Tech Briefing-box-desc">
-                A Tech Briefing é uma empresa de operações de IA. Desenvolvemos o TechBriefing para servir como a base de conhecimento para o mercado brasileiro de tecnologia aplicada.
+              <div className="nexora-box-desc">
+                A Nexora Systems é uma empresa de operações de IA. Desenvolvemos o Tech Briefing para servir como a base de conhecimento para o mercado brasileiro de tecnologia aplicada.
               </div>
 
-              <div className="Tech Briefing-box-links">
+              <div className="nexora-box-links">
                 {[
                   {name:'Guias Estratégicos',desc:'Páginas-pilar de conhecimento',href:'/guias'},
                   {name:'Laboratório de IA',desc:'Reviews e benchmarks reais',href:'/ferramentas'},
                 ].map((l,i)=>(
-                  <a href={l.href} className="Tech Briefing-link" key={i}>
+                  <a href={l.href} className="nexora-link" key={i}>
                     <div>
-                      <div className="Tech Briefing-link-name">{l.name}</div>
+                      <div className="nexora-link-name">{l.name}</div>
                       <div style={{fontFamily:'var(--mono)',fontSize:11,color:'var(--text-3)',letterSpacing:'.02em',marginTop:2}}>
                         {l.desc}
                       </div>
                     </div>
 
-                    <div className="Tech Briefing-link-arrow">↗</div>
+                    <div className="nexora-link-arrow">↗</div>
                   </a>
                 ))}
               </div>
@@ -302,9 +302,9 @@ function App(){
                 ))}
               </div>
 
-              <button className="btn btn-fill" style={{width:'100%',justifyContent:'center'}}>
+              <a href="/anuncie/" className="btn btn-fill" style={{width:'100%',justifyContent:'center'}}>
                 Solicitar Media Kit →
-              </button>
+              </a>
             </div>
           </div>
         </div>

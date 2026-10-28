@@ -1,12 +1,15 @@
-﻿---
-title: "IA jurídica virou campo de batalha: por que isso importa mesmo fora do direito"
-description: "Anthropic, Harvey, Legora e outros players mostram que IA especializada está virando infraestrutura de trabalho. A lição vale para qualquer setor."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "7 min"
+---
+title: 'IA jurídica virou campo de batalha: por que isso importa mesmo fora do direito'
+description: >-
+  Anthropic, Harvey, Legora e outros players mostram que IA especializada está
+  virando infraestrutura de trabalho. A lição vale para qualquer setor.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/ia-juridica-anthropic-claude-legal.svg"
+image: >-
+  https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&q=80&w=1200
 tags:
   - IA jurídica
   - Claude

@@ -1,12 +1,15 @@
-﻿---
-title: "O futuro da IA nos negócios: tendências de 2026 a 2030"
-description: "Análise das principais tendências de IA para negócios nos próximos anos: agentes autônomos, IA multimodal, regulação e como se preparar para as mudanças que estão vindo."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-05-05
-readTime: "10 min"
+---
+title: 'O futuro da IA nos negócios: tendências de 2026 a 2030'
+description: >-
+  Análise das principais tendências de IA para negócios nos próximos anos:
+  agentes autônomos, IA multimodal, regulação e como se preparar para as
+  mudanças que estão vindo.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-05-05T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/news/futuro-da-ia-nos-negocios.svg"
+image: /images/article-future.png
 tags:
   - Futuro
   - Tendências

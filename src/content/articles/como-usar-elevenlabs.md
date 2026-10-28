@@ -1,17 +1,28 @@
 ---
-title: "Como usar o ElevenLabs para criar e clonar vozes com IA"
-description: "Da interface inicial à clonagem de voz (Voice Cloning): um guia completo para tirar o melhor proveito do ElevenLabs para seus vídeos, podcasts e automações."
-image: "/images/news/como-usar-elevenlabs.svg"
-readTime: "7 min"
-date: 2026-05-24
-author: "Mariana Costa"
-category: "Guias"
-tags: ["Voz", "ElevenLabs", "Criação de Conteúdo"]
+title: Como usar o ElevenLabs para criar e clonar vozes com IA
+description: >-
+  Da interface inicial à clonagem de voz (Voice Cloning): um guia completo para
+  tirar o melhor proveito do ElevenLabs para seus vídeos, podcasts e automações.
+image: /images/elevenlabs-cover.png
+readTime: 7 min
+date: 2026-05-24T00:00:00.000Z
+author: Mariana Costa
+category: Guias
+tags:
+  - Voz
+  - ElevenLabs
+  - Criação de Conteúdo
 faq:
-  - question: "É seguro clonar minha voz no ElevenLabs?"
-    answer: "Sim. O ElevenLabs implementa checagens de consentimento ativas (Voice CAPTCHA) para garantir que você está clonando apenas sua própria voz ou tem direitos expressos, barrando clonagens não autorizadas."
-  - question: "O ElevenLabs funciona em português?"
-    answer: "O modelo Multilingual v2 e o novo v3 (Turbo) suportam o português do Brasil com excelente naturalidade, mantendo entonação, sotaque e fluidez nativas."
+  - question: É seguro clonar minha voz no ElevenLabs?
+    answer: >-
+      Sim. O ElevenLabs implementa checagens de consentimento ativas (Voice
+      CAPTCHA) para garantir que você está clonando apenas sua própria voz ou
+      tem direitos expressos, barrando clonagens não autorizadas.
+  - question: O ElevenLabs funciona em português?
+    answer: >-
+      O modelo Multilingual v2 e o novo v3 (Turbo) suportam o português do
+      Brasil com excelente naturalidade, mantendo entonação, sotaque e fluidez
+      nativas.
 ---
 
 O **ElevenLabs** se consolidou como o melhor gerador de vozes hiper-realistas do mercado. Se os geradores antigos pareciam robóticos e mecânicos, a rede neural do ElevenLabs entende **pausas, respirações, sarcasmo e urgência**.

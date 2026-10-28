@@ -1,12 +1,14 @@
-﻿---
-title: "CrewAI vs AutoGen: frameworks multi-agente comparados para desenvolvedores"
-description: "Comparativo técnico entre CrewAI e AutoGen da Microsoft: arquitetura, casos de uso, facilidade de uso e qual framework multi-agente escolher em 2026."
-category: "Comparativo"
-author: "Nexora Systems"
-date: 2026-04-15
-readTime: "10 min"
+---
+title: 'CrewAI vs AutoGen: frameworks multi-agente comparados para desenvolvedores'
+description: >-
+  Comparativo técnico entre CrewAI e AutoGen da Microsoft: arquitetura, casos de
+  uso, facilidade de uso e qual framework multi-agente escolher em 2026.
+category: Comparativo
+author: Nexora Systems
+date: 2026-04-15T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/editorial/tech-radar.svg"
+image: /images/article-crewai.png
 tools:
   - CrewAI
   - AutoGen

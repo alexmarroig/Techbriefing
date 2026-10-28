@@ -1,24 +1,32 @@
 ---
-title: "Como criar produto digital com IA: do prompt ao primeiro teste de venda"
-description: "Um guia prático para transformar conhecimento, prompts, automações e ferramentas de IA em produto digital simples, validável e vendável."
-category: "Negócios com IA"
-author: "Nexora Systems"
-date: 2026-05-25
-readTime: "12 min"
+title: 'Como criar produto digital com IA: do prompt ao primeiro teste de venda'
+description: >-
+  Um guia prático para transformar conhecimento, prompts, automações e
+  ferramentas de IA em produto digital simples, validável e vendável.
+category: Negócios com IA
+author: Nexora Systems
+date: 2026-05-25T00:00:00.000Z
+readTime: 12 min
 featured: false
-image: "/images/news/como-criar-produto-digital-com-ia-hot-trend.svg"
+image: /images/article-strategy-business.png
 tags:
   - Produto digital
   - Renda com IA
   - Prompts
   - Automação
 faq:
-  - question: "Qual produto digital dá para criar com IA?"
-    answer: "Ebooks, templates, packs de prompts, planilhas inteligentes, mini-cursos, automações prontas, guias operacionais e bibliotecas de recursos."
-  - question: "Preciso criar algo grande?"
-    answer: "Não. O melhor começo é um produto pequeno que resolve uma dor específica e pode ser validado com poucos compradores."
-  - question: "Como validar antes de perder tempo?"
-    answer: "Crie uma promessa clara, uma página simples, uma amostra gratuita e teste tráfego pequeno com público real."
+  - question: Qual produto digital dá para criar com IA?
+    answer: >-
+      Ebooks, templates, packs de prompts, planilhas inteligentes, mini-cursos,
+      automações prontas, guias operacionais e bibliotecas de recursos.
+  - question: Preciso criar algo grande?
+    answer: >-
+      Não. O melhor começo é um produto pequeno que resolve uma dor específica e
+      pode ser validado com poucos compradores.
+  - question: Como validar antes de perder tempo?
+    answer: >-
+      Crie uma promessa clara, uma página simples, uma amostra gratuita e teste
+      tráfego pequeno com público real.
 ---
 
 Produto digital com IA não é apertar um botão e vender. É usar IA para acelerar pesquisa, estrutura, produção, design, entrega e melhoria.

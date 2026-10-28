@@ -1,12 +1,15 @@
-﻿---
-title: "Google e Kaggle trazem curso de agentes com foco em vibe coding"
-description: "A nova edição do curso mostra que construir agentes com linguagem natural virou habilidade de massa, não só de engenheiros especialistas."
-category: "Educação"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: Google e Kaggle trazem curso de agentes com foco em vibe coding
+description: >-
+  A nova edição do curso mostra que construir agentes com linguagem natural
+  virou habilidade de massa, não só de engenheiros especialistas.
+category: Educação
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/google-kaggle-curso-agentes-vibe-coding.svg"
+image: >-
+  https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&q=80&w=1200
 tags:
   - Google
   - Kaggle

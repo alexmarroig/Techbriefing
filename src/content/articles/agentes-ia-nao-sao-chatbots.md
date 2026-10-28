@@ -1,12 +1,15 @@
-﻿---
-title: "Agentes de IA não são chatbots com nome bonito"
-description: "Entenda a diferença prática entre chatbot, automação e agente de IA, e por que confundir esses conceitos pode custar caro para seu negócio."
-category: "Agentes de IA"
-author: "Thiago Mendes"
-date: 2026-05-12
-readTime: "8 min"
+---
+title: Agentes de IA não são chatbots com nome bonito
+description: >-
+  Entenda a diferença prática entre chatbot, automação e agente de IA, e por que
+  confundir esses conceitos pode custar caro para seu negócio.
+category: Agentes de IA
+author: Thiago Mendes
+date: 2026-05-12T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/agentes-ia-nao-sao-chatbots.svg"
+image: >-
+  https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes de IA
   - Chatbots

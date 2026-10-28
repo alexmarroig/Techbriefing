@@ -1,12 +1,15 @@
 ---
-title: "Make vs Zapier: qual ferramenta de automação escolher em 2026?"
-description: "Comparativo completo entre Make e Zapier: preços, capacidades, integrações, facilidade de uso e para qual perfil de empresa cada uma é a melhor escolha."
-category: "Comparativo"
-author: "Lucas Andrade"
-date: 2026-05-01
-readTime: "8 min"
+title: 'Make vs Zapier: qual ferramenta de automação escolher em 2026?'
+description: >-
+  Comparativo completo entre Make e Zapier: preços, capacidades, integrações,
+  facilidade de uso e para qual perfil de empresa cada uma é a melhor escolha.
+category: Comparativo
+author: Lucas Andrade
+date: 2026-05-01T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/make-vs-zapier-comparativo.svg"
+image: >-
+  https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=1200
 tags:
   - Make
   - Zapier

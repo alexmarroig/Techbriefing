@@ -1,12 +1,15 @@
-﻿---
-title: "Chatbot vs agente de IA: qual é a diferença real?"
-description: "Descubra as diferenças fundamentais entre chatbots tradicionais e agentes de IA modernos, e quando usar cada solução no seu negócio em 2026."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-03-15
-readTime: "7 min"
+---
+title: 'Chatbot vs agente de IA: qual é a diferença real?'
+description: >-
+  Descubra as diferenças fundamentais entre chatbots tradicionais e agentes de
+  IA modernos, e quando usar cada solução no seu negócio em 2026.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-03-15T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/chatbot-vs-agente-ia-diferencas.svg"
+image: >-
+  https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes de IA
   - Chatbot

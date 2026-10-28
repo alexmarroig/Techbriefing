@@ -1,12 +1,15 @@
 ---
-title: "LangGraph: Guia Completo para Construir Agentes com Python em 2026"
-description: "Aprenda a construir agentes de IA robustos com LangGraph — o runtime de orquestração do LangChain. Do StateGraph básico até agentes com memória, human-in-the-loop e deploy em produção."
-category: "Guias Práticos"
-author: "Lucas Andrade"
-date: 2026-05-20
-readTime: "18 min"
+title: 'LangGraph: Guia Completo para Construir Agentes com Python em 2026'
+description: >-
+  Aprenda a construir agentes de IA robustos com LangGraph — o runtime de
+  orquestração do LangChain. Do StateGraph básico até agentes com memória,
+  human-in-the-loop e deploy em produção.
+category: Guias Práticos
+author: Lucas Andrade
+date: 2026-05-20T00:00:00.000Z
+readTime: 18 min
 featured: false
-image: "/images/news/langgraph-guia-completo-agentes-python.svg"
+image: /images/article-langgraph.png
 tags:
   - LangGraph
   - Python

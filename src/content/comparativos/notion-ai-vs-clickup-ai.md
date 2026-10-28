@@ -1,12 +1,16 @@
-﻿---
-title: "Notion AI vs ClickUp AI: qual ferramenta de produtividade com IA vale mais em 2026"
-description: "Comparativo completo entre Notion AI e ClickUp AI: recursos, preços e qual escolher para gestão de projetos e produtividade com inteligência artificial."
-category: "Comparativo"
-author: "Nexora Systems"
-date: 2026-04-22
-readTime: "8 min"
+---
+title: >-
+  Notion AI vs ClickUp AI: qual ferramenta de produtividade com IA vale mais em
+  2026
+description: >-
+  Comparativo completo entre Notion AI e ClickUp AI: recursos, preços e qual
+  escolher para gestão de projetos e produtividade com inteligência artificial.
+category: Comparativo
+author: Nexora Systems
+date: 2026-04-22T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/editorial/tech-radar.svg"
+image: /images/article-ai-small-business.png
 tools:
   - Notion AI
   - ClickUp AI

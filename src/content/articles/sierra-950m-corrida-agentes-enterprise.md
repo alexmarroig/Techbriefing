@@ -1,12 +1,15 @@
-﻿---
-title: "Sierra levantou quase US$ 1 bi: a corrida por agentes empresariais ficou séria"
-description: "A nova rodada da Sierra mostra que agentes de IA para empresas deixaram de ser experimento. Entenda o que isso sinaliza para negócios digitais."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "8 min"
+---
+title: 'Sierra levantou quase US$ 1 bi: a corrida por agentes empresariais ficou séria'
+description: >-
+  A nova rodada da Sierra mostra que agentes de IA para empresas deixaram de ser
+  experimento. Entenda o que isso sinaliza para negócios digitais.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/sierra-950m-corrida-agentes-enterprise.svg"
+image: >-
+  https://images.unsplash.com/photo-1633412802994-5c058f151b66?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes enterprise
   - Customer experience

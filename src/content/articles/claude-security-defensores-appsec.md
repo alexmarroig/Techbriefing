@@ -1,12 +1,14 @@
-﻿---
-title: "Claude Security: IA para corrigir vulnerabilidades"
-description: "A proposta da Anthropic para segurança indica que a próxima fase da AppSec será menos relatório parado e mais correção guiada."
-category: "Cibersegurança"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: 'Claude Security: IA para corrigir vulnerabilidades'
+description: >-
+  A proposta da Anthropic para segurança indica que a próxima fase da AppSec
+  será menos relatório parado e mais correção guiada.
+category: Cibersegurança
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/claude-security-defensores-appsec.svg"
+image: /images/article-api-dev.png
 tags:
   - Anthropic
   - Claude Security

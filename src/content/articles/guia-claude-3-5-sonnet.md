@@ -1,17 +1,31 @@
 ---
-title: "Como usar o Claude 3.5 Sonnet: O melhor LLM para raciocínio corporativo"
-description: "Esqueça o ChatGPT para tarefas de alta complexidade. Descubra por que o Claude 3.5 Sonnet da Anthropic se tornou a ferramenta definitiva para análise de dados, programação e estruturação de documentos longos."
-image: "/images/news/guia-claude-3-5-sonnet.svg"
-readTime: "8 min"
-date: 2026-05-24
-author: "Mariana Costa"
-category: "Guias"
-tags: ["Claude", "Anthropic", "Análise de Dados", "LLM"]
+title: 'Como usar o Claude 3.5 Sonnet: O melhor LLM para raciocínio corporativo'
+description: >-
+  Esqueça o ChatGPT para tarefas de alta complexidade. Descubra por que o Claude
+  3.5 Sonnet da Anthropic se tornou a ferramenta definitiva para análise de
+  dados, programação e estruturação de documentos longos.
+image: /images/claude-sonnet-cover.png
+readTime: 8 min
+date: 2026-05-24T00:00:00.000Z
+author: Mariana Costa
+category: Guias
+tags:
+  - Claude
+  - Anthropic
+  - Análise de Dados
+  - LLM
 faq:
-  - question: "O Claude 3.5 Sonnet é melhor que o GPT-4o?"
-    answer: "Para raciocínio profundo, programação e escrita natural, sim. O Sonnet superou consistentemente a OpenAI em benchmarks como HumanEval (código) e MATH, oferecendo uma janela de contexto de 200k tokens quase perfeita."
-  - question: "O que são os Artifacts do Claude?"
-    answer: "Artifacts são painéis interativos. Em vez de vomitar código ou texto na sua cara, o Claude cria uma janela lateral dedicada onde ele renderiza gráficos, sites inteiros, planilhas ou documentos diagramados, tudo executando ao vivo."
+  - question: O Claude 3.5 Sonnet é melhor que o GPT-4o?
+    answer: >-
+      Para raciocínio profundo, programação e escrita natural, sim. O Sonnet
+      superou consistentemente a OpenAI em benchmarks como HumanEval (código) e
+      MATH, oferecendo uma janela de contexto de 200k tokens quase perfeita.
+  - question: O que são os Artifacts do Claude?
+    answer: >-
+      Artifacts são painéis interativos. Em vez de vomitar código ou texto na
+      sua cara, o Claude cria uma janela lateral dedicada onde ele renderiza
+      gráficos, sites inteiros, planilhas ou documentos diagramados, tudo
+      executando ao vivo.
 ---
 
 Enquanto o mundo corporativo inteiro adotava o ChatGPT como padrão, engenheiros de software, cientistas de dados e pesquisadores migraram silenciosamente para a concorrência: a **Anthropic**.

@@ -1,5 +1,6 @@
 ---
-const { author } = Astro.props;
+const { author: rawAuthor } = Astro.props;
+const author = rawAuthor || 'Equipe Tech Briefing';
 
 let avatarSrc = null;
 if (author.toLowerCase().includes('thiago')) {

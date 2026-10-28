@@ -1,12 +1,17 @@
 ---
-title: "Microsoft fala em Frontier Firms: empresas começam a redesenhar o trabalho ao redor de agentes"
-description: "A visão de Author, Editor, Director e Orchestrator ajuda a entender como a colaboração entre humanos e agentes está mudando a operação das empresas."
-category: "Trabalho"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+title: >-
+  Microsoft fala em Frontier Firms: empresas começam a redesenhar o trabalho ao
+  redor de agentes
+description: >-
+  A visão de Author, Editor, Director e Orchestrator ajuda a entender como a
+  colaboração entre humanos e agentes está mudando a operação das empresas.
+category: Trabalho
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: true
-image: "/images/news/microsoft-frontier-firms-modelo-operacional-ia.svg"
+image: >-
+  https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?auto=format&fit=crop&q=80&w=1200
 tags:
   - Microsoft
   - Agentes de IA

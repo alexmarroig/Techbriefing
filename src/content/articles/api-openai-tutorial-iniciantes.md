@@ -1,12 +1,15 @@
 ---
-title: "Tutorial de API da OpenAI para Iniciantes"
-description: "Guia prático para programadores e não-programadores conectarem a API do ChatGPT aos seus sistemas. O passo a passo para gerar suas primeiras chaves e requisições."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-04-25
-readTime: "8 min"
+title: Tutorial de API da OpenAI para Iniciantes
+description: >-
+  Guia prático para programadores e não-programadores conectarem a API do
+  ChatGPT aos seus sistemas. O passo a passo para gerar suas primeiras chaves e
+  requisições.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-04-25T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/api-openai-tutorial-iniciantes.svg"
+image: /images/openai-api-cover.png
 tags:
   - OpenAI
   - API

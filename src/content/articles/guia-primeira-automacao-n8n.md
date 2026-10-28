@@ -1,17 +1,30 @@
 ---
-title: "Como fazer sua primeira automação no n8n: Guia passo a passo"
-description: "Pare de fazer tarefas repetitivas manualmente. Aprenda a criar seu primeiro fluxo visual no n8n ligando formulários, inteligência artificial e e-mail em menos de 10 minutos."
-image: "/images/news/guia-primeira-automacao-n8n.svg"
-readTime: "8 min"
-date: 2026-05-24
-author: "Thiago Mendes"
-category: "Guias"
-tags: ["Automação", "n8n", "No-Code", "Tutorial"]
+title: 'Como fazer sua primeira automação no n8n: Guia passo a passo'
+description: >-
+  Pare de fazer tarefas repetitivas manualmente. Aprenda a criar seu primeiro
+  fluxo visual no n8n ligando formulários, inteligência artificial e e-mail em
+  menos de 10 minutos.
+image: /images/n8n-cover.png
+readTime: 8 min
+date: 2026-05-24T00:00:00.000Z
+author: Thiago Mendes
+category: Guias
+tags:
+  - Automação
+  - n8n
+  - No-Code
+  - Tutorial
 faq:
-  - question: "O n8n é gratuito?"
-    answer: "O n8n possui uma versão Community Edition de código aberto que você pode hospedar gratuitamente (self-hosted). Eles também oferecem planos na nuvem (n8n cloud) pagos para quem não quer gerenciar infraestrutura."
-  - question: "Preciso saber programar para usar o n8n?"
-    answer: "Não. O n8n tem uma interface visual de arrastar e soltar (drag-and-drop). Conhecimentos em lógica ajudam, mas não é necessário escrever código, a menos que você precise de lógicas extremamente avançadas."
+  - question: O n8n é gratuito?
+    answer: >-
+      O n8n possui uma versão Community Edition de código aberto que você pode
+      hospedar gratuitamente (self-hosted). Eles também oferecem planos na nuvem
+      (n8n cloud) pagos para quem não quer gerenciar infraestrutura.
+  - question: Preciso saber programar para usar o n8n?
+    answer: >-
+      Não. O n8n tem uma interface visual de arrastar e soltar (drag-and-drop).
+      Conhecimentos em lógica ajudam, mas não é necessário escrever código, a
+      menos que você precise de lógicas extremamente avançadas.
 ---
 
 O **n8n** despontou como a ferramenta de automação preferida de quem busca flexibilidade sem pagar os custos absurdos de ferramentas baseadas no modelo "pay-per-task" (pagar por tarefa). 

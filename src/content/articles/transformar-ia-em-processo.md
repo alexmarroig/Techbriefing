@@ -1,12 +1,14 @@
-﻿---
-title: "Como transformar IA em processo, não em brincadeira"
-description: "IA só vira resultado quando entra em um processo com objetivo, regras, ferramentas e medição. Veja um método simples para começar."
-category: "IA Prática"
-author: "Thiago Mendes"
-date: 2026-05-12
-readTime: "7 min"
+---
+title: 'Como transformar IA em processo, não em brincadeira'
+description: >-
+  IA só vira resultado quando entra em um processo com objetivo, regras,
+  ferramentas e medição. Veja um método simples para começar.
+category: IA Prática
+author: Thiago Mendes
+date: 2026-05-12T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/transformar-ia-em-processo.svg"
+image: /images/article-scenario.png
 tags:
   - IA para negócios
   - Processos

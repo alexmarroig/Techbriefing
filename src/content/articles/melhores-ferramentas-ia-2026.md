@@ -1,12 +1,15 @@
 ---
-title: "As melhores ferramentas de IA para negócios em 2026"
-description: "Conheça as ferramentas de inteligência artificial mais eficazes para empresas em 2026: do atendimento ao cliente à automação de processos e análise de dados."
-category: "Software"
-author: "Lucas Andrade"
-date: 2026-03-20
-readTime: "12 min"
+title: As melhores ferramentas de IA para negócios em 2026
+description: >-
+  Conheça as ferramentas de inteligência artificial mais eficazes para empresas
+  em 2026: do atendimento ao cliente à automação de processos e análise de
+  dados.
+category: Software
+author: Lucas Andrade
+date: 2026-03-20T00:00:00.000Z
+readTime: 12 min
 featured: true
-image: "/images/news/melhores-ferramentas-ia-2026.svg"
+image: /images/article-frameworks-comparison.png
 tags:
   - Ferramentas de IA
   - Software

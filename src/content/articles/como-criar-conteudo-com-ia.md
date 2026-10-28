@@ -1,12 +1,15 @@
 ---
-title: "Como criar conteúdo profissional com IA: guia completo para criadores"
-description: "Aprenda a usar ferramentas de IA para produzir textos, posts, roteiros e e-mails com qualidade editorial — sem perder sua voz e sem depender de tentativa solta."
-category: "Guias Práticos"
-author: "Lucas Andrade"
-date: 2026-05-20
-readTime: "12 min"
+title: 'Como criar conteúdo profissional com IA: guia completo para criadores'
+description: >-
+  Aprenda a usar ferramentas de IA para produzir textos, posts, roteiros e
+  e-mails com qualidade editorial — sem perder sua voz e sem depender de
+  tentativa solta.
+category: Guias Práticos
+author: Lucas Andrade
+date: 2026-05-20T00:00:00.000Z
+readTime: 12 min
 featured: false
-image: "/images/news/como-criar-conteudo-com-ia.svg"
+image: /images/article-ai-content.png
 tags:
   - Criação de Conteúdo
   - IA Generativa

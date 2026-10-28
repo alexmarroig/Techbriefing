@@ -1,22 +1,30 @@
 ---
-title: "Radar de hot trends em IA: ideias de conteúdo, guias e produtos para criar agora"
-description: "Uma lista estratégica de temas quentes em IA para transformar em artigos, vídeos, newsletters, prompts, produtos digitais e serviços."
-category: "Radar Tech"
-author: "Nexora Systems"
-date: 2026-05-25
-readTime: "9 min"
+title: >-
+  Radar de hot trends em IA: ideias de conteúdo, guias e produtos para criar
+  agora
+description: >-
+  Uma lista estratégica de temas quentes em IA para transformar em artigos,
+  vídeos, newsletters, prompts, produtos digitais e serviços.
+category: Radar Tech
+author: Nexora Systems
+date: 2026-05-25T00:00:00.000Z
+readTime: 9 min
 featured: false
-image: "/images/news/radar-hot-trends-ia-2026-guia-editorial.svg"
+image: /images/article-radar-tech-default.png
 tags:
   - Hot trends
   - Conteúdo com IA
   - SEO
   - Negócios Digitais
 faq:
-  - question: "Quais temas de IA geram mais ideias de conteúdo?"
-    answer: "Agentes, automação, vídeo com IA, prompts, apps criados por texto, busca com IA, ferramentas para negócios e formas de ganhar dinheiro com IA."
-  - question: "Como escolher tema para artigo?"
-    answer: "Escolha temas com intenção prática: criar, comparar, automatizar, vender, configurar, escolher ferramenta ou resolver erro."
+  - question: Quais temas de IA geram mais ideias de conteúdo?
+    answer: >-
+      Agentes, automação, vídeo com IA, prompts, apps criados por texto, busca
+      com IA, ferramentas para negócios e formas de ganhar dinheiro com IA.
+  - question: Como escolher tema para artigo?
+    answer: >-
+      Escolha temas com intenção prática: criar, comparar, automatizar, vender,
+      configurar, escolher ferramenta ou resolver erro.
 ---
 
 Um blog de IA forte não vive apenas de notícia. Ele transforma notícia em orientação.

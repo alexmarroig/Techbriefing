@@ -1,37 +1,43 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
-import { resolveArticleImage } from '../lib/articleImage';
+import { getMergedArticles } from '../lib/articles';
 
-const articles = (await getCollection('articles'))
-  .filter(a => a.data.category?.toLowerCase().includes('ia') || a.data.category?.toLowerCase().includes('aplicada'))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const allArticles = await getMergedArticles();
+const articles = allArticles.filter((a) => {
+  const cat = (a.category || '').toLowerCase();
+  return cat.includes('ia') || cat.includes('aplicada') || cat.includes('prática') || cat.includes('pratica') || cat.includes('tend');
+});
 ---
 
-<BaseLayout title="IA Aplicada e Processos Reais | Tech Briefing" active="IA Aplicada">
-  <section class="page-header">
+<BaseLayout title="IA Aplicada e Processos Reais | Tech Briefing" description="Casos de uso reais, produtividade e workflows práticos para transformar inteligência artificial em resultado mensurável." active="IA Aplicada">
+  <section class="cat-hero">
     <div class="wrap">
-      <div class="kicker">Pilar Editorial 01</div>
-      <h1 class="page-title">IA <em>Aplicada.</em></h1>
-      <p class="page-sub">Casos de uso reais, produtividade e workflows práticos para transformar tecnologia em resultado.</p>
+      <div class="cat-hero-inner" style="grid-template-columns: 1fr; padding-bottom: 40px;">
+        <div>
+          <div class="cat-hero-eyebrow">Pilar Editorial 01</div>
+          <h1 class="cat-hero-title">IA <em>Aplicada.</em></h1>
+          <p class="cat-hero-sub">Casos de uso reais, produtividade e workflows práticos para transformar tecnologia em resultado operacional sem depender de hype.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="content-section">
+  <section style="padding: 56px 0 96px;">
     <div class="wrap">
       <div class="latest-grid">
-        {articles.map((article) => (
-          <a class="latest-card" href={`/artigos/${article.id}`}>
-            <div class="latest-img-wrap">
-              <img src={resolveArticleImage({ slug: article.id, image: article.data.image, title: article.data.title, category: article.data.category })} alt={article.data.title} loading="lazy"/>
+        {articles.map((article, idx) => (
+          <a class={`latest-card${idx === 0 ? ' lead' : ''}`} href={`/artigos/${article.slug}/`}>
+            <div class="latest-img">
+              <img src={article.image} alt={article.title} loading={idx < 2 ? 'eager' : 'lazy'} />
             </div>
-            <div class="latest-content">
-              <div class="latest-top">
-                <span class="pill a">{article.data.category || 'IA'}</span>
-                <span>{new Date(article.data.date).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short' })}</span>
+            <div class="latest-body">
+              <div class="latest-kicker">
+                <span>{article.category || 'IA Aplicada'}</span>
+                <span>{new Date(article.date).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short' })}</span>
               </div>
-              <h3 class="latest-title">{article.data.title}</h3>
-              <p class="latest-desc">{article.data.description}</p>
+              <h2 class="latest-title">{article.title}</h2>
+              <p class="latest-desc">{article.description}</p>
+              <div class="latest-meta">{article.readTime || '6 min'} de leitura →</div>
             </div>
           </a>
         ))}

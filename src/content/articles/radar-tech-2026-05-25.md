@@ -1,12 +1,14 @@
 ---
-title: "Radar Tech: 12 movimentos de IA e tecnologia para acompanhar"
-description: "Uma curadoria em português com as notícias de tecnologia mais relevantes do dia, traduzidas em impacto prático, oportunidade e próximo passo."
-category: "Radar Tech"
-author: "Nexora Systems"
-date: 2026-05-25
-readTime: "14 min"
+title: 'Radar Tech: 12 movimentos de IA e tecnologia para acompanhar'
+description: >-
+  Uma curadoria em português com as notícias de tecnologia mais relevantes do
+  dia, traduzidas em impacto prático, oportunidade e próximo passo.
+category: Radar Tech
+author: Nexora Systems
+date: 2026-05-25T00:00:00.000Z
+readTime: 14 min
 featured: true
-image: "/images/radar/radar-tech-2026-05-25.svg"
+image: /images/article-radar-tech-default.png
 tags:
   - Agentes de IA
   - VentureBeat AI

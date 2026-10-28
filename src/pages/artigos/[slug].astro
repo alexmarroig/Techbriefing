@@ -21,11 +21,40 @@ export async function getStaticPaths() {
 }
 
 const { slug } = Astro.params;
-const sanityEntry = await client.fetch(articleBySlugQuery, { slug });
+const sanityEntries = await client.fetch(`
+  *[_type == "article" && slug.current == $slug] {
+    _id,
+    title,
+    "slug": slug.current,
+    description,
+    category,
+    author,
+    date,
+    readTime,
+    featured,
+    "image": image.asset->url,
+    tags,
+    faq,
+    body
+  }
+`, { slug }).catch(() => []);
+const sanityWithBody = sanityEntries.find((e: any) => Array.isArray(e.body) && e.body.length > 0) || sanityEntries[0] || null;
+const sanityWithImage = sanityEntries.find((e: any) => Boolean(e.image)) || sanityWithBody;
+const sanityEntry = sanityWithBody ? {
+  ...sanityWithBody,
+  image: sanityWithImage?.image || sanityWithBody.image || null,
+} : null;
+
 const localArticles = await getCollection('articles');
 const localEntry = localArticles.find((article) => article.id === slug);
 
-const entry = sanityEntry ?? (localEntry ? {
+const entry = sanityEntry ? {
+  ...localEntry?.data,
+  ...sanityEntry,
+  image: localEntry?.data?.image || sanityEntry.image,
+  faq: (Array.isArray(sanityEntry.faq) && sanityEntry.faq.length > 0) ? sanityEntry.faq : (localEntry?.data?.faq || []),
+  discussionPrompts: localEntry?.data?.discussionPrompts || [],
+} : (localEntry ? {
   ...localEntry.data,
   body: null,
 } : null);
@@ -42,8 +71,11 @@ const image = resolveArticleImage({
 const ogImage = resolveOgImage({
   slug,
   image: entry.image,
+  title,
+  category,
 });
-const localRender = localEntry && !sanityEntry ? await render(localEntry) : null;
+const hasSanityBody = Array.isArray(body) && body.length > 0;
+const localRender = localEntry && !hasSanityBody ? await render(localEntry) : null;
 const LocalContent = localRender?.Content;
 const formattedDate = new Intl.DateTimeFormat('pt-BR', {
   day: '2-digit',

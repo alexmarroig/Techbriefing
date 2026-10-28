@@ -1,12 +1,15 @@
-﻿---
-title: "Como criar um agente de IA sem programar: tutorial passo a passo"
-description: "Aprenda a criar seu primeiro agente de inteligência artificial sem escrever código usando ferramentas no-code. Tutorial completo para iniciantes em 2026."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-03-10
-readTime: "10 min"
+---
+title: 'Como criar um agente de IA sem programar: tutorial passo a passo'
+description: >-
+  Aprenda a criar seu primeiro agente de inteligência artificial sem escrever
+  código usando ferramentas no-code. Tutorial completo para iniciantes em 2026.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-03-10T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/news/como-criar-agente-ia-sem-codigo.svg"
+image: >-
+  https://images.unsplash.com/photo-1633412802994-5c058f151b66?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes de IA
   - No-code

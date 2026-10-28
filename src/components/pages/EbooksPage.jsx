@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 
 
 
@@ -40,7 +40,7 @@ function EbookCard({e}){
 
   return(
     <div className="ebook-card">
-      <div className="ebook-cover" style={{background:`oklch(from ${e.color} l c h / 0.10)`}}>
+      <div className="ebook-cover" style={{background: e.colorX || 'var(--amber-x)'}}>
         <div className="ebook-cover-bg" style={{background:`radial-gradient(ellipse at 50% 50%, ${e.color}, transparent 70%)`}}/>
         <div className="ebook-cover-content">
           <div className="ebook-cover-mark" style={{color:e.color}}>IA</div>
@@ -99,13 +99,14 @@ function EbookCard({e}){
             >
               Comprar agora →
             </a>
-            <button
+            <a
               className="btn btn-stroke"
+              href="/ebook-agentes-ia/#conteudo"
               onClick={() => track('view_item', { link_text: 'Ver previa' })}
               style={{fontSize:13}}
             >
               Ver prévia
-            </button>
+            </a>
           </div>
         </div>
       </div>

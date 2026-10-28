@@ -26,5 +26,5 @@ const ebooks = fetchedEbooks.map((entry) => ({
 ---
 
 <BaseLayout title="Tech Briefing — Notícias, guias e prompts para aplicar IA de verdade" description="Notícias filtradas, guias práticos, prompts gratuitos, reviews e comparativos para aplicar IA no trabalho, no negócio e nos produtos digitais." active="Notícias" impactSiteVerification="ef23250f-43c7-4882-b520-044d5c8285f9">
-  <IndexPage articles={articles} tools={tools} apps={apps} ebooks={ebooks} />
+  <IndexPage articles={articles} tools={tools} apps={apps} ebooks={ebooks} client:load />
 </BaseLayout>

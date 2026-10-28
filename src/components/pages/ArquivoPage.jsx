@@ -156,7 +156,15 @@ function App({ articles = [] }){
   const [cat,setCat]=React.useState('Todos');
   const [hovered,setHovered]=React.useState(null);
   const filtered=ARTICLES.filter(a=>{
-    const matchCat=cat==='Todos'||a.cat===cat;
+    const rawCat = (a.cat || '').toLowerCase();
+    let matchCat = cat === 'Todos' || a.cat === cat;
+    if (!matchCat) {
+      if (cat === 'Agentes de IA') matchCat = rawCat.includes('agente');
+      else if (cat === 'Automação') matchCat = rawCat.includes('automa') || rawCat.includes('opera');
+      else if (cat === 'IA Prática') matchCat = rawCat.includes('ia') || rawCat.includes('prática') || rawCat.includes('pratica') || rawCat.includes('guia') || rawCat.includes('tend') || rawCat.includes('mercado') || rawCat.includes('seo') || rawCat.includes('aio');
+      else if (cat === 'Comparativo') matchCat = rawCat.includes('comparativo');
+      else if (cat === 'Software') matchCat = rawCat.includes('software') || rawCat.includes('ferramenta') || rawCat.includes('desenvolvimento');
+    }
     const matchQ=!query||(a.title||'').toLowerCase().includes(query.toLowerCase())||(a.excerpt||'').toLowerCase().includes(query.toLowerCase());
     return matchCat&&matchQ;
   });
@@ -199,7 +207,7 @@ function App({ articles = [] }){
         {featured && (
           <a href={featured.href} className="art-featured" onMouseEnter={()=>setHovered('feat')} onMouseLeave={()=>setHovered(null)}>
             <div className="art-featured-img">
-              <img src={featured.image || '/images/editorial/tech-radar.svg'} alt={featured.title} loading="lazy"/>
+              <img src={featured.image || '/images/article-strategy-business.png'} alt={featured.title} loading="lazy"/>
               <div className={`art-featured-pulse ${hovered==='feat'?'active':''}`}/>
             </div>
             <div className="art-featured-content">
@@ -230,7 +238,7 @@ function App({ articles = [] }){
                 onMouseLeave={()=>setHovered(null)}
               >
                 <div className="art-card-img">
-                  <img src={a.image || '/images/editorial/tech-radar.svg'} alt={a.title} loading="lazy"/>
+                  <img src={a.image || '/images/article-strategy-business.png'} alt={a.title} loading="lazy"/>
                   <div className={`art-card-glow ${hovered===i?'active':''}`}/>
                 </div>
                 <div className="art-card-body">

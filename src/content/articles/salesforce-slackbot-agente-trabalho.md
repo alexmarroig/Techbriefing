@@ -1,12 +1,16 @@
-﻿---
-title: "Slackbot virou agente: o escritório está entrando na era da IA operacional"
-description: "A nova versão do Slackbot mostra como assistentes corporativos estão deixando de ser notificadores para atuar como agentes que buscam dados e executam tarefas."
-category: "Agentes de IA"
-author: "Mariana Costa"
-date: 2026-05-19
-readTime: "8 min"
+---
+title: 'Slackbot virou agente: o escritório está entrando na era da IA operacional'
+description: >-
+  A nova versão do Slackbot mostra como assistentes corporativos estão deixando
+  de ser notificadores para atuar como agentes que buscam dados e executam
+  tarefas.
+category: Agentes de IA
+author: Mariana Costa
+date: 2026-05-19T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/salesforce-slackbot-agente-trabalho.svg"
+image: >-
+  https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&q=80&w=1200
 tags:
   - Salesforce
   - Slack

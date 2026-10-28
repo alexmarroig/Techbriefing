@@ -1,12 +1,17 @@
-﻿---
-title: "Robôs com IA estão voltando: agora a disputa é pelo modelo que entende o mundo físico"
-description: "Meta, Genesis AI e outras empresas estão mirando robótica com modelos fundacionais. Entenda por que isso pode ser a próxima grande fronteira da IA."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "8 min"
+---
+title: >-
+  Robôs com IA estão voltando: agora a disputa é pelo modelo que entende o mundo
+  físico
+description: >-
+  Meta, Genesis AI e outras empresas estão mirando robótica com modelos
+  fundacionais. Entenda por que isso pode ser a próxima grande fronteira da IA.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/robotica-ia-humanoides-meta-genesis.svg"
+image: >-
+  https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&q=80&w=1200
 tags:
   - Robótica
   - IA física

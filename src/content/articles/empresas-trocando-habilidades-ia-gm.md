@@ -1,12 +1,15 @@
-﻿---
-title: "Mercado busca profissionais com habilidades em IA"
-description: "A reestruturação de tecnologia da GM mostra uma tendência dura: não basta usar ferramentas, é preciso entender dados, automação e workflows com IA."
-category: "Negócios Digitais"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "7 min"
+---
+title: Mercado busca profissionais com habilidades em IA
+description: >-
+  A reestruturação de tecnologia da GM mostra uma tendência dura: não basta usar
+  ferramentas, é preciso entender dados, automação e workflows com IA.
+category: Negócios Digitais
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 7 min
 featured: false
-image: "/images/news/empresas-trocando-habilidades-ia-gm.svg"
+image: >-
+  https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=1200
 tags:
   - Carreira em IA
   - Automação

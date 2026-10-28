@@ -1,12 +1,14 @@
 ---
-title: "Google AI Mode e busca com IA: como preparar seu conteúdo para respostas"
-description: "Entenda como a busca com IA muda SEO, por que AIO importa e como estruturar artigos para aparecer em respostas de ChatGPT, Gemini, Perplexity e Google."
-category: "SEO e AIO"
-author: "Nexora Systems"
-date: 2026-05-25
-readTime: "9 min"
+title: 'Google AI Mode e busca com IA: como preparar seu conteúdo para respostas'
+description: >-
+  Entenda como a busca com IA muda SEO, por que AIO importa e como estruturar
+  artigos para aparecer em respostas de ChatGPT, Gemini, Perplexity e Google.
+category: SEO e AIO
+author: Nexora Systems
+date: 2026-05-25T00:00:00.000Z
+readTime: 9 min
 featured: false
-image: "/images/news/google-ai-mode-aio-busca-com-ia.svg"
+image: /images/article-strategy-business.png
 tags:
   - AIO
   - SEO
@@ -14,12 +16,18 @@ tags:
   - ChatGPT
   - Gemini
 faq:
-  - question: "O que é AIO?"
-    answer: "AIO é a otimização de conteúdo para mecanismos de resposta com IA, como ChatGPT, Gemini, Perplexity e experiências de busca generativa."
-  - question: "SEO morreu com IA?"
-    answer: "Não. SEO ficou mais exigente. Conteúdos precisam ser mais claros, confiáveis, estruturados e úteis para humanos e para sistemas de resposta."
-  - question: "Como aumentar chance de aparecer em respostas de IA?"
-    answer: "Responda a pergunta principal no início, use estrutura clara, FAQ, autoria, fontes, exemplos práticos, dados e links internos relevantes."
+  - question: O que é AIO?
+    answer: >-
+      AIO é a otimização de conteúdo para mecanismos de resposta com IA, como
+      ChatGPT, Gemini, Perplexity e experiências de busca generativa.
+  - question: SEO morreu com IA?
+    answer: >-
+      Não. SEO ficou mais exigente. Conteúdos precisam ser mais claros,
+      confiáveis, estruturados e úteis para humanos e para sistemas de resposta.
+  - question: Como aumentar chance de aparecer em respostas de IA?
+    answer: >-
+      Responda a pergunta principal no início, use estrutura clara, FAQ,
+      autoria, fontes, exemplos práticos, dados e links internos relevantes.
 ---
 
 Busca com IA não significa o fim do SEO. Significa o fim do conteúdo preguiçoso.

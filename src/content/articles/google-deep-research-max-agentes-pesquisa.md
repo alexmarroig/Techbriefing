@@ -1,12 +1,17 @@
-﻿---
-title: "Deep Research Max reforça uma nova categoria: agentes de pesquisa longa para empresas"
-description: "A evolução dos agentes de pesquisa do Google indica que relatórios, análise de mercado e due diligence podem virar fluxos semi-autônomos."
-category: "Pesquisa com IA"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: >-
+  Deep Research Max reforça uma nova categoria: agentes de pesquisa longa para
+  empresas
+description: >-
+  A evolução dos agentes de pesquisa do Google indica que relatórios, análise de
+  mercado e due diligence podem virar fluxos semi-autônomos.
+category: Pesquisa com IA
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/google-deep-research-max-agentes-pesquisa.svg"
+image: >-
+  https://images.unsplash.com/photo-1531297172864-742c65f84b65?auto=format&fit=crop&q=80&w=1200
 tags:
   - Google
   - Deep Research

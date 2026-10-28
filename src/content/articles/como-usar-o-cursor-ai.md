@@ -1,17 +1,30 @@
 ---
-title: "Como usar o Cursor AI: O guia prático para não-programadores"
-description: "Descubra como o Cursor AI está revolucionando o desenvolvimento de software, permitindo que qualquer pessoa crie aplicativos inteiros apenas conversando com a IA em português."
-image: "/images/news/como-usar-o-cursor-ai.svg"
-readTime: "9 min"
-date: 2026-05-24
-author: "Thiago Mendes"
-category: "Guias"
-tags: ["Cursor AI", "Programação", "No-Code", "Vibe Coding"]
+title: 'Como usar o Cursor AI: O guia prático para não-programadores'
+description: >-
+  Descubra como o Cursor AI está revolucionando o desenvolvimento de software,
+  permitindo que qualquer pessoa crie aplicativos inteiros apenas conversando
+  com a IA em português.
+image: /images/cursor-ai-cover.png
+readTime: 9 min
+date: 2026-05-24T00:00:00.000Z
+author: Thiago Mendes
+category: Guias
+tags:
+  - Cursor AI
+  - Programação
+  - No-Code
+  - Vibe Coding
 faq:
-  - question: "Preciso saber programar para usar o Cursor AI?"
-    answer: "Não. O Cursor popularizou o conceito de 'Vibe Coding', onde você dita a lógica em linguagem natural (português) e a IA (Claude 3.5 Sonnet) escreve, corrige e executa o código."
-  - question: "O Cursor é gratuito?"
-    answer: "Sim, existe um nível gratuito generoso. Para recursos de ponta (como o Claude 3.5 Opus ilimitado e a funcionalidade Composer avançada), há um plano Pro de $20/mês."
+  - question: Preciso saber programar para usar o Cursor AI?
+    answer: >-
+      Não. O Cursor popularizou o conceito de 'Vibe Coding', onde você dita a
+      lógica em linguagem natural (português) e a IA (Claude 3.5 Sonnet)
+      escreve, corrige e executa o código.
+  - question: O Cursor é gratuito?
+    answer: >-
+      Sim, existe um nível gratuito generoso. Para recursos de ponta (como o
+      Claude 3.5 Opus ilimitado e a funcionalidade Composer avançada), há um
+      plano Pro de $20/mês.
 ---
 
 Você não precisa mais aprender a sintaxe do Python ou do React para criar um aplicativo. Bem-vindo à era do **Vibe Coding**.

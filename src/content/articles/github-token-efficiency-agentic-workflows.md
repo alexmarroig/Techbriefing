@@ -1,12 +1,17 @@
-﻿---
-title: "GitHub mostra que eficiência de tokens virou métrica séria para agentes de código"
-description: "A otimização de workflows agentic no GitHub indica que custo por tarefa será tão importante quanto qualidade do resultado."
-category: "Desenvolvimento"
-author: "Lucas Andrade"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: >-
+  GitHub mostra que eficiência de tokens virou métrica séria para agentes de
+  código
+description: >-
+  A otimização de workflows agentic no GitHub indica que custo por tarefa será
+  tão importante quanto qualidade do resultado.
+category: Desenvolvimento
+author: Lucas Andrade
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/github-token-efficiency-agentic-workflows.svg"
+image: >-
+  https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=1200
 tags:
   - GitHub
   - Copilot

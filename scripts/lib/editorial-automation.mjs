@@ -1,4 +1,4 @@
-﻿import { existsSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { normalizeUrl, slugify } from './feed-sources.mjs';
 
@@ -303,14 +303,12 @@ function canonicalKeyword(candidate = {}) {
 }
 
 function editorialTitle(candidate = {}) {
+  const rawTitle = String(candidate.title || '').trim();
+  if (rawTitle.length >= 16) {
+    return rawTitle;
+  }
   const keyword = canonicalKeyword(candidate);
-  const source = candidate.source ? `: o sinal vindo de ${candidate.source}` : '';
-  if (keyword === 'agentes de IA') return `Agentes de IA entram em nova fase operacional${source}`;
-  if (keyword === 'automacao com IA') return `Automacao com IA ganha novo sinal de mercado${source}`;
-  if (keyword === 'SEO e AIO') return `Busca com IA muda a forma de planejar conteudo${source}`;
-  if (keyword === 'IA para desenvolvimento') return `Ferramentas de desenvolvimento com IA ficam mais estrategicas${source}`;
-  if (keyword === 'robotica com IA') return `Robotica com IA volta ao radar de negocios${source}`;
-  return `IA aplicada ganha novo movimento relevante${source}`;
+  return `Análise prática sobre ${keyword}: o que muda na operação`;
 }
 
 function sourceSummary(candidate = {}) {

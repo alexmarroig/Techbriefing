@@ -1,23 +1,39 @@
 ---
-title: "AIO (Answer Engine Optimization): O Fim do SEO Tradicional?"
-description: "Descubra o que é Answer Engine Optimization, como o Perplexity e o SearchGPT mudaram a internet, e aprenda a otimizar seu conteúdo para respostas geradas por IA."
-category: "Guias"
-author: "Lucas Andrade"
-date: 2026-05-25
-readTime: "6 min"
+title: 'AIO (Answer Engine Optimization): O Fim do SEO Tradicional?'
+description: >-
+  Descubra o que é Answer Engine Optimization, como o Perplexity e o SearchGPT
+  mudaram a internet, e aprenda a otimizar seu conteúdo para respostas geradas
+  por IA.
+category: Guias
+author: Lucas Andrade
+date: 2026-05-25T00:00:00.000Z
+readTime: 6 min
 featured: true
-image: "/images/news/aio-answer-engine-optimization-chatgpt.svg"
+image: >-
+  https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200
 tags:
   - SEO
   - Inteligência Artificial
   - Estratégia
 faq:
-  - question: "O que significa AIO (Answer Engine Optimization)?"
-    answer: "AIO é o conjunto de técnicas focadas em otimizar conteúdos para que sejam lidos, compreendidos e citados por inteligências artificiais como ChatGPT, Perplexity e Google AI Overviews, em vez de focar apenas em ranquear links azuis em motores de busca tradicionais."
-  - question: "Qual a diferença entre SEO e AIO?"
-    answer: "O SEO foca em palavras-chave e backlinks para posicionar um link numa lista de resultados. O AIO foca em clareza, formatação direta, semântica profunda e autoridade temática para garantir que a IA escolha o seu texto como fonte (citação) ao redigir uma resposta única para o usuário."
-  - question: "Como otimizar um site para o Perplexity ou ChatGPT?"
-    answer: "Para otimizar para IAs: responda perguntas diretamente no início do texto (estrutura de pirâmide invertida), use listas, forneça dados originais ou de primeira mão, fuja de parágrafos prolixos e garanta que sua marca seja mencionada por outras fontes de alta autoridade na web."
+  - question: O que significa AIO (Answer Engine Optimization)?
+    answer: >-
+      AIO é o conjunto de técnicas focadas em otimizar conteúdos para que sejam
+      lidos, compreendidos e citados por inteligências artificiais como ChatGPT,
+      Perplexity e Google AI Overviews, em vez de focar apenas em ranquear links
+      azuis em motores de busca tradicionais.
+  - question: Qual a diferença entre SEO e AIO?
+    answer: >-
+      O SEO foca em palavras-chave e backlinks para posicionar um link numa
+      lista de resultados. O AIO foca em clareza, formatação direta, semântica
+      profunda e autoridade temática para garantir que a IA escolha o seu texto
+      como fonte (citação) ao redigir uma resposta única para o usuário.
+  - question: Como otimizar um site para o Perplexity ou ChatGPT?
+    answer: >-
+      Para otimizar para IAs: responda perguntas diretamente no início do texto
+      (estrutura de pirâmide invertida), use listas, forneça dados originais ou
+      de primeira mão, fuja de parágrafos prolixos e garanta que sua marca seja
+      mencionada por outras fontes de alta autoridade na web.
 ---
 
 A era de cavar informações através de 10 links azuis no Google está morrendo. 

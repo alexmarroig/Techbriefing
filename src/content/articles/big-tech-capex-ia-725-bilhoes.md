@@ -1,12 +1,14 @@
-﻿---
-title: "Big Tech acelera gastos em infraestrutura de IA"
-description: "Estimativas de capex bilionário mostram que a disputa entre Google, Amazon, Microsoft e Meta passa por chips, energia e data centers."
-category: "Mercado"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: Big Tech acelera gastos em infraestrutura de IA
+description: >-
+  Estimativas de capex bilionário mostram que a disputa entre Google, Amazon,
+  Microsoft e Meta passa por chips, energia e data centers.
+category: Mercado
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/big-tech-capex-ia-725-bilhoes.svg"
+image: /images/article-strategy-business.png
 tags:
   - Big Tech
   - Capex

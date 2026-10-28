@@ -1,12 +1,15 @@
 ---
-title: "Agentes de IA autônomos: como empresas delegam operações inteiras para IA"
-description: "A próxima onda não é usar IA como ferramenta. É colocar agentes para operar processos inteiros — atendimento, análise, conteúdo e vendas — com supervisão humana mínima."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-05-19
-readTime: "10 min"
+title: 'Agentes de IA autônomos: como empresas delegam operações inteiras para IA'
+description: >-
+  A próxima onda não é usar IA como ferramenta. É colocar agentes para operar
+  processos inteiros — atendimento, análise, conteúdo e vendas — com supervisão
+  humana mínima.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-05-19T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/news/agentes-ia-autonomos-operacoes.svg"
+image: /images/article-automation-ops.png
 tags:
   - Agentes de IA
   - Automação

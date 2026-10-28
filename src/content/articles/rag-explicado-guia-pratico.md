@@ -1,12 +1,14 @@
 ---
-title: "O que é RAG (Retrieval-Augmented Generation): O Guia Definitivo"
-description: "Descubra como empresas estão eliminando as alucinações das IAs conectando modelos de linguagem às suas bases de dados proprietárias usando RAG."
-category: "IA Prática"
-author: "Lucas Andrade"
-date: 2026-04-08
-readTime: "11 min"
+title: 'O que é RAG (Retrieval-Augmented Generation): O Guia Definitivo'
+description: >-
+  Descubra como empresas estão eliminando as alucinações das IAs conectando
+  modelos de linguagem às suas bases de dados proprietárias usando RAG.
+category: IA Prática
+author: Lucas Andrade
+date: 2026-04-08T00:00:00.000Z
+readTime: 11 min
 featured: false
-image: "/images/news/rag-explicado-guia-pratico.svg"
+image: /images/rag-database-cover.png
 tags:
   - RAG
   - IA Prática

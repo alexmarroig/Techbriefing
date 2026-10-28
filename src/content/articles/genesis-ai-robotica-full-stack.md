@@ -1,12 +1,15 @@
-﻿---
-title: "Genesis AI aposta em robótica full stack"
-description: "A demonstração da Genesis AI aponta para uma tendência: controlar modelo e hardware pode acelerar robôs mais capazes."
-category: "Robótica"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: Genesis AI aposta em robótica full stack
+description: >-
+  A demonstração da Genesis AI aponta para uma tendência: controlar modelo e
+  hardware pode acelerar robôs mais capazes.
+category: Robótica
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/genesis-ai-robotica-full-stack.svg"
+image: >-
+  https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200
 tags:
   - Genesis AI
   - Robótica

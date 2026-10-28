@@ -1,12 +1,15 @@
-﻿---
-title: "Você usa ChatGPT todo dia, mas ainda faz tudo manualmente?"
-description: "Entenda por que usar ChatGPT não basta para automatizar um negócio e como agentes de IA mudam o jogo quando entram no processo certo."
-category: "IA Prática"
-author: "Thiago Mendes"
-date: 2026-05-12
-readTime: "6 min"
+---
+title: 'Você usa ChatGPT todo dia, mas ainda faz tudo manualmente?'
+description: >-
+  Entenda por que usar ChatGPT não basta para automatizar um negócio e como
+  agentes de IA mudam o jogo quando entram no processo certo.
+category: IA Prática
+author: Thiago Mendes
+date: 2026-05-12T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/chatgpt-manual-agentes-ia.svg"
+image: >-
+  https://images.unsplash.com/photo-1580894732444-8ecbef79bd14?auto=format&fit=crop&q=80&w=1200
 tags:
   - ChatGPT
   - Agentes de IA

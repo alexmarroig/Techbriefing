@@ -1,24 +1,34 @@
 ---
-title: "Agentes de programação: Codex, Cursor, Claude Code e a nova fase do desenvolvimento"
-description: "Agentes de programação estão mudando como criar apps, corrigir bugs e acelerar MVPs. Entenda quando usar, onde erram e como começar com segurança."
-category: "Software"
-author: "Nexora Systems"
-date: 2026-05-25
-readTime: "10 min"
+title: >-
+  Agentes de programação: Codex, Cursor, Claude Code e a nova fase do
+  desenvolvimento
+description: >-
+  Agentes de programação estão mudando como criar apps, corrigir bugs e acelerar
+  MVPs. Entenda quando usar, onde erram e como começar com segurança.
+category: Software
+author: Nexora Systems
+date: 2026-05-25T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/news/agentes-de-programacao-codex-cursor-claude-code.svg"
+image: /images/cursor-ai-cover.png
 tags:
   - Codex
   - Cursor
   - Claude Code
   - Desenvolvimento com IA
 faq:
-  - question: "O que são agentes de programação?"
-    answer: "São sistemas de IA capazes de entender um projeto, sugerir mudanças, editar arquivos, rodar comandos e ajudar a testar ou depurar código."
-  - question: "Agentes de programação substituem desenvolvedores?"
-    answer: "Não de forma simples. Eles aceleram tarefas, mas ainda precisam de direção, revisão, testes e decisão técnica humana."
-  - question: "Qual o melhor uso para quem não programa?"
-    answer: "Criar protótipos, landing pages, dashboards simples e automações internas, sempre com revisão antes de publicar dados reais."
+  - question: O que são agentes de programação?
+    answer: >-
+      São sistemas de IA capazes de entender um projeto, sugerir mudanças,
+      editar arquivos, rodar comandos e ajudar a testar ou depurar código.
+  - question: Agentes de programação substituem desenvolvedores?
+    answer: >-
+      Não de forma simples. Eles aceleram tarefas, mas ainda precisam de
+      direção, revisão, testes e decisão técnica humana.
+  - question: Qual o melhor uso para quem não programa?
+    answer: >-
+      Criar protótipos, landing pages, dashboards simples e automações internas,
+      sempre com revisão antes de publicar dados reais.
 ---
 
 Agentes de programação estão deixando de ser autocomplete. Eles agora leem contexto, sugerem plano, editam arquivos, rodam comandos e ajudam a verificar resultado.

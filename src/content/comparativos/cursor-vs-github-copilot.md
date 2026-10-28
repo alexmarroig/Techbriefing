@@ -1,12 +1,15 @@
-﻿---
-title: "Cursor vs GitHub Copilot: qual assistente de código escolher em 2026"
-description: "Comparativo detalhado entre Cursor e GitHub Copilot: recursos de IA, integração com IDEs, preços e qual assistente de programação é melhor para desenvolvedores em 2026."
-category: "Comparativo"
-author: "Nexora Systems"
-date: 2026-05-06
-readTime: "10 min"
+---
+title: 'Cursor vs GitHub Copilot: qual assistente de código escolher em 2026'
+description: >-
+  Comparativo detalhado entre Cursor e GitHub Copilot: recursos de IA,
+  integração com IDEs, preços e qual assistente de programação é melhor para
+  desenvolvedores em 2026.
+category: Comparativo
+author: Nexora Systems
+date: 2026-05-06T00:00:00.000Z
+readTime: 10 min
 featured: false
-image: "/images/editorial/tech-radar.svg"
+image: /images/cursor-ai-cover.png
 tools:
   - Cursor
   - GitHub Copilot

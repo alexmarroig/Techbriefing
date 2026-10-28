@@ -1,17 +1,32 @@
 ---
-title: "Quais as melhores IAs para criar vídeos: Comparativo Completo 2026"
-description: "Runway Gen-3, Sora, Luma Dream Machine, Kling ou Minimax? Destrinchamos as potências da geração de vídeo (text-to-video) para descobrir o melhor Custo-Benefício."
-image: "/images/news/melhores-ias-para-video.svg"
-readTime: "12 min"
-date: 2026-05-24
-author: "Thiago Mendes"
-category: "Guias"
-tags: ["Vídeo", "Comparativo", "Runway", "Kling", "Luma"]
+title: 'Quais as melhores IAs para criar vídeos: Comparativo Completo 2026'
+description: >-
+  Runway Gen-3, Sora, Luma Dream Machine, Kling ou Minimax? Destrinchamos as
+  potências da geração de vídeo (text-to-video) para descobrir o melhor
+  Custo-Benefício.
+image: /images/video-ai-cover.png
+readTime: 12 min
+date: 2026-05-24T00:00:00.000Z
+author: Thiago Mendes
+category: Guias
+tags:
+  - Vídeo
+  - Comparativo
+  - Runway
+  - Kling
+  - Luma
 faq:
-  - question: "Qual IA de vídeo é a mais fotorealista atualmente?"
-    answer: "A Sora (OpenAI) e o Runway Gen-3 são considerados o topo do fotorealismo ocidental, enquanto o modelo chinês Kling (Kuaishou) é extremamente elogiado por consistência de câmera e fidelidade humana."
-  - question: "É possível estender os vídeos gerados por IA?"
-    answer: "Sim. A grande maioria dessas ferramentas, incluindo Runway Gen-3 e Luma, oferecem o recurso de 'Extend'. Após renderizar 5 segundos, você pode gastar mais créditos para gerar os próximos 5, mantendo o enredo e os personagens."
+  - question: Qual IA de vídeo é a mais fotorealista atualmente?
+    answer: >-
+      A Sora (OpenAI) e o Runway Gen-3 são considerados o topo do fotorealismo
+      ocidental, enquanto o modelo chinês Kling (Kuaishou) é extremamente
+      elogiado por consistência de câmera e fidelidade humana.
+  - question: É possível estender os vídeos gerados por IA?
+    answer: >-
+      Sim. A grande maioria dessas ferramentas, incluindo Runway Gen-3 e Luma,
+      oferecem o recurso de 'Extend'. Após renderizar 5 segundos, você pode
+      gastar mais créditos para gerar os próximos 5, mantendo o enredo e os
+      personagens.
 ---
 
 Até pouco tempo, a IA para vídeos só gerava borrões experimentais que deformavam rostos ou misturavam braços e pernas. Hoje, os modelos **Diffusion** baseados em Transformers geram cinema de verdade.

@@ -1,12 +1,15 @@
-﻿---
-title: "Anthropic lança agentes especializados para finanças"
-description: "Templates prontos para pitchbooks, KYC e fechamento mensal mostram como agentes começam a se especializar por função."
-category: "Finanças"
-author: "Mariana Costa"
-date: 2026-05-13
-readTime: "6 min"
+---
+title: Anthropic lança agentes especializados para finanças
+description: >-
+  Templates prontos para pitchbooks, KYC e fechamento mensal mostram como
+  agentes começam a se especializar por função.
+category: Finanças
+author: Mariana Costa
+date: 2026-05-13T00:00:00.000Z
+readTime: 6 min
 featured: false
-image: "/images/news/anthropic-agentes-financeiros-claude.svg"
+image: >-
+  https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200
 tags:
   - Anthropic
   - Claude

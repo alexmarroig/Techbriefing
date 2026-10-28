@@ -1,12 +1,15 @@
-﻿---
-title: "Se você vende serviço, agentes de IA podem virar sua próxima oferta"
-description: "Consultores, freelancers e agências podem transformar agentes de IA em uma nova oferta de serviço. Veja como começar sem prometer milagre."
-category: "Negócios"
-author: "Thiago Mendes"
-date: 2026-05-12
-readTime: "8 min"
+---
+title: 'Se você vende serviço, agentes de IA podem virar sua próxima oferta'
+description: >-
+  Consultores, freelancers e agências podem transformar agentes de IA em uma
+  nova oferta de serviço. Veja como começar sem prometer milagre.
+category: Negócios
+author: Thiago Mendes
+date: 2026-05-12T00:00:00.000Z
+readTime: 8 min
 featured: false
-image: "/images/news/agentes-ia-oferta-servico.svg"
+image: >-
+  https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=1200
 tags:
   - Consultoria
   - Agentes de IA

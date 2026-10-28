@@ -1,12 +1,15 @@
-﻿---
-title: "Como automatizar processos empresariais com IA: guia completo"
-description: "Aprenda a identificar, mapear e automatizar processos empresariais usando inteligência artificial. Metodologia prática com exemplos reais para PMEs e grandes empresas."
-category: "Automação"
-author: "Lucas Andrade"
-date: 2026-03-25
-readTime: "11 min"
+---
+title: 'Como automatizar processos empresariais com IA: guia completo'
+description: >-
+  Aprenda a identificar, mapear e automatizar processos empresariais usando
+  inteligência artificial. Metodologia prática com exemplos reais para PMEs e
+  grandes empresas.
+category: Automação
+author: Lucas Andrade
+date: 2026-03-25T00:00:00.000Z
+readTime: 11 min
 featured: false
-image: "/images/news/como-automatizar-processos-com-ia.svg"
+image: /images/article-automation-workflow.png
 tags:
   - Automação
   - Processos

@@ -1,12 +1,17 @@
 ---
-title: "AutoGPT, CrewAI ou LangGraph? Guia definitivo para escolher o framework certo em 2026"
-description: "Comparação editorial entre frameworks para agentes de IA e seus melhores casos de uso."
-category: "Agentes de IA"
-author: "Lucas Andrade"
-date: 2026-04-28
-readTime: "14 min"
+title: >-
+  AutoGPT, CrewAI ou LangGraph? Guia definitivo para escolher o framework certo
+  em 2026
+description: >-
+  Comparação editorial entre frameworks para agentes de IA e seus melhores casos
+  de uso.
+category: Agentes de IA
+author: Lucas Andrade
+date: 2026-04-28T00:00:00.000Z
+readTime: 14 min
 featured: true
-image: "/images/news/autogpt-crewai-langgraph.svg"
+image: >-
+  https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200
 tags:
   - Agentes de IA
   - Frameworks
