@@ -9,8 +9,7 @@ author: Lucas Andrade
 date: 2026-05-25T00:00:00.000Z
 readTime: 6 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200
+image: "/images/openai-api-cover.png"
 tags:
   - SEO
   - Inteligência Artificial

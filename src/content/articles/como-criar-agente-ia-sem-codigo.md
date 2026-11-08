@@ -8,8 +8,7 @@ author: Lucas Andrade
 date: 2026-03-10T00:00:00.000Z
 readTime: 10 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1633412802994-5c058f151b66?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-autonomous-agents.png"
 tags:
   - Agentes de IA
   - No-code

@@ -33,13 +33,15 @@ async function main() {
       continue;
     }
 
-    const imagePath = path.join(ROOT, 'public', image.replace(/^\//, ''));
-    const imageRaw = await readFile(imagePath, 'utf8');
-    if (!/<title[\s\S]*?<\/title>/i.test(imageRaw) || !/<desc[\s\S]*?<\/desc>/i.test(imageRaw)) {
-      issues.push({ slug, type: 'missing-metadata', detail: image });
-    }
-    if (!/radar|tech briefing|agentes|automacao|ia|seo|robot/i.test(imageRaw)) {
-      issues.push({ slug, type: 'low-signal', detail: image });
+    if (image.toLowerCase().endsWith('.svg')) {
+      const imagePath = path.join(ROOT, 'public', image.replace(/^\//, ''));
+      const imageRaw = await readFile(imagePath, 'utf8');
+      if (!/<title[\s\S]*?<\/title>/i.test(imageRaw) || !/<desc[\s\S]*?<\/desc>/i.test(imageRaw)) {
+        issues.push({ slug, type: 'missing-metadata', detail: image });
+      }
+      if (!/radar|tech briefing|agentes|automacao|ia|seo|robot/i.test(imageRaw)) {
+        issues.push({ slug, type: 'low-signal', detail: image });
+      }
     }
   }
 

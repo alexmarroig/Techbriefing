@@ -9,8 +9,7 @@ author: Lucas Andrade
 date: 2026-05-23T00:00:00.000Z
 readTime: 9 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1580894732444-8ecbef79bd14?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-ai-small-business.png"
 tags:
   - IA Aplicada
   - Estratégia
@@ -55,7 +54,6 @@ faq:
 
 ## Resumo rápido
 
-![Ilustração visual para: IA para Empresas: O Guia Prático de Implementação](https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200)
 
 
 A adoção de IA em empresas deixou de ser um diferencial de inovação e passou a ser uma necessidade de sobrevivência operacional. Implementar inteligência artificial significa substituir fluxos de trabalho braçais e repetitivos por sistemas autônomos ou "copilotos" que reduzem custos vertiginosamente, melhoram a consistência das entregas e escalam o atendimento ou a análise de dados sem aumento de despesas na folha de pagamento.

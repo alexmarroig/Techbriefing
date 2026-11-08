@@ -8,8 +8,7 @@ author: Thiago Mendes
 date: 2026-05-12T00:00:00.000Z
 readTime: 8 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-autonomous-agents.png"
 tags:
   - Agentes de IA
   - Chatbots

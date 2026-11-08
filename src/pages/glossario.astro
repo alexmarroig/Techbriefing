@@ -1,8 +1,28 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
 import { client } from '../sanity/lib/client';
 
-const terms = await client.fetch(`*[_type == "glossario"] | order(title asc)`);
+const [localTerms, sanityTerms] = await Promise.all([
+  getCollection('glossario').catch(() => []),
+  client.fetch(`*[_type == "glossario"] | order(title asc)`).catch(() => []),
+]);
+
+const termsMap = new Map();
+for (const entry of localTerms) {
+  const slug = entry.id.replace(/\.md$/i, '');
+  termsMap.set(slug, {
+    slug: { current: slug },
+    title: entry.data.title,
+    description: entry.data.description,
+  });
+}
+for (const entry of sanityTerms || []) {
+  const slug = entry?.slug?.current;
+  if (!slug || termsMap.has(slug)) continue;
+  termsMap.set(slug, entry);
+}
+const terms = [...termsMap.values()].sort((a, b) => a.title.localeCompare(b.title, 'pt-BR'));
 ---
 
 <BaseLayout 

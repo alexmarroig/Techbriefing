@@ -10,8 +10,7 @@ author: Lucas Andrade
 date: 2026-05-19T00:00:00.000Z
 readTime: 7 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200
+image: "/images/cursor-ai-cover.png"
 tags:
   - OpenAI
   - Codex

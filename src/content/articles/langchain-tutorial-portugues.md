@@ -9,8 +9,7 @@ author: Lucas Andrade
 date: 2026-05-06T00:00:00.000Z
 readTime: 13 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1633412802994-5c058f151b66?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-strategy-business.png"
 tags:
   - LangChain
   - Python
@@ -21,7 +20,6 @@ tags:
 
 ## Resumo rápido
 
-![Ilustração visual para: LangChain tutorial em português: guia completo para iniciantes](https://images.unsplash.com/photo-1518932945647-7a1c969f8be2?auto=format&fit=crop&q=80&w=1200)
 
 
 Aprenda LangChain do zero em português: instalação, chains, agentes, RAG e exemplos práticos. O framework mais popular para desenvolvimento com LLMs explicado de forma simples.

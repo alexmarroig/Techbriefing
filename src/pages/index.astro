@@ -6,23 +6,24 @@ import { getMergedArticles } from '../lib/articles';
 
 const articles = await getMergedArticles();
 
-const fetchedTools = await client.fetch(`*[_type == "tool"]`);
-const tools = fetchedTools.map((entry) => ({
-  slug: entry.slug.current,
-  ...entry,
-}));
+const dedupeBySlug = (items = []) => {
+  const map = new Map();
+  for (const entry of items || []) {
+    const slug = entry?.slug?.current || entry?.name || entry?.title;
+    if (!slug || map.has(slug)) continue;
+    map.set(slug, { slug, ...entry });
+  }
+  return [...map.values()];
+};
 
-const fetchedApps = await client.fetch(`*[_type == "app"]`);
-const apps = fetchedApps.map((entry) => ({
-  slug: entry.slug.current,
-  ...entry,
-}));
+const fetchedTools = await client.fetch(`*[_type == "tool"]`).catch(() => []);
+const tools = dedupeBySlug(fetchedTools);
 
-const fetchedEbooks = await client.fetch(`*[_type == "ebook"]`);
-const ebooks = fetchedEbooks.map((entry) => ({
-  slug: entry.slug.current,
-  ...entry,
-}));
+const fetchedApps = await client.fetch(`*[_type == "app"]`).catch(() => []);
+const apps = dedupeBySlug(fetchedApps);
+
+const fetchedEbooks = await client.fetch(`*[_type == "ebook"]`).catch(() => []);
+const ebooks = dedupeBySlug(fetchedEbooks);
 ---
 
 <BaseLayout title="Tech Briefing — Notícias, guias e prompts para aplicar IA de verdade" description="Notícias filtradas, guias práticos, prompts gratuitos, reviews e comparativos para aplicar IA no trabalho, no negócio e nos produtos digitais." active="Notícias" impactSiteVerification="ef23250f-43c7-4882-b520-044d5c8285f9">

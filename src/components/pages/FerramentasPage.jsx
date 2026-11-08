@@ -231,6 +231,7 @@ function App({ tools = [] }){
         desc: tool.description,
         stars: '★'.repeat(Math.round(tool.rating)) + '☆'.repeat(Math.max(0, 5 - Math.round(tool.rating))),
         aff: tool.affiliate,
+        href: (tool.url && tool.url !== '/ferramentas') ? tool.url : (urlMap[tool.name] || '/ferramentas/'),
       });
       return acc;
     }, {});

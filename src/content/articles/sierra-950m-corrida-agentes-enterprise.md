@@ -8,8 +8,7 @@ author: Lucas Andrade
 date: 2026-05-13T00:00:00.000Z
 readTime: 8 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1633412802994-5c058f151b66?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-ai-small-business.png"
 tags:
   - Agentes enterprise
   - Customer experience

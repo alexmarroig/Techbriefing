@@ -65,40 +65,46 @@ function normalizeLocalArticle(entry: any): MergedArticle {
 function normalizeSanityArticle(entry: any, existing?: MergedArticle): MergedArticle {
   const slug = String(entry.slug || '').trim();
   const href = `/artigos/${slug}/`;
-  const title = entry.title || existing?.title || '';
-  const category = entry.category || existing?.category || 'IA Aplicada';
+  const isLocal = existing?.source === 'local';
+  const title = (isLocal ? existing?.title : entry.title) || entry.title || existing?.title || '';
+  const category = (isLocal ? existing?.category : entry.category) || entry.category || existing?.category || 'IA Aplicada';
 
   // Prefer usable local curated image or usable Sanity image without losing valid assets to null duplicates
   const candidateImage =
-    (existing?.source === 'local' && isUsableImageUrl(existing.image) ? existing.image : null) ||
+    (isLocal && isUsableImageUrl(existing.image) ? existing.image : null) ||
     (isUsableImageUrl(entry.image) ? entry.image : null) ||
     (existing && isUsableImageUrl(existing.image) ? existing.image : null);
 
   return {
-    _id: entry._id || existing?._id || `sanity-${slug}`,
+    _id: existing?._id || entry._id || `sanity-${slug}`,
     slug,
     href,
     url: href,
     title,
-    description: entry.description || existing?.description || '',
+    description: (isLocal ? existing?.description : entry.description) || entry.description || existing?.description || '',
     category,
-    author: entry.author || existing?.author || 'Equipe Tech Briefing',
-    date: toIsoDate(entry.date || existing?.date),
-    readTime: entry.readTime || existing?.readTime || '6 min',
-    featured: Boolean(entry.featured ?? existing?.featured),
+    author: (isLocal ? existing?.author : entry.author) || entry.author || existing?.author || 'Equipe Tech Briefing',
+    date: toIsoDate((isLocal ? existing?.date : entry.date) || entry.date || existing?.date),
+    readTime: (isLocal ? existing?.readTime : entry.readTime) || entry.readTime || existing?.readTime || '6 min',
+    featured: Boolean(isLocal ? existing?.featured : (entry.featured ?? existing?.featured)),
     image: resolveArticleImage({
       slug,
       image: candidateImage,
       title,
       category,
     }),
-    tags: Array.isArray(entry.tags) && entry.tags.length > 0 ? entry.tags : (existing?.tags || []),
-    faq: Array.isArray(entry.faq) && entry.faq.length > 0 ? entry.faq : (existing?.faq || []),
-    discussionPrompts:
-      Array.isArray(entry.discussionPrompts) && entry.discussionPrompts.length > 0
-        ? entry.discussionPrompts
-        : (existing?.discussionPrompts || []),
-    source: 'sanity',
+    tags: (isLocal && Array.isArray(existing?.tags) && existing.tags.length > 0)
+      ? existing.tags
+      : (Array.isArray(entry.tags) && entry.tags.length > 0 ? entry.tags : (existing?.tags || [])),
+    faq: (isLocal && Array.isArray(existing?.faq) && existing.faq.length > 0)
+      ? existing.faq
+      : (Array.isArray(entry.faq) && entry.faq.length > 0 ? entry.faq : (existing?.faq || [])),
+    discussionPrompts: (isLocal && Array.isArray(existing?.discussionPrompts) && existing.discussionPrompts.length > 0)
+      ? existing.discussionPrompts
+      : (Array.isArray(entry.discussionPrompts) && entry.discussionPrompts.length > 0
+          ? entry.discussionPrompts
+          : (existing?.discussionPrompts || [])),
+    source: isLocal ? 'local' : 'sanity',
   };
 }
 

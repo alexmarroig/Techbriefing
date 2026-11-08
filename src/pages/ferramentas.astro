@@ -3,11 +3,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import FerramentasPage from '../components/pages/FerramentasPage.jsx';
 import { client } from '../sanity/lib/client';
 
-const fetchedTools = await client.fetch(`*[_type == "tool"]`);
-const tools = fetchedTools.map((entry) => ({
-  slug: entry.slug.current,
-  ...entry,
-}));
+const fetchedTools = await client.fetch(`*[_type == "tool"]`).catch(() => []);
+const toolsBySlug = new Map();
+for (const entry of fetchedTools || []) {
+  const key = entry?.slug?.current || entry?.name;
+  if (!key || toolsBySlug.has(key)) continue;
+  toolsBySlug.set(key, {
+    slug: entry?.slug?.current || key,
+    ...entry,
+  });
+}
+const tools = [...toolsBySlug.values()];
 ---
 
 <BaseLayout title="Ferramentas Recomendadas - Tech Briefing" description="Ferramentas de IA, automação e produtividade avaliadas para uso profissional." active="Ferramentas">

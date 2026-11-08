@@ -8,8 +8,7 @@ author: Thiago Mendes
 date: 2026-05-12T00:00:00.000Z
 readTime: 8 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-ai-small-business.png"
 tags:
   - Consultoria
   - Agentes de IA

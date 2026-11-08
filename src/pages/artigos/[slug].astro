@@ -48,15 +48,18 @@ const sanityEntry = sanityWithBody ? {
 const localArticles = await getCollection('articles');
 const localEntry = localArticles.find((article) => article.id === slug);
 
-const entry = sanityEntry ? {
-  ...localEntry?.data,
+const entry = localEntry ? {
   ...sanityEntry,
-  image: localEntry?.data?.image || sanityEntry.image,
-  faq: (Array.isArray(sanityEntry.faq) && sanityEntry.faq.length > 0) ? sanityEntry.faq : (localEntry?.data?.faq || []),
-  discussionPrompts: localEntry?.data?.discussionPrompts || [],
-} : (localEntry ? {
   ...localEntry.data,
+  image: localEntry.data.image || sanityEntry?.image,
+  tags: (Array.isArray(localEntry.data.tags) && localEntry.data.tags.length > 0) ? localEntry.data.tags : (sanityEntry?.tags || []),
+  faq: (Array.isArray(localEntry.data.faq) && localEntry.data.faq.length > 0) ? localEntry.data.faq : (sanityEntry?.faq || []),
+  discussionPrompts: (Array.isArray(localEntry.data.discussionPrompts) && localEntry.data.discussionPrompts.length > 0) ? localEntry.data.discussionPrompts : [],
   body: null,
+} : (sanityEntry ? {
+  ...sanityEntry,
+  faq: Array.isArray(sanityEntry.faq) ? sanityEntry.faq : [],
+  discussionPrompts: [],
 } : null);
 
 if (!entry) return Astro.redirect('/404');
@@ -74,8 +77,7 @@ const ogImage = resolveOgImage({
   title,
   category,
 });
-const hasSanityBody = Array.isArray(body) && body.length > 0;
-const localRender = localEntry && !hasSanityBody ? await render(localEntry) : null;
+const localRender = localEntry ? await render(localEntry) : null;
 const LocalContent = localRender?.Content;
 const formattedDate = new Intl.DateTimeFormat('pt-BR', {
   day: '2-digit',
@@ -180,8 +182,7 @@ if (faqJsonLd) schemas.push(faqJsonLd);
 
       <div class="seo-layout">
         <div class="seo-content">
-          {body ? <PortableTextRenderer value={body} /> : null}
-          {LocalContent ? <LocalContent /> : null}
+          {LocalContent ? <LocalContent /> : (body ? <PortableTextRenderer value={body} /> : null)}
           <AuthorBio author={author} />
 
           {discussionPrompts?.length > 0 && (

@@ -9,8 +9,7 @@ author: Lucas Andrade
 date: 2026-05-20T00:00:00.000Z
 readTime: 15 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-autonomous-agents.png"
 tags:
   - Agentes de IA
   - LangGraph
@@ -24,7 +23,6 @@ tags:
 
 ## Resumo rápido
 
-![Ilustração visual para: Comparativo Definitivo: Qual Framework de Agentes de IA Usar em 2026](https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200)
 
 
 LangGraph, CrewAI, Flowise, n8n, Make, Zapier, Relevance AI ou AutoGPT? Análise honesta com tabela comparativa, matriz de decisão e recomendações por perfil e caso de uso.

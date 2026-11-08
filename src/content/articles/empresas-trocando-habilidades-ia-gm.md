@@ -8,8 +8,7 @@ author: Lucas Andrade
 date: 2026-05-13T00:00:00.000Z
 readTime: 7 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-ai-small-business.png"
 tags:
   - Carreira em IA
   - Automação

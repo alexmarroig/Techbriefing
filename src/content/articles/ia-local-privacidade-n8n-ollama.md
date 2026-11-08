@@ -9,8 +9,7 @@ author: Lucas Andrade
 date: 2026-05-25T00:00:00.000Z
 readTime: 7 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1518932945647-7a1c969f8be2?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-n8n-agents.png"
 tags:
   - Automação
   - n8n

@@ -8,8 +8,7 @@ author: Mariana Costa
 date: 2026-05-13T00:00:00.000Z
 readTime: 6 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-strategy-business.png"
 tags:
   - Genesis AI
   - Robótica

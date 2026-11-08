@@ -8,8 +8,7 @@ author: Lucas Andrade
 date: 2026-05-17T00:00:00.000Z
 readTime: 14 min
 featured: true
-image: >-
-  https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-radar-tech-default.png"
 tags:
   - Agentes de IA
   - VentureBeat AI
@@ -17,7 +16,6 @@ tags:
 
 ## Resumo rápido
 
-![Ilustração visual para: 12 movimentos de IA para acompanhar](https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200)
 
 
 Uma curadoria em portugues com as notecias de tecnologia mais relevantes do dia, traduzidas em impacto pretico, oportunidade e preximo passo.

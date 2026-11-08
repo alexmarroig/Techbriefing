@@ -1,22 +1,47 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
 import { client } from '../../sanity/lib/client';
 import PortableTextRenderer from '../../components/PortableTextRenderer.jsx';
 
 export async function getStaticPaths() {
-  const glossarios = await client.fetch(`*[_type == "glossario"]{ "slug": slug.current }`);
-  const uniqueSlugs = [...new Set(glossarios.map(c => c.slug))];
+  const [glossarios, localGlossarios] = await Promise.all([
+    client.fetch(`*[_type == "glossario"]{ "slug": slug.current }`).catch(() => []),
+    getCollection('glossario').catch(() => []),
+  ]);
+  const uniqueSlugs = [
+    ...new Set([
+      ...localGlossarios.map((c) => c.id.replace(/\.md$/i, '')),
+      ...(glossarios || []).map((c: any) => c.slug).filter(Boolean),
+    ]),
+  ];
   return uniqueSlugs.map((slug) => ({
     params: { slug },
   }));
 }
 
 const { slug } = Astro.params;
-const entry = await client.fetch(`*[_type == "glossario" && slug.current == $slug][0]`, { slug });
+const localGlossarios = await getCollection('glossario').catch(() => []);
+const localEntry = localGlossarios.find((c) => c.id.replace(/\.md$/i, '') === slug);
+const sanityEntry = !localEntry
+  ? await client.fetch(`*[_type == "glossario" && slug.current == $slug][0]`, { slug }).catch(() => null)
+  : null;
+
+const entry = localEntry
+  ? {
+      title: localEntry.data.title,
+      description: localEntry.data.description,
+      author: localEntry.data.author,
+      date: localEntry.data.date,
+      body: null,
+    }
+  : sanityEntry;
 
 if (!entry) return Astro.redirect('/404');
 
 const { title, description, author, date, body } = entry;
+const localRender = localEntry ? await render(localEntry) : null;
+const LocalContent = localRender?.Content;
 const formattedDate = date ? new Intl.DateTimeFormat('pt-BR', {
   day: '2-digit',
   month: 'short',
@@ -61,7 +86,7 @@ const breadcrumbJsonLd = {
       </header>
 
       <div class="seo-content">
-        {body ? <PortableTextRenderer value={body} /> : null}
+        {LocalContent ? <LocalContent /> : (body ? <PortableTextRenderer value={body} /> : null)}
       </div>
     </div>
   </article>

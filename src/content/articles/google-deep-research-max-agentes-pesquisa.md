@@ -10,8 +10,7 @@ author: Mariana Costa
 date: 2026-05-13T00:00:00.000Z
 readTime: 6 min
 featured: false
-image: >-
-  https://images.unsplash.com/photo-1531297172864-742c65f84b65?auto=format&fit=crop&q=80&w=1200
+image: "/images/article-autonomous-agents.png"
 tags:
   - Google
   - Deep Research
