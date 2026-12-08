@@ -1,3 +1,4 @@
+import { formatEditorialDate } from '../../lib/editorial-dates.mjs';
 import React from 'react';
 
 
@@ -277,7 +278,7 @@ function Body(){
 }
 
 
-function App(){
+function App({ datePublished, dateModified } = {}){
   return(
     <>
       <ProgressBar/>
@@ -300,9 +301,9 @@ function App(){
             </div>
             <div className="art-meta-divider"/>
             <div className="art-meta-items">
-              {[{l:'Publicado',v:'29 abr 2026'},{l:'Atualizado',v:'29 abr 2026'},{l:'Leitura',v:'12 min'}].map((m,i)=>(
-                <div className="art-meta-item" key={i}><span className="art-meta-label">{m.l}</span><span className="art-meta-val">{m.v}</span></div>
-              ))}
+              {datePublished && <div className="art-meta-item"><span className="art-meta-label">Publicado</span><time className="art-meta-val" dateTime={datePublished}>{formatEditorialDate(datePublished)}</time></div>}
+              {dateModified && <div className="art-meta-item"><span className="art-meta-label">Atualizado</span><time className="art-meta-val" dateTime={dateModified}>{formatEditorialDate(dateModified)}</time></div>}
+              <div className="art-meta-item"><span className="art-meta-label">Leitura</span><span className="art-meta-val">12 min</span></div>
             </div>
           </div>
           <div className="art-share">

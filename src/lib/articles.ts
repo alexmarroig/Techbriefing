@@ -1,3 +1,4 @@
+import { normalizeEditorialDate, latestEditorialDateFirst } from './editorial-dates.mjs';
 import { getCollection } from 'astro:content';
 import { client } from '../sanity/lib/client';
 import { allArticlesQuery } from '../sanity/lib/queries';
@@ -12,7 +13,7 @@ export type MergedArticle = {
   description: string;
   category: string;
   author: string;
-  date: string;
+  date: string | undefined;
   readTime: string;
   featured: boolean;
   image: string;
@@ -25,10 +26,6 @@ export type MergedArticle = {
   source: 'local' | 'sanity';
 };
 
-function toIsoDate(value: unknown) {
-  const date = value ? new Date(value as string | Date) : new Date();
-  return Number.isNaN(date.valueOf()) ? new Date().toISOString() : date.toISOString();
-}
 
 function normalizeLocalArticle(entry: any): MergedArticle {
   const slug = entry.id;
@@ -43,7 +40,7 @@ function normalizeLocalArticle(entry: any): MergedArticle {
     description: data.description,
     category: data.category || 'IA Aplicada',
     author: data.author || 'Equipe Tech Briefing',
-    date: toIsoDate(data.date),
+    date: normalizeEditorialDate(data.date),
     readTime: data.readTime || '6 min',
     featured: Boolean(data.featured),
     image: resolveArticleImage({
@@ -84,7 +81,7 @@ function normalizeSanityArticle(entry: any, existing?: MergedArticle): MergedArt
     description: (isLocal ? existing?.description : entry.description) || entry.description || existing?.description || '',
     category,
     author: (isLocal ? existing?.author : entry.author) || entry.author || existing?.author || 'Equipe Tech Briefing',
-    date: toIsoDate((isLocal ? existing?.date : entry.date) || entry.date || existing?.date),
+    date: normalizeEditorialDate((isLocal ? existing?.date : entry.date) || entry.date || existing?.date),
     readTime: (isLocal ? existing?.readTime : entry.readTime) || entry.readTime || existing?.readTime || '6 min',
     featured: Boolean(isLocal ? existing?.featured : (entry.featured ?? existing?.featured)),
     image: resolveArticleImage({
@@ -129,7 +126,7 @@ export async function getMergedArticles(): Promise<MergedArticle[]> {
   }
 
   return [...bySlug.values()].sort(
-    (a, b) => new Date(b.date).valueOf() - new Date(a.date).valueOf()
+    latestEditorialDateFirst
   );
 }
 
@@ -166,7 +163,7 @@ export async function getMergedArchiveItems() {
       description: data.description,
       category: 'Comparativo',
       author: data.author || 'Equipe Tech Briefing',
-      date: toIsoDate(data.date),
+      date: normalizeEditorialDate(data.date),
       readTime: data.readTime || '8 min',
       featured: Boolean(data.featured),
       image: resolveArticleImage({
@@ -191,7 +188,7 @@ export async function getMergedArchiveItems() {
       description: entry.description || existing?.description,
       category: 'Comparativo',
       author: entry.author || existing?.author || 'Equipe Tech Briefing',
-      date: toIsoDate(entry.date || existing?.date),
+      date: normalizeEditorialDate(entry.date || existing?.date),
       readTime: entry.readTime || existing?.readTime || '8 min',
       featured: Boolean(entry.featured ?? existing?.featured),
       image: resolveArticleImage({
@@ -211,5 +208,5 @@ export async function getMergedArchiveItems() {
       url: `/artigos/${entry.slug}/`,
     })),
     ...compBySlug.values(),
-  ].sort((a, b) => new Date(b.date).valueOf() - new Date(a.date).valueOf());
+  ].sort(latestEditorialDateFirst);
 }

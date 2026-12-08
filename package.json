@@ -22,6 +22,8 @@
     "audit:editorial": "node scripts/audit-editorial.mjs",
     "llms:index": "node scripts/generate-llms-index.mjs",
     "test:editorial": "node scripts/test-editorial-automation.mjs",
+    "test:seo-dates": "node --test scripts/test-editorial-dates.mjs",
+    "audit:seo-dates": "node scripts/audit-built-editorial-dates.mjs",
     "quality:content": "npm.cmd run test:editorial && npm.cmd run audit:editorial && npm.cmd run audit:generated-images",
     "generate:50-articles": "node scripts/generate-50-aio-articles.mjs",
     "generate:100-articles": "node scripts/generate-100-local-articles.mjs",

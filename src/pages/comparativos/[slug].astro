@@ -1,4 +1,5 @@
 ---
+import { editorialDates, formatEditorialDate } from '../../lib/editorial-dates.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ComparativoPage from '../../components/pages/ComparativoPage.jsx';
 import AuthorBio from '../../components/AuthorBio.astro';
@@ -35,7 +36,7 @@ const data = {
   title: localEntry?.data?.title || sanityEntry?.title,
   description: localEntry?.data?.description || sanityEntry?.description,
   author: localEntry?.data?.author || sanityEntry?.author || 'Equipe Tech Briefing',
-  date: localEntry?.data?.date || sanityEntry?.date || new Date(),
+  date: localEntry ? localEntry.data.date : sanityEntry?.date,
   readTime: localEntry?.data?.readTime || sanityEntry?.readTime || '8 min',
   category: localEntry?.data?.category || sanityEntry?.category || 'Comparativo',
   tools: localEntry?.data?.tools || sanityEntry?.tools || [],
@@ -54,11 +55,7 @@ const localRender = localEntry ? await render(localEntry) : null;
 const LocalContent = localRender?.Content;
 const isN8nVsMake = slug === 'n8n-vs-make';
 
-const formattedDate = new Intl.DateTimeFormat('pt-BR', {
-  day: '2-digit',
-  month: 'short',
-  year: 'numeric',
-}).format(new Date(date));
+const { datePublished, dateModified } = editorialDates(date, localEntry ? localEntry.data.dateModified : sanityEntry?.dateModified);
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 const breadcrumbJsonLd = {
@@ -82,8 +79,8 @@ const otherComparativos = localComparativos
   image={image}
   active="Comparativo"
   type="article"
-  publishedTime={date ? new Date(date).toISOString() : ''}
-  modifiedTime={date ? new Date(date).toISOString() : ''}
+  publishedTime={datePublished}
+  modifiedTime={dateModified}
   author={author}
   category={category}
   tags={tools}
@@ -91,7 +88,7 @@ const otherComparativos = localComparativos
   jsonLd={[breadcrumbJsonLd]}
 >
   {isN8nVsMake ? (
-    <ComparativoPage entry={{ slug, ...data, image }} client:load />
+    <ComparativoPage datePublished={datePublished} dateModified={dateModified} client:load />
   ) : (
     <>
       <div class="bc">
@@ -146,8 +143,14 @@ const otherComparativos = localComparativos
               </div>
             </div>
             <div class="art-meta-sep" />
-            <div class="art-meta-item">Publicado em <span>{formattedDate}</span></div>
-            <div class="art-meta-sep" />
+            {datePublished && <>
+              <div class="art-meta-item">Publicado em <time datetime={datePublished}>{formatEditorialDate(datePublished)}</time></div>
+              <div class="art-meta-sep" />
+            </>}
+            {dateModified && <>
+              <div class="art-meta-item">Atualizado em <time datetime={dateModified}>{formatEditorialDate(dateModified)}</time></div>
+              <div class="art-meta-sep" />
+            </>}
             <div class="art-meta-item"><span>{readTime}</span> de leitura</div>
           </div>
         </div>

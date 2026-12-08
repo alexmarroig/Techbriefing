@@ -1,3 +1,4 @@
+import { formatEditorialDate } from '../../lib/editorial-dates.mjs';
 import React from 'react';
 
 const TWEAK_DEFAULTS = {
@@ -89,8 +90,7 @@ const TOOLS = [
 const FALLBACK_ARTICLE_IMAGE = '/images/article-strategy-business.png';
 
 function formatArticleDate(date, opts = { day: '2-digit', month: 'short' }) {
-  if (!date) return '';
-  return new Date(date).toLocaleDateString('pt-BR', opts);
+  return formatEditorialDate(date, opts);
 }
 
 /* ── COMPONENTS ─────────────────────────────────────────── */
@@ -580,7 +580,7 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
     FEATURED.title = featuredArticle.title;
     FEATURED.excerpt = featuredArticle.description;
     FEATURED.author = featuredArticle.author;
-    FEATURED.date = new Date(featuredArticle.date).toLocaleDateString('pt-BR', {
+    FEATURED.date = formatEditorialDate(featuredArticle.date, {
       day: '2-digit',
       month: 'short',
       year: 'numeric'
@@ -597,7 +597,7 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
       tag: a.category || 'IA Aplicada',
       v: a.category?.includes('Agente') ? 'c' : 'a',
       title: a.title,
-      date: new Date(a.date).toLocaleDateString('pt-BR', {
+      date: formatEditorialDate(a.date, {
         day: '2-digit',
         month: 'short'
       }),

@@ -58,6 +58,12 @@ export default defineType({
       validation: (Rule) => Rule.required(),
     }),
     defineField({
+      name: 'dateModified',
+      title: 'Última atualização editorial (opcional)',
+      type: 'datetime',
+      description: 'Preencha só quando o conteúdo tiver mudado de forma substancial.',
+    }),
+    defineField({
       name: 'readTime',
       title: 'Tempo de leitura',
       type: 'string',
