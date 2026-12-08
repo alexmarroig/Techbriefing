@@ -39,6 +39,30 @@ for (const pathname of sitemapPaths) {
       routeCounts[articleRoute[1]]++;
       assert.equal(article.length, 1, pathname);
       const { datePublished, dateModified } = article[0];
+      const canonical = document.querySelector('link[rel="canonical"]')?.href;
+      assert.equal(canonical, new URL(pathname, 'https://www.techbriefing.com.br').href, pathname);
+      assert.equal(article[0].url, canonical, pathname);
+      const alternate = [...document.querySelectorAll('link[rel="alternate"][type="text/plain"], link[rel="alternate"][type="text/markdown"]')];
+      const plainPath = pathname.replace(/\/$/, '') + '.txt';
+      const plainText = await readFile(join(dir, plainPath), 'utf8').catch((error) => {
+        if (error.code !== 'ENOENT') throw error;
+        return null;
+      });
+      if (plainText === null || articleRoute[1] !== 'artigos') {
+        assert.equal(alternate.length, 0, pathname + ': formato anunciado sem arquivo publicado');
+      } else {
+        assert.equal(alternate.length, 1, pathname);
+        assert.equal(alternate[0].type, 'text/plain', pathname);
+        assert.equal(alternate[0].href, new URL(plainPath, canonical).href, pathname);
+        assert.equal(plainText.match(/^- Data: (\d{4}-\d{2}-\d{2})$/m)?.[1], datePublished?.slice(0, 10), pathname);
+        assert.equal(plainText.match(/^- Atualizado em: (\d{4}-\d{2}-\d{2})$/m)?.[1], dateModified?.slice(0, 10), pathname);
+      }
+      if (articleRoute[1] === 'comparativos') {
+        const crumbs = schemas.find((schema) => schema['@type'] === 'BreadcrumbList')?.itemListElement;
+        assert.equal(crumbs?.[1]?.item, new URL('/arquivo/', canonical).href, pathname);
+        assert.equal(crumbs?.[2]?.item, canonical, pathname);
+        assert.ok(document.querySelector('main nav[aria-label="Breadcrumb"] a[href="/arquivo/"]'), pathname);
+      }
       if (dateModified) assert.ok(datePublished && dateModified > datePublished, pathname);
       for (const [value, selector] of [
         [datePublished, 'meta[property="article:published_time"]'],

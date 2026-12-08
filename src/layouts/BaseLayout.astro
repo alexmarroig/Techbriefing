@@ -13,6 +13,7 @@ const {
   type = 'website',
   publishedTime,
   modifiedTime,
+  plainTextHref,
   author = 'Nexora Systems',
   category,
   tags = [],
@@ -112,7 +113,7 @@ const schemas = [
     <meta name="robots" content={robots} />
     <meta name="theme-color" content="#0a0a0b" />
     <meta name="color-scheme" content="dark light" />
-    {type === 'article' && <link rel="alternate" type="text/markdown" href={canonical.replace(/\/$/, '') + '.txt'} />}
+    {plainTextHref && <link rel="alternate" type="text/plain" href={new URL(plainTextHref, Astro.site ?? Astro.url).toString()} />}
     {impactSiteVerification && <meta name="impact-site-verification" value={impactSiteVerification} />}
     <link rel="canonical" href={canonical} />
     <meta property="og:site_name" content={siteName} />

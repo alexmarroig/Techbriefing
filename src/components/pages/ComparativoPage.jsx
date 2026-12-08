@@ -282,13 +282,13 @@ function App({ datePublished, dateModified } = {}){
   return(
     <>
       <ProgressBar/>
-      <div className="bc"><div className="wrap"><div className="bc-inner">
+      <div className="bc"><div className="wrap"><nav className="bc-inner" aria-label="Breadcrumb">
         <a href="/" className="bc-a">Home</a>
         <span className="bc-sep">›</span>
-        <a href="/comparativos/n8n-vs-make/" className="bc-a">Comparativos</a>
+        <a href="/arquivo/" className="bc-a">Arquivo</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">n8n vs Make</span>
-      </div></div></div>
+      </nav></div></div>
       <header className="art-header">
         <div className="art-header-inner">
           <div className="art-tags"><span className="pill a">Comparativo</span><span className="pill">Automação</span><span className="pill">Ferramentas</span></div>
