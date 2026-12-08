@@ -10,20 +10,16 @@ export function getStaticPaths() {
 }
 
 const { pillar } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 const jsonLd = [
   {
     '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: pillar.title,
+    '@type': 'WebPage',
+    '@id': canonical + '#webpage',
+    url: canonical,
+    name: pillar.title,
     description: pillar.description,
-    author: {
-      '@type': 'Organization',
-      name: 'Tech Briefing',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Tech Briefing',
-    },
+    isPartOf: { '@id': 'https://www.techbriefing.com.br/#website' },
     inLanguage: 'pt-BR',
   },
 ];
@@ -33,8 +29,6 @@ const jsonLd = [
   title={`${pillar.title} | Tech Briefing`}
   description={pillar.description}
   active="Guias"
-  type="article"
-  category="Página-pilar"
   jsonLd={jsonLd}
 >
   <section class="legal-page pillar-page">

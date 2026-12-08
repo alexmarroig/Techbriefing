@@ -1,4 +1,5 @@
 ---
+import { formatEditorialDate } from '../lib/editorial-dates.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getMergedArticles } from '../lib/articles';
 
@@ -34,7 +35,7 @@ const articles = allArticles.filter((a) => {
             <div class="latest-body">
               <div class="latest-kicker">
                 <span>{article.category || 'Automação'}</span>
-                <span>{new Date(article.date).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short' })}</span>
+                {article.date && <time datetime={article.date}>{formatEditorialDate(article.date, { day: '2-digit', month: 'short' })}</time>}
               </div>
               <h2 class="latest-title">{article.title}</h2>
               <p class="latest-desc">{article.description}</p>

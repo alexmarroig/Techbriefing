@@ -1,3 +1,4 @@
+import { formatEditorialDate } from '../../lib/editorial-dates.mjs';
 import React from 'react';
 
 
@@ -277,17 +278,17 @@ function Body(){
 }
 
 
-function App(){
+function App({ datePublished, dateModified } = {}){
   return(
     <>
       <ProgressBar/>
-      <div className="bc"><div className="wrap"><div className="bc-inner">
+      <div className="bc"><div className="wrap"><nav className="bc-inner" aria-label="Breadcrumb">
         <a href="/" className="bc-a">Home</a>
         <span className="bc-sep">›</span>
-        <a href="/comparativos/n8n-vs-make/" className="bc-a">Comparativos</a>
+        <a href="/arquivo/" className="bc-a">Arquivo</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">n8n vs Make</span>
-      </div></div></div>
+      </nav></div></div>
       <header className="art-header">
         <div className="art-header-inner">
           <div className="art-tags"><span className="pill a">Comparativo</span><span className="pill">Automação</span><span className="pill">Ferramentas</span></div>
@@ -300,9 +301,9 @@ function App(){
             </div>
             <div className="art-meta-divider"/>
             <div className="art-meta-items">
-              {[{l:'Publicado',v:'29 abr 2026'},{l:'Atualizado',v:'29 abr 2026'},{l:'Leitura',v:'12 min'}].map((m,i)=>(
-                <div className="art-meta-item" key={i}><span className="art-meta-label">{m.l}</span><span className="art-meta-val">{m.v}</span></div>
-              ))}
+              {datePublished && <div className="art-meta-item"><span className="art-meta-label">Publicado</span><time className="art-meta-val" dateTime={datePublished}>{formatEditorialDate(datePublished)}</time></div>}
+              {dateModified && <div className="art-meta-item"><span className="art-meta-label">Atualizado</span><time className="art-meta-val" dateTime={dateModified}>{formatEditorialDate(dateModified)}</time></div>}
+              <div className="art-meta-item"><span className="art-meta-label">Leitura</span><span className="art-meta-val">12 min</span></div>
             </div>
           </div>
           <div className="art-share">

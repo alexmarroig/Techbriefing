@@ -1,4 +1,5 @@
 ---
+import { editorialDates, formatEditorialDate } from '../../lib/editorial-dates.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { client } from '../../sanity/lib/client';
 import { articleBySlugQuery } from '../../sanity/lib/queries';
@@ -30,6 +31,7 @@ const sanityEntries = await client.fetch(`
     category,
     author,
     date,
+    dateModified,
     readTime,
     featured,
     "image": image.asset->url,
@@ -65,6 +67,7 @@ const entry = localEntry ? {
 if (!entry) return Astro.redirect('/404');
 
 const { title, description, category, author, date, readTime, tags, faq = [], discussionPrompts = [], body } = entry;
+const { datePublished, dateModified } = editorialDates(date, localEntry ? localEntry.data.dateModified : entry.dateModified);
 const image = resolveArticleImage({
   slug,
   image: entry.image,
@@ -79,11 +82,6 @@ const ogImage = resolveOgImage({
 });
 const localRender = localEntry ? await render(localEntry) : null;
 const LocalContent = localRender?.Content;
-const formattedDate = new Intl.DateTimeFormat('pt-BR', {
-  day: '2-digit',
-  month: 'short',
-  year: 'numeric',
-}).format(new Date(date));
 const articleUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
@@ -95,43 +93,6 @@ const breadcrumbJsonLd = {
   ],
 };
 
-const articleJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: title,
-  description: description,
-  image: ogImage ? new URL(ogImage, Astro.site ?? Astro.url).toString() : undefined,
-  author: {
-    '@type': 'Person',
-    name: author,
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Tech Briefing',
-    logo: {
-      '@type': 'ImageObject',
-      url: new URL('/favicon.ico', Astro.site ?? Astro.url).toString()
-    }
-  },
-  datePublished: new Date(date).toISOString(),
-  dateModified: new Date(date).toISOString(),
-};
-
-const faqJsonLd = faq && faq.length > 0 ? {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faq.map((item: any) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer
-    }
-  }))
-} : null;
-
-const schemas = [breadcrumbJsonLd, articleJsonLd];
-if (faqJsonLd) schemas.push(faqJsonLd);
 ---
 
 <BaseLayout
@@ -140,13 +101,14 @@ if (faqJsonLd) schemas.push(faqJsonLd);
   image={ogImage}
   active="Artigo"
   type="article"
-  publishedTime={new Date(date).toISOString()}
-  modifiedTime={new Date(date).toISOString()}
+  publishedTime={datePublished}
+  modifiedTime={dateModified}
+  plainTextHref={localEntry ? `/artigos/${slug}.txt` : undefined}
   author={author}
   category={category}
   tags={tags}
   faq={faq}
-  jsonLd={schemas}
+  jsonLd={[breadcrumbJsonLd]}
 >
   <div class="article-progress" aria-hidden="true"></div>
 
@@ -169,7 +131,8 @@ if (faqJsonLd) schemas.push(faqJsonLd);
         <p>{description}</p>
         <div class="seo-meta">
           <span class="author-link">{author}</span>
-          <span>{formattedDate}</span>
+          {datePublished && <time datetime={datePublished}>{formatEditorialDate(datePublished)}</time>}
+          {dateModified && <span>Atualizado em <time datetime={dateModified}>{formatEditorialDate(dateModified)}</time></span>}
           <span>{readTime} de leitura</span>
         </div>
       </header>

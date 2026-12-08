@@ -1,6 +1,11 @@
+import { normalizeEditorialDate } from './lib/editorial-dates.mjs';
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+
+const editorialDate = z.union([z.string(), z.date()])
+  .refine((value) => Boolean(normalizeEditorialDate(value)), 'Use uma data editorial válida com fuso quando houver hora.')
+  .pipe(z.coerce.date());
 
 const article = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
@@ -9,7 +14,8 @@ const article = defineCollection({
     description: z.string(),
     category: z.string(),
     author: z.string(),
-    date: z.coerce.date(),
+    date: editorialDate,
+    dateModified: editorialDate.optional(),
     readTime: z.string(),
     featured: z.boolean().default(false),
     image: z.string().optional(),
@@ -34,7 +40,8 @@ const comparativo = defineCollection({
     description: z.string(),
     category: z.string().default('Comparativo'),
     author: z.string(),
-    date: z.coerce.date(),
+    date: editorialDate,
+    dateModified: editorialDate.optional(),
     readTime: z.string(),
     featured: z.boolean().default(false),
     image: z.string().optional(),
@@ -88,7 +95,8 @@ const glossario = defineCollection({
     title: z.string(),
     description: z.string(),
     author: z.string().default('Tech Briefing'),
-    date: z.coerce.date(),
+    date: editorialDate,
+    dateModified: editorialDate.optional(),
   }),
 });
 
