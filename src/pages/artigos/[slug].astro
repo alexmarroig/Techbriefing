@@ -95,6 +95,7 @@ const breadcrumbJsonLd = {
   ],
 };
 
+const isSourceBasedTeamNews = author === 'Equipe Tech Briefing' && localEntry?.data.editorialType === 'news' && Boolean(localEntry.data.sourceUrl);
 const articleJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -130,7 +131,7 @@ const faqJsonLd = faq && faq.length > 0 ? {
   }))
 } : null;
 
-const schemas = [breadcrumbJsonLd, articleJsonLd];
+const schemas = isSourceBasedTeamNews ? [breadcrumbJsonLd] : [breadcrumbJsonLd, articleJsonLd];
 if (faqJsonLd) schemas.push(faqJsonLd);
 ---
 
@@ -140,6 +141,7 @@ if (faqJsonLd) schemas.push(faqJsonLd);
   image={ogImage}
   active="Artigo"
   type="article"
+  articleSchemaType={isSourceBasedTeamNews ? 'NewsArticle' : 'Article'}
   publishedTime={new Date(date).toISOString()}
   modifiedTime={new Date(date).toISOString()}
   author={author}
@@ -176,14 +178,16 @@ if (faqJsonLd) schemas.push(faqJsonLd);
 
       {image && (
         <figure class="seo-hero-image">
-          <img src={image} alt={title} loading="eager" />
+          <img src={image} alt={localEntry?.data.image === image ? (localEntry?.data.imageAlt ?? title) : title} loading="eager" />
         </figure>
       )}
 
       <div class="seo-layout">
         <div class="seo-content">
           {LocalContent ? <LocalContent /> : (body ? <PortableTextRenderer value={body} /> : null)}
-          <AuthorBio author={author} />
+          {isSourceBasedTeamNews ? (
+            <p>Notícia preparada pela Equipe Tech Briefing com base nas fontes indicadas no texto.</p>
+          ) : <AuthorBio author={author} />}
 
           {discussionPrompts?.length > 0 && (
             <aside class="discussion-prompts" aria-label="Perguntas para comentar">

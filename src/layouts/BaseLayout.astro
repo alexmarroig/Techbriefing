@@ -11,6 +11,7 @@ const {
   active = '',
   image = '/assets/og-default.webp',
   type = 'website',
+  articleSchemaType = 'Article',
   publishedTime,
   modifiedTime,
   author = 'Nexora Systems',
@@ -49,7 +50,7 @@ const schemas = [
   type === 'article'
     ? {
         '@context': 'https://schema.org',
-        '@type': 'Article',
+        '@type': articleSchemaType,
         headline: title,
         description,
         url: canonical,

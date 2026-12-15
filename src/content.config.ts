@@ -13,6 +13,7 @@ const article = defineCollection({
     readTime: z.string(),
     featured: z.boolean().default(false),
     image: z.string().optional(),
+    imageAlt: z.string().optional(),
     sourceUrl: z.string().optional(),
     sourceName: z.string().optional(),
     editorialScore: z.number().optional(),
