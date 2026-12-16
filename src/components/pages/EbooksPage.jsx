@@ -121,7 +121,7 @@ function TrustStrip(){
         <div className="trust-strip-inner">
           {[
             {ico:'📄',label:'PDF + EPUB inclusos',sub:'Leia em qualquer dispositivo'},
-            {ico:'⚡',label:'Acesso imediato',sub:'Entregue por email instantaneamente'},
+            {ico:'⚡',label:'Acesso imediato',sub:'Enviado por e-mail logo após a compra'},
             {ico:'🔒',label:'Pagamento seguro',sub:'Stripe — criptografia SSL'},
             {ico:'🔄',label:'Atualizado em 2026',sub:'Conteúdo revisado e atual'},
             {ico:'🌐',label:'Tech Briefing',sub:'Produto desenvolvido no Brasil'},
@@ -161,9 +161,9 @@ function NlStrip(){
             <form style={{display:'flex',flexDirection:'column',gap:8}} onSubmit={e=>{e.preventDefault();if(email){window.trackTechBriefingEvent?.('generate_lead',{method:'newsletter_ebooks'});setDone(true)}}}>
               <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
                 <input className="nl-strip-input" type="email" placeholder="seu@email.com" value={email} onChange={e=>setEmail(e.target.value)} required/>
-                <button type="submit" className="btn btn-fill">Quero receber →</button>
+                <button type="submit" className="btn btn-fill">Assinar a newsletter →</button>
               </div>
-              <div style={{fontFamily:'var(--mono)',fontSize:10.5,color:'var(--text-4)',letterSpacing:'.03em'}}>Newsletter editorial · Conforme LGPD · Cancele quando quiser</div>
+              <div style={{fontFamily:'var(--mono)',fontSize:10.5,color:'var(--text-4)',letterSpacing:'.03em'}}>Newsletter editorial · Em conformidade com a LGPD · Cancele quando quiser</div>
             </form>
           )}
         </div>
@@ -177,7 +177,7 @@ function App(){
   return(
     <>
       <div className="bc"><div className="wrap"><div className="bc-inner">
-        <a href="/" className="bc-a">Home</a>
+        <a href="/" className="bc-a">Início</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">Ebooks</span>
       </div></div></div>
@@ -186,7 +186,7 @@ function App(){
         <div className="wrap"><div className="hero-inner">
           <div className="hero-eyebrow"><div className="hero-eyebrow-rule"/><span className="hero-eyebrow-text">Produtos Digitais</span></div>
           <h1 className="hero-title">Conhecimento que<br/>vira <em>resultado.</em></h1>
-          <p className="hero-sub">Ebooks publicados pelo Tech Briefing, uma publicação editorial da Tech Briefing. Guias práticos para transformar IA, automação e ferramentas digitais em processo real.</p>
+          <p className="hero-sub">E-books e materiais práticos do Tech Briefing para aplicar inteligência artificial, automação e ferramentas digitais no trabalho e nos negócios.</p>
           <div className="hero-trust">
             {['PDF + EPUB inclusos','Acesso imediato','Atualizado em 2026','Feito no Brasil'].map(t=>(
               <div className="trust-item" key={t}><div className="trust-dot"/>{t}</div>

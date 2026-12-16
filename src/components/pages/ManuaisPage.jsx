@@ -46,8 +46,8 @@ export default function ManuaisPage() {
           <div className="manuals-kicker">Central de manuais</div>
           <h1>Manuais para transformar IA em produção, conteúdo, automação e venda.</h1>
           <p>
-            Aqui entram os guias práticos do Tech Briefing: voz, avatar, vídeo, agentes autônomos,
-            criação de apps, prompts, reviews com preço e ideias para transformar ferramenta em oferta real.
+            Encontre guias práticos sobre voz, avatares, vídeo, agentes autônomos, criação de apps,
+            prompts e ferramentas. Aprenda a transformar ideias em processos e soluções aplicáveis.
           </p>
           <div className="manuals-tabs" aria-label="Trilhas de manuais">
             {MANUAL_TRACKS.map((track) => <a href={`#${track.id}`} key={track.id}>{track.label}</a>)}

@@ -123,7 +123,7 @@ function Sidebar(){
         ):(
           <form onSubmit={e=>{e.preventDefault();if(email)setDone(true)}}>
             <input className="nl-mini-input" type="email" placeholder="seu@email.com" value={email} onChange={e=>setEmail(e.target.value)} required/>
-            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'10px'}}>Quero receber →</button>
+            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'10px'}}>Assinar a newsletter →</button>
           </form>
         )}
       </div>
@@ -144,7 +144,7 @@ function App({ articles = [] }){
     ARTICLES.splice(0, ARTICLES.length, ...articles.map((a, i)=>({
       cat: a.category || 'Comparativo',
       cv: a.category === 'Comparativo' ? '' : a.category?.includes('Agentes') ? 'c' : 'a',
-      title: a.title || 'Untitled',
+      title: a.title || 'Artigo sem título',
       excerpt: a.description || '',
       date: a.date ? new Date(a.date).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }) : '',
       rt: a.readTime,
@@ -176,7 +176,7 @@ function App({ articles = [] }){
   return(
     <>
       <div className="bc"><div className="wrap"><div className="bc-inner">
-        <a href="/" className="bc-a">Home</a>
+        <a href="/" className="bc-a">Início</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">Artigos</span>
       </div></div></div>
@@ -191,7 +191,7 @@ function App({ articles = [] }){
           </div>
           <div className="search-box">
             <span className="search-icon">🔍</span>
-            <input className="search-input" type="text" placeholder="Buscar artigos..." value={query} onChange={e=>setQuery(e.target.value)}/>
+            <input className="search-input" type="text" placeholder="Busque por título ou assunto" value={query} onChange={e=>setQuery(e.target.value)}/>
           </div>
         </div></div>
       </section>

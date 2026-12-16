@@ -2,9 +2,9 @@ import React from 'react';
 
 const BENEFITS = [
   {n:'01',title:'Guias que você usa segunda-feira',desc:'Sem teoria vazia. Cada edição traz pelo menos um passo acionável — algo para testar, aplicar ou adaptar no seu trabalho.'},
-  {n:'02',title:'Ferramentas testadas antes de você',desc:'Avaliamos novas ferramentas de IA antes de recomendar. Você recebe o veredito honesto, não o pitch do lançamento.'},
-  {n:'03',title:'Análise do que importa',desc:'O campo muda rápido. Filtramos o ruído e explicamos o que realmente mudou — e o que isso significa na prática.'},
-  {n:'04',title:'Curadoria de conteúdo da semana',desc:'Os melhores artigos, threads e recursos sobre IA da semana — organizados e explicados para você não precisar garimpar.'},
+  {n:'02',title:'Ferramentas avaliadas com critério',desc:'Analisamos novas ferramentas de IA antes de recomendá-las. Você recebe uma avaliação independente, não um discurso promocional.'},
+  {n:'03',title:'Análises sobre o que importa',desc:'A área muda rápido. Filtramos o excesso de informação e explicamos o que mudou — e o que isso significa na prática.'},
+  {n:'04',title:'Seleção de conteúdos da semana',desc:'Reunimos artigos, publicações e recursos relevantes sobre IA, com contexto para você acompanhar as novidades sem perder tempo procurando.'},
   {n:'05',title:'Acesso antecipado a guias',desc:'Assinantes recebem novos guias e comparativos antes de todo mundo, com links exclusivos antes da publicação.'},
   {n:'06',title:'Sem spam, nunca',desc:'Uma edição por semana. Editada com cuidado. Cancele a qualquer momento com um clique — sem confirmar nem justificar.'},
 ];
@@ -32,7 +32,7 @@ const FAQS = [
   {q:'Com que frequência você envia?',a:'Uma vez por semana, toda quinta-feira. Às vezes uma edição extra quando algo muito relevante acontece — mas nunca spam.'},
   {q:'O que está incluso em cada edição?',a:'Um guia ou análise principal, curadoria das melhores ferramentas e artigos da semana, e pelo menos uma dica acionável. Leitura de 5 a 10 minutos.'},
   {q:'Posso cancelar quando quiser?',a:'Sim. Cada e-mail tem um link de cancelamento no rodapé. Um clique, cancelado. Sem confirmar, sem justificar, sem e-mail de "você tem certeza?".'},
-  {q:'O conteúdo é pago?',a:'A newsletter é gratuita. Publicamos guias e ebooks premium separados, mas a newsletter nunca vai atrás de paywall.'},
+  {q:'A newsletter é paga?',a:'Não. A newsletter é gratuita. Alguns guias e e-books são vendidos separadamente, mas as edições semanais não exigem assinatura paga.'},
   {q:'Você vende meus dados?',a:'Não. Nunca. Usamos seus dados apenas para enviar a newsletter. Veja nossa política de privacidade para os detalhes completos.'},
 ];
 
@@ -45,9 +45,9 @@ function NlForm({compact}) {
     return (
       <div className="nl-success">
         <div className="nl-success-icon">✓</div>
-        <div className="nl-success-title">Você está dentro.</div>
+        <div className="nl-success-title">Inscrição confirmada!</div>
         <div className="nl-success-sub">
-          Confirme seu e-mail — a primeira edição chega na próxima quinta-feira.
+          Confira sua caixa de entrada: a primeira edição chega na próxima quinta-feira.
         </div>
       </div>
     );
@@ -103,11 +103,11 @@ function NlForm({compact}) {
           fontSize:15
         }}
       >
-        Quero receber toda semana →
+        Quero receber a newsletter →
       </button>
 
       <div className="nl-form-note" style={{textAlign:'center',marginTop:14}}>
-        Gratuita · Cancele quando quiser · LGPD compliant · Nunca spam
+        Gratuita · Cancele quando quiser · Em conformidade com a LGPD · Sem spam
       </div>
     </form>
   );

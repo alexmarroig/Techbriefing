@@ -30,14 +30,14 @@ const CATS = [
   {num:'01',name:'Notícias e ideias',nameEm:'para aplicar IA',desc:'O que mudou, por que importa e como transformar em ação real',href:'/arquivo'},
   {num:'02',name:'Guias e',nameEm:'manuais',desc:'Tutoriais práticos para criar voz, vídeo, agentes, apps e automações',href:'/guias'},
   {num:'03',name:'Prompts',nameEm:'essenciais',desc:'Modelos copiáveis para trabalhar melhor com IA em qualquer etapa',href:'/prompts'},
-  {num:'04',name:'Ferramentas e',nameEm:'reviews',desc:'Análises para escolher stack sem cair em demo bonita',href:'/ferramentas'},
+  {num:'04',name:'Ferramentas e',nameEm:'avaliações',desc:'Análises criteriosas para escolher as ferramentas certas, além das demonstrações',href:'/ferramentas'},
   {num:'05',name:'Agentes e',nameEm:'automação',desc:'Arquitetura, processos, limites e implementação operacional',href:'/agentes'},
 ];
 
 const GUIDES = [
   {tag:'Manual',v:'a',title:'Como criar voz com IA e usar em conteúdo, aulas e anúncios',desc:'Ferramentas, roteiro, cuidados de direitos e fluxo para publicar.',href:'/guias/como-criar-voz-com-ia'},
   {tag:'Tutorial',v:'c',title:'Como criar agentes autônomos com n8n e CrewAI',desc:'Do conceito ao primeiro agente que executa tarefas reais.',href:'/guias/como-criar-agentes-autonomos'},
-  {tag:'Review',v:'',title:'Melhores apps de IA para vídeo por texto: preço, qualidade e limite',desc:'Comparativo para escolher sem desperdiçar assinatura.',href:'/guias/melhores-apps-ia-video-por-texto'},
+  {tag:'Análise',v:'',title:'Melhores ferramentas de IA para criar vídeos a partir de texto',desc:'Compare preço, qualidade e limites para escolher sem desperdiçar sua assinatura.',href:'/guias/melhores-apps-ia-video-por-texto'},
   {tag:'Guia',v:'a',title:'Como criar cortes virais de um vídeo longo com IA',desc:'Pipeline para transformar live, aula ou podcast em posts curtos.',href:'/guias/como-criar-cortes-virais-com-ia'},
 ];
 
@@ -58,8 +58,8 @@ const MANUAL_TRACKS = [
   },
   {
     tag:'Ferramentas',
-    title:'Benchmarks e Reviews de Ferramentas de IA',
-    desc:'Análises práticas para escolher ferramenta sem cair em promessa bonita. ROI em primeiro lugar.',
+    title:'Testes e avaliações de ferramentas de IA',
+    desc:'Análises práticas para escolher ferramentas com critério e priorizar resultados concretos.',
     href:'/ferramentas',
     icon:'⚙️',
   },
@@ -81,7 +81,7 @@ const RANKING = [
 
 const TOOLS = [
   {ico:'⚡',name:'n8n',desc:'Automação visual agent-ready. O queridinho dos operadores avançados.',stars:'★★★★★',aff:true,href:'/ferramentas'},
-  {ico:'🔗',name:'Make',desc:'Automação visual no-code. Melhor interface para fluxos multietapas.',stars:'★★★★★',aff:true,href:'/ferramentas'},
+  {ico:'🔗',name:'Make',desc:'Automação visual sem código, com uma interface intuitiva para fluxos com várias etapas.',stars:'★★★★★',aff:true,href:'/ferramentas'},
   {ico:'🤖',name:'Relevance AI',desc:'Crie e orquestre agentes de IA sem programar. Templates prontos.',stars:'★★★★☆',aff:true,href:'/comparativos/relevance-ai-vs-voiceflow/'},
   {ico:'💻',name:'Cursor',desc:'O editor de código com IA que está mudando o desenvolvimento.',stars:'★★★★★',aff:false,href:'/artigos/como-usar-o-cursor-ai/'},
 ];
@@ -120,7 +120,7 @@ function Hero(){
         <div className="hero-eyebrow">
           <span className="hero-eyebrow-mark">Tech Briefing</span>
           <div className="hero-eyebrow-rule"/>
-          <span className="hero-eyebrow-tag">Seu Blog de Inteligência Artificial e Tecnologia</span>
+          <span className="hero-eyebrow-tag">Inteligência artificial e tecnologia aplicadas</span>
         </div>
 
         <h1 className="hero-h1">
@@ -128,18 +128,18 @@ function Hero(){
         </h1>
 
         <p className="hero-sub">
-          Notícias filtradas, guias práticos, prompts gratuitos e comparativos
-          para transformar IA, agentes e automação em resultado real.
+          Notícias selecionadas, guias práticos, prompts gratuitos e comparativos
+          para transformar IA, agentes e automação em resultados concretos.
         </p>
 
         <div className="hero-actions">
           <a href="/guias" className="btn btn-fill">
-            Começar pelos guias
+            Explore os guias
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
               <path d="M3 7h8M7 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </a>
-          <a href="/prompts" className="arrow-link">Ver prompts gratuitos →</a>
+          <a href="/prompts" className="arrow-link">Acessar prompts gratuitos →</a>
         </div>
       </div>
 
@@ -148,7 +148,7 @@ function Hero(){
           {n:'Análises',em:'',l:'com leitura aplicável', href: '/arquivo'},
           {n:'Guias',em:'',l:'para executar melhor', href: '/guias'},
           {n:'Prompts',em:'',l:'gratuitos e copiáveis', href: '/prompts'},
-          {n:'Reviews',em:'',l:'com critério editorial', href: '/ferramentas'},
+          {n:'Análises',em:'',l:'com critério editorial', href: '/ferramentas'}
         ].map((s,i)=>(
           <a href={s.href} className="hero-stat" key={i} style={{ textDecoration: 'none', color: 'inherit', transition: 'transform 0.2s, background 0.2s', cursor: 'pointer' }} onMouseOver={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.background = 'rgba(0,0,0,0.02)' }} onMouseOut={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.background = 'transparent' }}>
             <div className="hero-stat-n">{s.n}{s.em && <em>{s.em}</em>}</div>
@@ -447,7 +447,7 @@ function ToolsSection({tweaks}){
 
         <div style={{marginBottom:32,marginTop:-20}}>
           <p style={{fontSize:13,color:'var(--text-3)',fontWeight:400}}>
-            Reviews 100% independentes. O ROI editorial e operacional começa na escolha da stack certa.
+            Avaliações independentes. Bons resultados começam pela escolha criteriosa das ferramentas.
           </p>
         </div>
 
@@ -470,7 +470,7 @@ function ToolsSection({tweaks}){
               <div className="tool-foot">
                 <span className="tool-stars">{t.stars}</span>
                 <span className="tool-try">
-                  Análise Completa
+                  Ler análise completa
                   <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
                     <path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
@@ -542,7 +542,7 @@ function NewsletterSection(){
                 </div>
 
                 <div>
-                  <label className="nl-label">E-mail Profissional</label>
+                  <label className="nl-label">E-mail profissional</label>
                   <input
                     className="nl-input"
                     type="email"

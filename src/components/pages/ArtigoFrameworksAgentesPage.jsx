@@ -103,7 +103,7 @@ function Breadcrumb(){
     <div className="breadcrumb">
       <div className="wrap">
         <div className="bc-inner">
-          <a href="/" className="bc-link">Home</a>
+          <a href="/" className="bc-link">Início</a>
           <span className="bc-sep">›</span>
           <a href="/agentes" className="bc-link">Agentes de IA</a>
           <span className="bc-sep">›</span>
@@ -167,7 +167,7 @@ function FwCards(){
         <div key={i} className={`fw-card ${f.featured?'featured':''}`}>
           <div className="fw-badge">
             <span className={`pill ${f.pill.v}`}>{f.pill.l}</span>
-            {f.featured && <span style={{fontFamily:'var(--mono)',fontSize:10,color:'var(--cyan)',letterSpacing:'.08em',textTransform:'uppercase'}}>★ Editor's pick</span>}
+            {f.featured && <span style={{fontFamily:'var(--mono)',fontSize:10,color:'var(--cyan)',letterSpacing:'.08em',textTransform:'uppercase'}}>★ Escolha editorial</span>}
           </div>
           <div>
             <div className="fw-card-label">{f.label}</div>
@@ -448,7 +448,7 @@ function Sidebar(){
         </div>
       </div>
       <div className="sidebar-nl">
-        <div className="sidebar-nl-label">Newsletter</div>
+        <div className="sidebar-nl-label">Newsletter semanal</div>
         <div className="sidebar-nl-title">Mais guias como este.</div>
         <div className="sidebar-nl-sub">Toda semana, sem hype.</div>
         {nlDone ? (
@@ -456,7 +456,7 @@ function Sidebar(){
         ):(
           <form onSubmit={e=>{e.preventDefault();if(email)setNlDone(true)}}>
             <input className="sidebar-nl-input" type="email" placeholder="seu@email.com" value={email} onChange={e=>setEmail(e.target.value)} required/>
-            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'11px'}}>Quero receber →</button>
+            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'11px'}}>Assinar a newsletter →</button>
           </form>
         )}
       </div>

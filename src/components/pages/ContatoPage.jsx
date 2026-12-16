@@ -32,11 +32,11 @@ function ContactForm(){
         <option value="parceria">Parceria e colaboração</option>
         <option value="anuncio">Anunciar no Tech Briefing</option>
         <option value="afiliado">Programa de afiliados</option>
-        <option value="imprensa">Imprensa e media</option>
+        <option value="imprensa">Imprensa e mídia</option>
         <option value="outro">Outro</option>
       </select>
       <label className="form-label">Mensagem</label>
-      <textarea className="form-input form-textarea" placeholder="Descreva sua mensagem..." value={form.msg} onChange={set('msg')} required/>
+      <textarea className="form-input form-textarea" placeholder="Conte como podemos ajudar" value={form.msg} onChange={set('msg')} required/>
       <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',padding:'14px',borderRadius:10,fontSize:15}}>Enviar mensagem →</button>
       <div className="form-note">Respondemos em até 3 dias úteis. Seus dados não são compartilhados.</div>
     </form>
@@ -48,7 +48,7 @@ function App(){
   return(
     <>
       <div className="bc"><div className="wrap"><div className="bc-inner">
-        <a href="/" className="bc-a">Home</a>
+        <a href="/" className="bc-a">Início</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">Contato</span>
       </div></div></div>
@@ -56,7 +56,7 @@ function App(){
         <div className="contact-layout">
           <div>
             <h1 className="contact-left-title">Fale com<br/><em>a gente.</em></h1>
-            <p className="contact-left-sub">Sugestões, parcerias, anúncios ou só um feedback honesto — estamos disponíveis. Respondemos toda mensagem em até 3 dias úteis.</p>
+            <p className="contact-left-sub">Tem uma sugestão, proposta de parceria, interesse em anunciar ou quer compartilhar uma opinião? Escreva para nós. Respondemos em até 3 dias úteis.</p>
             <div className="contact-options">
               {[
                 {ico:'✉️',title:'E-mail geral',desc:'contato@techbriefing.com.br'},

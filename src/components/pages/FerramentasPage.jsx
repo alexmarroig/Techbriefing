@@ -10,14 +10,14 @@ const CATEGORIES = [
       {
         ico:'⚡',
         name:'n8n',
-        desc:'Automação visual self-hosted. O mais poderoso para fluxos complexos — grátis se hospedar você mesmo.',
+        desc:'Automação visual com hospedagem própria. Ideal para fluxos complexos — sem custo de licença quando você hospeda por conta própria.',
         stars:'★★★★★',
         aff:true
       },
       {
         ico:'🔗',
         name:'Make',
-        desc:'Automação no-code intuitiva. Melhor custo-benefício para times pequenos e casos de uso variados.',
+        desc:'Automação sem código, com uma interface intuitiva. Ótimo custo-benefício para equipes pequenas e diferentes necessidades.',
         stars:'★★★★★',
         aff:true
       },
@@ -80,7 +80,7 @@ const CATEGORIES = [
       {
         ico:'🎨',
         name:'Framer',
-        desc:'Sites profissionais com design de ponta. O melhor para portefólios, landing pages e sites de produto.',
+        desc:'Crie sites profissionais com design refinado. Ideal para portfólios, páginas de divulgação e sites de produtos.',
         stars:'★★★★★',
         aff:true
       },
@@ -96,7 +96,7 @@ const CATEGORIES = [
   {
     id:'email',
     num:'05',
-    name:'Email & Newsletter',
+    name:'E-mail e newsletter',
     tools:[
       {
         ico:'🐝',
@@ -120,7 +120,7 @@ const CATEGORIES = [
     name:'SEO & Analytics',
     tools:[
       {ico:'📊',name:'Semrush',desc:'Suite completa de SEO, pesquisa de palavras-chave e inteligência competitiva. Padrão da indústria.',stars:'★★★★★',aff:true,href:'https://www.semrush.com/'},
-      {ico:'🔎',name:'Ahrefs',desc:'Análise de backlinks e research de conteúdo. Favorito de SEOs avançados para estratégia orgânica.',stars:'★★★★★',aff:true,href:'https://ahrefs.com/'},
+      {ico:'🔎',name:'Ahrefs',desc:'Análise de links externos e pesquisa de conteúdo. Preferida por profissionais de SEO em estratégias de crescimento orgânico.',stars:'★★★★★',aff:true,href:'https://ahrefs.com/'},
     ]
   },
   {
@@ -182,7 +182,7 @@ function ToolCard({t, upvotes, onUpvote}){
             {count}
           </button>
           <span className="tool-try">
-            Testar
+            Acessar ferramenta
             <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg>
           </span>
         </div>
@@ -199,7 +199,7 @@ function NlStrip(){
       <div>
         <div style={{fontFamily:'var(--mono)',fontSize:11,fontWeight:500,letterSpacing:'.1em',textTransform:'uppercase',color:'var(--amber)',marginBottom:10}}>Newsletter semanal</div>
         <div style={{fontFamily:'var(--serif)',fontSize:'clamp(22px,3vw,32px)',fontWeight:700,letterSpacing:'-.02em',lineHeight:1.1,marginBottom:8}}>Ferramentas novas<br/><em style={{fontStyle:'italic',color:'var(--amber)'}}>antes de todo mundo.</em></div>
-        <div style={{fontSize:14,color:'var(--text-2)'}}>Reviews, comparativos e dicas toda semana.</div>
+        <div style={{fontSize:14,color:'var(--text-2)'}}>Análises, comparativos e dicas práticas toda semana.</div>
       </div>
       {done?(
         <div style={{textAlign:'center',padding:'16px 32px',border:'1px solid var(--line-s)',borderRadius:12,background:'var(--bg-3)'}}>
@@ -210,21 +210,28 @@ function NlStrip(){
         <form style={{display:'flex',flexDirection:'column',gap:8}} onSubmit={e=>{e.preventDefault();if(email)setDone(true)}}>
           <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
             <input className="nl-strip-input" type="email" placeholder="seu@email.com" value={email} onChange={e=>setEmail(e.target.value)} required/>
-            <button type="submit" className="btn btn-fill">Quero receber →</button>
+            <button type="submit" className="btn btn-fill">Assinar a newsletter →</button>
           </div>
-          <div style={{fontFamily:'var(--mono)',fontSize:10.5,color:'var(--text-4)',letterSpacing:'.03em'}}>Recomendação editorial · LGPD · Cancele quando quiser</div>
+          <div style={{fontFamily:'var(--mono)',fontSize:10.5,color:'var(--text-4)',letterSpacing:'.03em'}}>Curadoria editorial · Em conformidade com a LGPD · Cancele quando quiser</div>
         </form>
       )}
     </div></div></div>
   );
 }
 
+const getCategoryLabel = (name) => ({
+  'IA & LLMs': 'IA e LLMs',
+  'Sites & No-code': 'Sites sem código',
+  'Email & Newsletter': 'E-mail e newsletter',
+  'SEO & Analytics': 'SEO e análise de dados',
+}[name] || name);
+
 const urlMap = {"n8n":"https://n8n.io/","Make":"https://www.make.com/","OpenAI":"https://openai.com/","Claude (Anthropic)":"https://claude.ai/","Perplexity":"https://www.perplexity.ai/","Notion":"https://www.notion.so/","Cursor":"https://cursor.sh/","Framer":"https://www.framer.com/","Webflow":"https://webflow.com/","Beehiiv":"https://www.beehiiv.com/","ConvertKit":"https://convertkit.com/","Semrush":"https://www.semrush.com/","Ahrefs":"https://ahrefs.com/","Descript":"https://www.descript.com/","CapCut":"https://www.capcut.com/","Canva":"https://www.canva.com/","Railway":"https://railway.app/","Vercel":"https://vercel.com/","Supabase":"https://supabase.com/","Replit":"https://replit.com/","Tally":"https://tally.so/","Typeform":"https://www.typeform.com/"};
 function App({ tools = [] }){
   if (tools.length) {
     const grouped = tools.reduce((acc, tool) => {
       const id = tool.categoryId || tool.category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
-      if (!acc[id]) acc[id] = { id, num: String(Object.keys(acc).length + 1).padStart(2, '0'), name: tool.category, tools: [] };
+      if (!acc[id]) acc[id] = { id, num: String(Object.keys(acc).length + 1).padStart(2, '0'), name: getCategoryLabel(tool.category), tools: [] };
       acc[id].tools.push({
         ico: tool.icon,
         name: tool.name,
@@ -277,7 +284,7 @@ function App({ tools = [] }){
   return(
     <>
       <div className="bc"><div className="wrap"><div className="bc-inner">
-        <a href="/" className="bc-a">Home</a>
+        <a href="/" className="bc-a">Início</a>
         <span className="bc-sep">›</span>
         <span className="bc-cur">Ferramentas Recomendadas</span>
       </div></div></div>
@@ -287,7 +294,7 @@ function App({ tools = [] }){
           <div>
             <div className="tools-hero-eyebrow"><div className="tools-hero-rule"/><span className="tools-hero-eyebrow-text">Ferramentas recomendadas</span></div>
             <h1 className="tools-hero-title">Ferramentas que<br/><em>valem seu tempo.</em></h1>
-            <p className="tools-hero-sub">Testadas e recomendadas pela equipe do Tech Briefing. Organizadas por categoria, com avaliações honestas e links diretos. Links de afiliado identificados — eles nos ajudam a manter o conteúdo gratuito.</p>
+            <p className="tools-hero-sub">Ferramentas avaliadas pela equipe do Tech Briefing, organizadas por categoria e acompanhadas de análises transparentes e links diretos. Identificamos os links de afiliado; quando você os utiliza, ajuda a manter nosso conteúdo gratuito, sem custo adicional.</p>
           </div>
           <div className="tools-hero-stats">
             {[{n:`${total}`,em:'',l:'Ferramentas testadas'},{n:String(CATEGORIES.length),em:'',l:'Categorias'},{n:String(affCount),em:'',l:'Links afiliados'}].map((s,i)=>(
