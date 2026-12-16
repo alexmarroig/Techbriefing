@@ -16,6 +16,7 @@ Idioma principal: pt-BR
 
 ## Artigos recentes importantes
 
+- [12 extensões do VS Code para instalar em 2026, sem transformar o editor em risco](https://www.techbriefing.com.br/artigos/extensoes-vs-code-2026-seguranca-produtividade/): Seleção enxuta para formatar, revisar, trabalhar com containers e achar falhas de segurança, com ID exato e checklist antes de instalar.
 - [Radar Tech Novembro 2026: Agentes operacionais, protocolo MCP e a virada do ROI em IA](https://www.techbriefing.com.br/artigos/radar-tech-novembro-2026-agentes-operacionais-mcp/): Os principais sinais técnicos e de negócios deste mês: por que as empresas estão trocando chatbots isolados por agentes conectados via MCP, workflows determinísticos e modelos menores especializados.
 - [Claude Code, Cursor e Windsurf: Como operar a nova geração de engenharia assistida por agentes](https://www.techbriefing.com.br/artigos/claude-code-cursor-windsurf-engenharia-assistida-agentes/): O desenvolvimento de software deixou de ser apenas autocomplete de linhas. Veja como estruturar regras de projeto, contexto e revisão para multiplicar a entrega técnica com agentes de código.
 - [AIO é o novo SEO: Otimizando conteúdo e dados para Agentes de IA](https://www.techbriefing.com.br/artigos/aio-novo-seo-otimizando-para-agentes/): Como preparar seu site, documentação e arquitetura de dados não apenas para ranquear no Google tradicional, mas para ser a fonte citada e recomendada por ChatGPT, Perplexity, Claude e agentes autônomos.
