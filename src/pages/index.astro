@@ -26,6 +26,6 @@ const fetchedEbooks = await client.fetch(`*[_type == "ebook"]`).catch(() => []);
 const ebooks = dedupeBySlug(fetchedEbooks);
 ---
 
-<BaseLayout title="Tech Briefing — Notícias, guias e prompts para aplicar IA de verdade" description="Notícias filtradas, guias práticos, prompts gratuitos, reviews e comparativos para aplicar IA no trabalho, no negócio e nos produtos digitais." active="Notícias" impactSiteVerification="ef23250f-43c7-4882-b520-044d5c8285f9">
+<BaseLayout title="Tech Briefing — IA, tecnologia e automação na prática" description="Notícias selecionadas, guias práticos, prompts gratuitos e análises para aplicar inteligência artificial no trabalho e nos negócios." active="Notícias" impactSiteVerification="ef23250f-43c7-4882-b520-044d5c8285f9">
   <IndexPage articles={articles} tools={tools} apps={apps} ebooks={ebooks} client:load />
 </BaseLayout>

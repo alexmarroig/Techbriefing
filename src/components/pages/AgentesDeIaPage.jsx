@@ -217,7 +217,7 @@ function Breadcrumb() {
     <div className="breadcrumb">
       <div className="wrap">
         <div className="breadcrumb-inner">
-          <a href="/" className="breadcrumb-home">Home</a>
+          <a href="/" className="breadcrumb-home">Início</a>
           <span className="breadcrumb-sep">›</span>
           <span className="breadcrumb-current">Agentes de IA</span>
         </div>
@@ -246,7 +246,7 @@ function CategoryHero() {
           </h1>
 
           <p className="cat-hero-desc">
-            Frameworks, arquiteturas, casos de uso e tutoriais práticos para quem quer construir agentes de IA que funcionam de verdade — em produção, não só em demo.
+            Frameworks, arquiteturas, casos de uso e tutoriais para criar agentes de IA úteis e confiáveis, prontos para sair dos testes e chegar à operação.
           </p>
 
           <div className="cat-hero-tags">
@@ -261,7 +261,7 @@ function CategoryHero() {
             {[
               {n:'Guias',em:'',l:'Manuais práticos'},
               {n:'Prompts',em:'',l:'Arquitetura e execução'},
-              {n:'Reviews',em:'',l:'Ferramentas avaliadas'},
+              {n:'Análises',em:'',l:'Ferramentas avaliadas'},
               {n:'2026',em:'',l:'Atualização editorial'},
             ].map((s,i)=>(
               <div className="cat-hero-stat-row" key={i}>
@@ -519,7 +519,7 @@ function ToolsSection() {
                 <span className="tool-stars">{t.stars}</span>
 
                 <span className="tool-try">
-                  Testar grátis
+                  Conhecer ferramenta
 
                   <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
                     <path
@@ -632,7 +632,7 @@ function NewsletterStrip() {
                   className="btn btn-fill"
                   style={{whiteSpace:'nowrap'}}
                 >
-                  Quero receber →
+                  Assinar a newsletter →
                 </button>
               </div>
 

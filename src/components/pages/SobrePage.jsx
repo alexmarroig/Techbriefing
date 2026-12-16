@@ -1,15 +1,15 @@
 import React from 'react';
 
 const VALUES = [
-  {n:'01',title:'Pragmatismo Operacional',desc:'Ignoramos o hype. Se a IA não resolve um gargalo, não reduz custo ou não gera ROI, ela não tem espaço em nossa pauta.'},
-  {n:'02',title:'Transparência Técnica',desc:'Nossas análises mostram onde a ferramenta quebra, não apenas onde ela brilha. Documentamos limitações reais.'},
-  {n:'03',title:'Independência Editorial',desc:'O TechBriefing não aceita pagamento por posições em rankings. Nossa curadoria é técnica, não comercial.'},
+  {n:'01',title:'Pragmatismo operacional',desc:'Deixamos o hype de lado. Se a IA não resolve um problema, reduz custos ou melhora resultados, ela não vira recomendação.'},
+  {n:'02',title:'Transparência técnica',desc:'Nossas análises mostram os pontos fortes e as limitações de cada ferramenta, com critérios claros e exemplos práticos.'},
+  {n:'03',title:'Independência editorial',desc:'Nossas recomendações seguem critérios editoriais e técnicos, não acordos comerciais.'},
 ];
 
 const PRINCIPLES = [
-  {title:'Nós testamos em produção',desc:'Diferente de portais de notícias, cada workflow ou ferramenta recomendada foi integrada em nossa própria operação antes de virar guia.'},
-  {title:'Foco em People-First',desc:'Acreditamos que a IA é um multiplicador humano. Nosso conteúdo é escrito por especialistas para profissionais, não por bots para o Google.'},
-  {title:'Atualização Ativa',desc:'O campo da IA muda semanalmente. Mantemos nossos guias e rankings atualizados com base nos últimos benchmarks.'},
+  {title:'Testamos na prática',desc:'Antes de recomendar uma ferramenta, avaliamos como ela funciona em situações reais de trabalho.'},
+  {title:'Tecnologia a serviço das pessoas',desc:'Acreditamos que a IA amplia as capacidades humanas. Nosso conteúdo é feito por especialistas para quem usa tecnologia no dia a dia.'},
+  {title:'Conteúdo sempre atualizado',desc:'A inteligência artificial muda rapidamente. Revisamos nossos guias e avaliações conforme as ferramentas evoluem.'},
 ];
 
 function NlCta(){
@@ -77,7 +77,7 @@ function App(){
       <div className="bc">
         <div className="wrap">
           <div className="bc-inner">
-            <a href="/" className="bc-a">Home</a>
+            <a href="/" className="bc-a">Início</a>
             <span className="bc-sep">›</span>
             <span className="bc-cur">Sobre</span>
           </div>
@@ -102,7 +102,7 @@ function App(){
               </h1>
 
               <p className="about-hero-sub">
-                O TechBriefing não é um portal de notícias. É um laboratório editorial focado em transformar a complexidade da Inteligência Artificial em vantagem competitiva e ROI operacional para empresas e profissionais.
+                O Tech Briefing vai além das notícias: traduzimos a inteligência artificial em orientações práticas para empresas e profissionais. Nosso foco é ajudar você a tomar decisões melhores, ganhar eficiência e aplicar IA com propósito.
               </p>
             </div>
 
@@ -113,14 +113,14 @@ function App(){
               </div>
 
               <div className="about-hero-card-desc">
-                Operamos o TechBriefing como um braço editorial da Tech Briefing, focando em documentar a transição global para fluxos de trabalho agentic e autônomos.
+                O Tech Briefing é uma iniciativa editorial da Nexora Systems dedicada a acompanhar e explicar a evolução da inteligência artificial e dos agentes autônomos.
               </div>
 
               <div className="about-hero-stat-grid">
                 {[
                   {n:'Guias',em:'',l:'Manuais práticos'},
                   {n:'Prompts',em:'',l:'Biblioteca gratuita'},
-                  {n:'Reviews',em:'',l:'Ferramentas avaliadas'},
+                  {n:'Análises',em:'',l:'Ferramentas avaliadas'},
                   {n:'Tech Briefing',em:'',l:'Assinatura editorial'},
                 ].map((s,i)=>(
                   <div className="about-stat" key={i}>
@@ -223,7 +223,7 @@ function App(){
               <div className="nexora-box-links">
                 {[
                   {name:'Guias Estratégicos',desc:'Páginas-pilar de conhecimento',href:'/guias'},
-                  {name:'Laboratório de IA',desc:'Reviews e benchmarks reais',href:'/ferramentas'},
+                  {name:'Laboratório de IA',desc:'Análises e testes práticos',href:'/ferramentas'},
                 ].map((l,i)=>(
                   <a href={l.href} className="nexora-link" key={i}>
                     <div>
@@ -291,7 +291,7 @@ function App(){
               <div style={{display:'flex',flexDirection:'column',gap:10,marginBottom:24}}>
                 {[
                   'Briefing semanal para decisores',
-                  'Reviews e native advertising identificados',
+                  'Avaliações e publicidade sempre identificadas',
                   'Sponsorships de longo prazo',
                   'Comparativos e guias patrocinados',
                 ].map((i,k)=>(

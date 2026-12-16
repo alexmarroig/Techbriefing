@@ -31,3 +31,4 @@ mcp-google-ads/node_modules/
 mcp-google-ads/credentials.json
 mcp-google-ads/.env
 
+.env*

@@ -70,7 +70,7 @@ function Sidebar(){
         {done?<div style={{textAlign:'center',padding:'12px 0',fontFamily:'var(--serif)',fontSize:20,color:'var(--amber)'}}>✓ Confirmado!</div>:(
           <form onSubmit={e=>{e.preventDefault();if(email)setDone(true)}}>
             <input className="sidebar-nl-input" type="email" placeholder="seu@email.com" value={email} onChange={e=>setEmail(e.target.value)} required/>
-            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'10px'}}>Quero receber →</button>
+            <button type="submit" className="btn btn-fill" style={{width:'100%',justifyContent:'center',fontSize:13,borderRadius:8,padding:'10px'}}>Assinar a newsletter →</button>
           </form>
         )}
       </div>
@@ -117,10 +117,10 @@ function Body(){
       <div className="verdict-cards">
         {[
           {name:'n8n',tagline:'Automação open source com controle total',winner:false,bars:[{l:'Facilidade',v:58,c:'var(--amber)'},{l:'Controle',v:96,c:'var(--cyan)'},{l:'Integr. IA',v:90,c:'var(--cyan)'},{l:'Custo',v:78,c:'var(--amber)'}],verdict:'Melhor para: equipes técnicas, self-hosting, fluxos complexos com IA.'},
-          {name:'Make',tagline:'Automação visual no-code para times ágeis',winner:true,bars:[{l:'Facilidade',v:90,c:'var(--cyan)'},{l:'Controle',v:68,c:'var(--amber)'},{l:'Integr. IA',v:72,c:'var(--amber)'},{l:'Custo',v:88,c:'var(--cyan)'}],verdict:'Melhor para: equipes não-técnicas, prototipagem rápida, integrações simples.'},
+          {name:'Make',tagline:'Automação visual sem código para equipes ágeis',winner:true,bars:[{l:'Facilidade',v:90,c:'var(--cyan)'},{l:'Controle',v:68,c:'var(--amber)'},{l:'Integr. IA',v:72,c:'var(--amber)'},{l:'Custo',v:88,c:'var(--cyan)'}],verdict:'Melhor para: equipes não-técnicas, prototipagem rápida, integrações simples.'},
         ].map((c,i)=>(
           <div key={i} className={`verdict-card ${c.winner?'winner':''}`}>
-            {c.winner&&<div className="verdict-card-badge"><div className="verdict-card-badge-dot"/>Editor's pick</div>}
+            {c.winner&&<div className="verdict-card-badge"><div className="verdict-card-badge-dot"/>Escolha editorial</div>}
             <div className="verdict-card-name">{c.name}</div>
             <div className="verdict-card-tagline">{c.tagline}</div>
             <div className="verdict-card-bars">
@@ -139,7 +139,7 @@ function Body(){
 
       <div id="n8n"/>
       <h2>n8n — automação open source</h2>
-      <p>n8n (pronunciado "nodemation") é uma plataforma de automação de fluxos de trabalho open source. O diferencial central é o <strong>self-hosting</strong>: você pode rodar na sua própria infraestrutura, sem pagar por operações, com controle total sobre os dados.</p>
+      <p>n8n (pronunciado “nodemation”) é uma plataforma de código aberto para automatizar fluxos de trabalho. O diferencial central é o <strong>self-hosting</strong>: você pode rodar na sua própria infraestrutura, sem pagar por operações, com controle total sobre os dados.</p>
       <h3>O que funciona bem</h3>
       <ul>
         <li>Self-hosting em Railway, Render ou VPS — custo fixo, sem limite de execuções</li>
@@ -160,7 +160,7 @@ function Body(){
 
       <div id="make"/>
       <h2>Make — automação visual acessível</h2>
-      <p>Make (antes Integromat) é a referência em automação no-code para equipes que priorizam velocidade e acessibilidade. Com mais de 1.500 conectores nativos e uma interface visual intuitiva, é possível criar fluxos complexos sem escrever uma linha de código.</p>
+      <p>Make (antes Integromat) é uma referência em automação sem código para equipes que priorizam agilidade e facilidade de uso. Com mais de 1.500 conectores nativos e uma interface visual intuitiva, é possível criar fluxos complexos sem escrever uma linha de código.</p>
       <h3>O que funciona bem</h3>
       <ul>
         <li>Onboarding em minutos — plano gratuito com 1.000 operações/mês</li>
@@ -255,7 +255,7 @@ function Body(){
           <div className="ebook-inline-desc">Aprenda a estruturar fluxos com n8n, Make e LLMs em processos reais de negócios. 126 páginas + frameworks práticos.</div>
           <div className="ebook-inline-actions">
             <span className="ebook-inline-price">R$ 37</span>
-            <a href="/ebooks" className="btn btn-fill" style={{fontSize:13,padding:'10px 20px'}}>Comprar na Amazon →</a>
+            <a href="/ebooks" className="btn btn-fill" style={{fontSize:13,padding:'10px 20px'}}>Comprar agora →</a>
             <a href="/ebooks" className="btn btn-stroke" style={{fontSize:13}}>Comprar direto</a>
           </div>
         </div>
@@ -282,7 +282,7 @@ function App(){
     <>
       <ProgressBar/>
       <div className="bc"><div className="wrap"><div className="bc-inner">
-        <a href="/" className="bc-a">Home</a>
+        <a href="/" className="bc-a">Início</a>
         <span className="bc-sep">›</span>
         <a href="/comparativos/n8n-vs-make/" className="bc-a">Comparativos</a>
         <span className="bc-sep">›</span>

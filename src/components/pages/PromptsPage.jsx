@@ -57,7 +57,7 @@ export default function PromptsPage() {
           <h1>Prompts para aplicar IA de verdade no trabalho e nos negócios.</h1>
           <p>
             Modelos prontos para diagnosticar processos, criar agentes, automatizar rotinas,
-            analisar dados, produzir conteúdo e transformar ferramenta em resultado.
+            analisar dados e produzir conteúdo — com foco em resultados práticos.
           </p>
           <div className="prompts-actions">
             <a className="btn btn-fill" href="#biblioteca">Explorar prompts</a>
