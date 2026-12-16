@@ -144,7 +144,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description} />
-  <meta name="theme-color" content="#030712" />
+  <meta name="theme-color" content="#020205" />
   <link rel="canonical" href={canonical} />
   
   <!-- Open Graph -->
@@ -166,7 +166,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
@@ -579,17 +579,15 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 <style>
   /* Encapsulated styling system for total layout visual excellence */
   :root {
-    --color-bg-dark: #030712;
-    --color-bg-panel: #0b0f19;
+    --color-bg-dark: #020205;
+    --color-bg-panel: rgba(255, 255, 255, 0.03);
     --color-border: rgba(255, 255, 255, 0.08);
-    --color-border-glow: rgba(14, 165, 233, 0.2);
-    
-    --color-text-bright: #f8fafc;
-    --color-text-muted: #94a3b8;
-    --color-text-dim: #64748b;
-    
-    --color-neon-cyan: #0ea5e9;
-    --color-neon-magenta: #d946ef;
+    --color-border-glow: rgba(79, 70, 229, 0.2);
+    --color-text-bright: #ffffff;
+    --color-text-muted: rgba(255, 255, 255, 0.72);
+    --color-text-dim: rgba(255, 255, 255, 0.48);
+    --color-neon-cyan: #4f46e5;
+    --color-neon-magenta: #db2777;
     --color-neon-gold: #f59e0b;
     --color-neon-green: #10b981;
     --color-neon-red: #ef4444;
@@ -598,7 +596,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   body.premium-body {
     background-color: var(--color-bg-dark) !important;
     color: var(--color-text-muted) !important;
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: 'Inter', sans-serif;
     margin: 0;
     padding: 0;
     overflow-x: hidden;
@@ -689,7 +687,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
     display: flex;
     align-items: center;
     gap: 8px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 13px;
   }
 
@@ -715,9 +713,9 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .bar-cta-btn {
-    background: linear-gradient(135deg, var(--color-neon-cyan) 0%, #0284c7 100%);
+    background: linear-gradient(135deg, var(--color-neon-cyan) 0%, #4338ca 100%);
     color: var(--color-text-bright);
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--sans);
     font-weight: 700;
     font-size: 12px;
     padding: 6px 14px;
@@ -765,7 +763,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .logo-brand {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-weight: 700;
     font-size: 20px;
     color: var(--color-text-bright);
@@ -795,7 +793,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .premium-badge-tag {
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -809,7 +807,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .premium-headline {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 48px;
     font-weight: 700;
     line-height: 1.15;
@@ -860,7 +858,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .price-val {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 44px;
     font-weight: 700;
     color: var(--color-text-bright);
@@ -869,7 +867,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .price-lbl {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 11px;
     font-weight: 700;
     color: var(--color-neon-gold);
@@ -984,7 +982,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .spec-item strong {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 18px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1029,7 +1027,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .section-kicker {
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 11px;
     font-weight: 700;
     color: var(--color-neon-cyan);
@@ -1039,7 +1037,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .section-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 36px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1083,7 +1081,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .card-num-indicator {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 12px;
     color: var(--color-text-dim);
     font-weight: 700;
@@ -1091,7 +1089,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .card-feature-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 20px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1162,14 +1160,14 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .num-glow-idx {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 14px;
     font-weight: 700;
     color: var(--color-neon-cyan);
   }
 
   .benefit-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 18px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1279,7 +1277,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   .window-dot.green { background-color: var(--color-neon-green); }
 
   .window-title {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     color: var(--color-text-dim);
     margin-left: 12px;
@@ -1317,7 +1315,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .node-tag {
     align-self: flex-start;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 9px;
     font-weight: 700;
     color: var(--color-text-dim);
@@ -1402,7 +1400,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .chapter-badge {
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     font-weight: 700;
     color: var(--color-neon-magenta);
@@ -1411,7 +1409,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .chapter-card-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 16px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1447,7 +1445,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .aud-column-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 20px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1528,7 +1526,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .bonus-tag {
     align-self: flex-start;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     font-weight: 700;
     color: var(--color-neon-gold);
@@ -1540,7 +1538,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .bonus-card-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 18px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1555,7 +1553,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .bonus-price-badge {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     font-weight: 700;
     color: var(--color-neon-green);
@@ -1582,7 +1580,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .guarantee-panel-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 22px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1657,7 +1655,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .pricing-badge-promo {
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     font-weight: 700;
     color: var(--color-neon-gold);
@@ -1670,7 +1668,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .final-offer-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 28px;
     color: var(--color-text-bright);
     font-weight: 700;
@@ -1721,7 +1719,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .price-actual {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 40px;
     font-weight: 700;
     color: var(--color-text-bright);
@@ -1729,7 +1727,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
 
   .price-tag-badge {
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 10px;
     font-weight: 700;
     color: var(--color-neon-cyan);
@@ -1783,7 +1781,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
     justify-content: space-between;
     align-items: center;
     cursor: pointer;
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--sans);
     outline: none;
   }
 
@@ -1794,7 +1792,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .faq-icon-indicator {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--mono);
     font-size: 18px;
     color: var(--color-text-dim);
     transition: transform 0.2s ease;
@@ -1848,7 +1846,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
     display: flex;
     align-items: center;
     gap: 10px;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 18px;
     color: var(--color-text-bright);
     margin-bottom: 12px;
@@ -1945,7 +1943,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   }
 
   .sticky-price-meta strong {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--sans);
     font-size: 20px;
     color: var(--color-text-bright);
     font-weight: 700;
