@@ -162,31 +162,31 @@ const RANKING = [
 
 const TOOLS = [
   {
-    ico:'🤖',
+    ico:'R',
     name:'Relevance AI',
     desc:'A plataforma mais acessível para criar e orquestrar agentes sem código. Interface visual, templates prontos e integrações nativas.',
-    stars:'★★★★★',
+    stars:'Avaliação editorial',
     aff:true
   },
   {
-    ico:'🔗',
+    ico:'n',
     name:'n8n + AI',
     desc:'Combine automação visual com LLMs. Ideal para agentes que precisam integrar APIs, bancos de dados e sistemas externos.',
-    stars:'★★★★★',
+    stars:'Avaliação editorial',
     aff:true
   },
   {
-    ico:'⚙️',
+    ico:'L',
     name:'LangSmith',
     desc:'Monitoramento e debug de aplicações com LLM. Essencial para qualquer agente em produção que você precisar debugar.',
-    stars:'★★★★☆',
+    stars:'Avaliação editorial',
     aff:false
   },
   {
-    ico:'🧠',
+    ico:'L',
     name:'LlamaIndex',
     desc:'Framework para RAG e agentes com acesso a dados. Melhor opção quando seu agente precisa de contexto de documentos.',
-    stars:'★★★★☆',
+    stars:'Avaliação editorial',
     aff:true
   },
 ];

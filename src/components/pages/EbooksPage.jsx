@@ -120,11 +120,11 @@ function TrustStrip(){
       <div className="wrap">
         <div className="trust-strip-inner">
           {[
-            {ico:'📄',label:'PDF + EPUB inclusos',sub:'Leia em qualquer dispositivo'},
+            {ico:'',label:'PDF + EPUB inclusos',sub:'Leia em qualquer dispositivo'},
             {ico:'⚡',label:'Acesso imediato',sub:'Enviado por e-mail logo após a compra'},
-            {ico:'🔒',label:'Pagamento seguro',sub:'Stripe — criptografia SSL'},
-            {ico:'🔄',label:'Atualizado em 2026',sub:'Conteúdo revisado e atual'},
-            {ico:'🌐',label:'Tech Briefing',sub:'Produto desenvolvido no Brasil'},
+            {ico:'',label:'Pagamento seguro',sub:'Stripe — criptografia SSL'},
+            {ico:'',label:'Atualizado em 2026',sub:'Conteúdo revisado e atual'},
+            {ico:'',label:'Tech Briefing',sub:'Produto desenvolvido no Brasil'},
           ].map((t,i)=>(
             <div className="trust-block" key={i}>
               <div className="trust-icon">{t.ico}</div>

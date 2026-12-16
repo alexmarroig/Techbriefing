@@ -47,28 +47,28 @@ const MANUAL_TRACKS = [
     title:'Biblioteca gratuita de prompts para aplicar IA',
     desc:'Modelos para diagnosticar processos, criar agentes, analisar dados e transformar ideia em execução.',
     href:'/prompts',
-    icon:'📋',
+    icon:'M9 4h6M9 2h6v4H9zM5 4h14v18H5zM9 12h6M9 16h6',
   },
   {
     tag:'Manuais',
     title:'Voz, avatar, vídeo e apps criados com IA',
     desc:'Guias práticos para produzir conteúdo, criar ativos digitais e publicar sem depender de tentativa solta.',
     href:'/guias',
-    icon:'📖',
+    icon:'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h13',
   },
   {
     tag:'Ferramentas',
     title:'Testes e avaliações de ferramentas de IA',
     desc:'Análises práticas para escolher ferramentas com critério e priorizar resultados concretos.',
     href:'/ferramentas',
-    icon:'⚙️',
+    icon:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1',
   },
   {
     tag:'Estratégia',
     title:'Guias de Adoção de IA para Negócios',
     desc:'Frameworks de decisão para líderes que precisam aplicar IA com segurança e retorno.',
     href:'/guias',
-    icon:'🎯',
+    icon:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z',
   },
 ];
 
@@ -80,10 +80,10 @@ const RANKING = [
 ];
 
 const TOOLS = [
-  {ico:'⚡',name:'n8n',desc:'Automação visual agent-ready. O queridinho dos operadores avançados.',stars:'★★★★★',aff:true,href:'/ferramentas'},
-  {ico:'🔗',name:'Make',desc:'Automação visual sem código, com uma interface intuitiva para fluxos com várias etapas.',stars:'★★★★★',aff:true,href:'/ferramentas'},
-  {ico:'🤖',name:'Relevance AI',desc:'Crie e orquestre agentes de IA sem programar. Templates prontos.',stars:'★★★★☆',aff:true,href:'/comparativos/relevance-ai-vs-voiceflow/'},
-  {ico:'💻',name:'Cursor',desc:'O editor de código com IA que está mudando o desenvolvimento.',stars:'★★★★★',aff:false,href:'/artigos/como-usar-o-cursor-ai/'},
+  {ico:'n8n',name:'n8n',desc:'Automação visual agent-ready. O queridinho dos operadores avançados.',stars:'Avaliação editorial',aff:true,href:'/ferramentas'},
+  {ico:'Make',name:'Make',desc:'Automação visual sem código, com uma interface intuitiva para fluxos com várias etapas.',stars:'Avaliação editorial',aff:true,href:'/ferramentas'},
+  {ico:'Relevance AI',name:'Relevance AI',desc:'Crie e orquestre agentes de IA sem programar. Templates prontos.',stars:'Avaliação editorial',aff:true,href:'/comparativos/relevance-ai-vs-voiceflow/'},
+  {ico:'Cursor',name:'Cursor',desc:'O editor de código com IA que está mudando o desenvolvimento.',stars:'Avaliação editorial',aff:false,href:'/artigos/como-usar-o-cursor-ai/'},
 ];
 
 const FALLBACK_ARTICLE_IMAGE = '/images/article-strategy-business.png';
@@ -120,16 +120,16 @@ function Hero(){
         <div className="hero-eyebrow">
           <span className="hero-eyebrow-mark">Tech Briefing</span>
           <div className="hero-eyebrow-rule"/>
-          <span className="hero-eyebrow-tag">Inteligência artificial e tecnologia aplicadas</span>
+          <span className="hero-eyebrow-tag">Últimas notícias de tecnologia e IA</span>
         </div>
 
         <h1 className="hero-h1">
-          IA que funciona.<br/>Aplicada com <em>método.</em>
+          Você bem informado.<br/>Tecnologia aplicada com <em>método.</em>
         </h1>
 
         <p className="hero-sub">
-          Notícias selecionadas, guias práticos, prompts gratuitos e comparativos
-          para transformar IA, agentes e automação em resultados concretos.
+          As últimas notícias de tecnologia e inteligência artificial, filtradas e explicadas
+          para você entender o que mudou, por que importa e como aplicar no seu trabalho.
         </p>
 
         <div className="hero-actions">
@@ -145,10 +145,10 @@ function Hero(){
 
       <div className="hero-bar wrap">
         {[
-          {n:'Análises',em:'',l:'com leitura aplicável', href: '/arquivo'},
+          {n:'Notícias',em:'',l:'o que mudou hoje', href: '/arquivo'},
           {n:'Guias',em:'',l:'para executar melhor', href: '/guias'},
           {n:'Prompts',em:'',l:'gratuitos e copiáveis', href: '/prompts'},
-          {n:'Análises',em:'',l:'com critério editorial', href: '/ferramentas'}
+          {n:'Ferramentas',em:'',l:'testadas com critério', href: '/ferramentas'}
         ].map((s,i)=>(
           <a href={s.href} className="hero-stat" key={i} style={{ textDecoration: 'none', color: 'inherit', transition: 'transform 0.2s, background 0.2s', cursor: 'pointer' }} onMouseOver={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.background = 'rgba(0,0,0,0.02)' }} onMouseOut={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.background = 'transparent' }}>
             <div className="hero-stat-n">{s.n}{s.em && <em>{s.em}</em>}</div>
@@ -166,8 +166,7 @@ function FeatureSection(){
       <div className="wrap">
         <SH num="01" label="Destaque Editorial" more="Ver tudo" moreHref="/arquivo"/>
         <div className="feature-layout">
-          <div className="feature-ord" aria-hidden="true">01</div>
-
+          
           <div>
             <a className="feature-img-wrap feature-img-link" href={FEATURED.href} aria-label={FEATURED.title}>
               <img
@@ -228,9 +227,9 @@ function TrustSection(){
         <div className="trust-inner">
           <span className="trust-label">Nosso filtro editorial:</span>
           <div className="trust-stats">
-            <div className="trust-stat"><span className="trust-num">①</span> O que mudou</div>
-            <div className="trust-stat"><span className="trust-num">②</span> Por que importa</div>
-            <div className="trust-stat"><span className="trust-num">③</span> Como aplicar</div>
+            <div className="trust-stat"><span className="trust-num">1</span> O que mudou</div>
+            <div className="trust-stat"><span className="trust-num">2</span> Por que importa</div>
+            <div className="trust-stat"><span className="trust-num">3</span> Como aplicar</div>
           </div>
         </div>
       </div>
@@ -398,7 +397,7 @@ function GuidesSection(){
             ))}
 
             <div className="rank-foot">
-              <a href="/comparativos/n8n-vs-make/" className="arrow-link" style={{fontSize:11}}>
+              <a href="/comparativos/n8n-vs-make/" className="arrow-link" style={{fontSize:15}}>
                 Metodologia de Benchmark →
               </a>
             </div>
@@ -426,7 +425,7 @@ function ManualsSection(){
         <div className="manuals-home-grid">
           {MANUAL_TRACKS.map((item, index)=>(
             <a className="manual-track-card" href={item.href} key={item.title}>
-              <div className="manual-track-icon">{item.icon}</div>
+              <div className="manual-track-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={item.icon}/></svg></div>
               <span className="manual-track-tag">{item.tag}</span>
               <strong>{item.title}</strong>
               <p>{item.desc}</p>
@@ -446,7 +445,7 @@ function ToolsSection({tweaks}){
         <SH num="06" label="Laboratório de Ferramentas" more="Ver todas" moreHref="/ferramentas"/>
 
         <div style={{marginBottom:32,marginTop:-20}}>
-          <p style={{fontSize:13,color:'var(--text-3)',fontWeight:400}}>
+          <p style={{fontSize:16,color:'var(--tb-ink-2)',fontWeight:400}}>
             Avaliações independentes. Bons resultados começam pela escolha criteriosa das ferramentas.
           </p>
         </div>
@@ -456,7 +455,7 @@ function ToolsSection({tweaks}){
             <a className="tool-card" key={i} href={t.href || '/ferramentas'}>
               <div className="tool-head">
                 <div style={{display:'flex',gap:14,alignItems:'center'}}>
-                  <div className="tool-ico">{t.ico}</div>
+                  <div className="tool-ico" aria-hidden="true">{(t.name||t.ico||'T').slice(0,1)}</div>
                   <div className="tool-name">{t.name}</div>
                 </div>
 
@@ -608,10 +607,10 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
 
   if (tools.length) {
     TOOLS.splice(0, TOOLS.length, ...tools.slice(0, 4).map((t)=>({
-      ico: t.icon,
+      ico: t.name,
       name: t.name,
       desc: t.description,
-      stars: '★'.repeat(Math.round(t.rating || 5)) + '☆'.repeat(Math.max(0, 5 - Math.round(t.rating || 5))),
+      stars: t.rating ? `Nota ${Number(t.rating).toFixed(1).replace('.', ',')} de 5` : 'Avaliação editorial',
       aff: t.affiliate,
       href: t.url || '/ferramentas',
     })));

@@ -190,7 +190,7 @@ function App({ articles = [] }){
             <p className="arch-sub">Guias, tutoriais, comparativos e análises sobre IA, automação e tecnologia aplicada.</p>
           </div>
           <div className="search-box">
-            <span className="search-icon">🔍</span>
+            <span className="search-icon"></span>
             <input className="search-input" type="text" placeholder="Busque por título ou assunto" value={query} onChange={e=>setQuery(e.target.value)}/>
           </div>
         </div></div>

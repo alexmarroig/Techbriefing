@@ -361,9 +361,9 @@ function ArticleBody(){
       <h2>Ferramentas citadas neste artigo</h2>
       <p>Essas são as ferramentas que usamos nos testes e que recomendamos para cada cenário:</p>
       {[
-        {ico:'🤖',name:'Relevance AI',desc:'Para criar agentes sem código. Abstraí o LangGraph por baixo com uma interface visual excelente.',stars:'★★★★★',aff:true},
-        {ico:'⚙️',name:'LangSmith',desc:'Observabilidade para LangGraph e LangChain. Essencial para debug em produção.',stars:'★★★★☆',aff:false},
-        {ico:'🔗',name:'n8n',desc:'Para orquestrar agentes CrewAI com integrações no-code. Melhor combo para equipes técnicas.',stars:'★★★★★',aff:true},
+        {ico:'',name:'Relevance AI',desc:'Para criar agentes sem código. Abstraí o LangGraph por baixo com uma interface visual excelente.',stars:'Avaliação editorial',aff:true},
+        {ico:'⚙️',name:'LangSmith',desc:'Observabilidade para LangGraph e LangChain. Essencial para debug em produção.',stars:'Avaliação editorial',aff:false},
+        {ico:'',name:'n8n',desc:'Para orquestrar agentes CrewAI com integrações no-code. Melhor combo para equipes técnicas.',stars:'Avaliação editorial',aff:true},
       ].map((t,i)=>(
         <div className="tool-inline" key={i}>
           <div className="tool-inline-ico">{t.ico}</div>
@@ -463,7 +463,7 @@ function Sidebar(){
       <div className="sidebar-share">
         <div className="sidebar-share-label">Compartilhar</div>
         <div className="share-row">
-          {[['𝕏','Twitter'],['in','LinkedIn'],['🔗','Copiar link']].map(([ic,l])=>(
+          {[['𝕏','Twitter'],['in','LinkedIn'],['','Copiar link']].map(([ic,l])=>(
             <div key={l} className="share-item"><span className="share-item-icon">{ic}</span>{l}</div>
           ))}
         </div>
