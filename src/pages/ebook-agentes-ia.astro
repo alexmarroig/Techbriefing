@@ -1,5 +1,6 @@
 ﻿---
 import '../styles/global.css';
+import Analytics from '@vercel/analytics/astro';
 import GoogleTag from '../components/GoogleTag.astro';
 import Telemetry from '../components/Telemetry.astro';
 import { EBOOK_OFFER } from '../data/ebookOffer.js';
@@ -193,6 +194,7 @@ const ebookSchemas = [
   <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
+  <Analytics />
   <GoogleTag />
   <Telemetry />
   <script type="application/ld+json" set:html={JSON.stringify(ebookSchemas)} />

@@ -1,5 +1,6 @@
 ﻿---
 import '../styles/global.css';
+import Analytics from '@vercel/analytics/astro';
 import GoogleTag from '../components/GoogleTag.astro';
 import Telemetry from '../components/Telemetry.astro';
 import { EBOOK_OFFER } from '../data/ebookOffer.js';
@@ -169,6 +170,7 @@ const absoluteImage = new URL('/images/ebook-agentes-ia-premium-cover.png', Astr
   
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
+  <Analytics />
   <GoogleTag />
   <Telemetry />
 </head>
