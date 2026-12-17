@@ -225,8 +225,8 @@ function Body(){
       <h2>Links e recursos</h2>
       <div className="art-body" style={{marginBottom:0}}>
         {[
-          {ico:'⚡',name:'n8n',desc:'Plataforma open source. Versão cloud ou self-hosted. Melhor para automações técnicas e fluxos com IA.',stars:'★★★★★',aff:true},
-          {ico:'🔗',name:'Make',desc:'Melhor interface visual do mercado. Plano gratuito generoso. Ideal para começar rápido.',stars:'★★★★★',aff:true},
+          {ico:'⚡',name:'n8n',desc:'Plataforma open source. Versão cloud ou self-hosted. Melhor para automações técnicas e fluxos com IA.',stars:'Avaliação editorial',aff:true},
+          {ico:'',name:'Make',desc:'Melhor interface visual do mercado. Plano gratuito generoso. Ideal para começar rápido.',stars:'Avaliação editorial',aff:true},
         ].map((t,i)=>(
           <div className="tool-cta" key={i}>
             <div className="tool-cta-ico">{t.ico}</div>

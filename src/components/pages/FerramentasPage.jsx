@@ -8,17 +8,17 @@ const CATEGORIES = [
     name:'Automação',
     tools:[
       {
-        ico:'⚡',
+        ico:'n',
         name:'n8n',
         desc:'Automação visual com hospedagem própria. Ideal para fluxos complexos — sem custo de licença quando você hospeda por conta própria.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:true
       },
       {
-        ico:'🔗',
+        ico:'M',
         name:'Make',
         desc:'Automação sem código, com uma interface intuitiva. Ótimo custo-benefício para equipes pequenas e diferentes necessidades.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:true
       },
     ]
@@ -29,24 +29,24 @@ const CATEGORIES = [
     name:'IA & LLMs',
     tools:[
       {
-        ico:'🤖',
+        ico:'O',
         name:'OpenAI',
         desc:'GPT-4o e API central do ecossistema IA. Essencial para qualquer projeto com modelos de linguagem.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:false
       },
       {
-        ico:'🧠',
+        ico:'C',
         name:'Claude (Anthropic)',
         desc:'Melhor modelo para raciocínio, escrita e código. Ideal para contextos longos e análise crítica.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:false
       },
       {
-        ico:'🔍',
+        ico:'P',
         name:'Perplexity',
         desc:'Pesquisa com IA em tempo real. Substitui o Google para buscas profissionais com fontes rastreáveis.',
-        stars:'★★★★☆',
+        stars:'Avaliação editorial',
         aff:true
       },
     ]
@@ -57,17 +57,17 @@ const CATEGORIES = [
     name:'Produtividade',
     tools:[
       {
-        ico:'📝',
+        ico:'N',
         name:'Notion',
         desc:'Hub de trabalho, docs e projetos. Com IA nativa integrada, é o sistema operacional do trabalho moderno.',
-        stars:'★★★★☆',
+        stars:'Avaliação editorial',
         aff:true
       },
       {
-        ico:'💻',
+        ico:'C',
         name:'Cursor',
         desc:'O editor de código mais avançado com IA. Essencial para desenvolvedores e quem quer aprender a programar com IA.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:true
       },
     ]
@@ -78,17 +78,17 @@ const CATEGORIES = [
     name:'Sites & No-code',
     tools:[
       {
-        ico:'🎨',
+        ico:'F',
         name:'Framer',
         desc:'Crie sites profissionais com design refinado. Ideal para portfólios, páginas de divulgação e sites de produtos.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:true
       },
       {
-        ico:'🌐',
+        ico:'W',
         name:'Webflow',
         desc:'CMS visual e desenvolvimento front-end sem código. Mais robusto que Framer para sites de conteúdo.',
-        stars:'★★★★☆',
+        stars:'Avaliação editorial',
         aff:true
       },
     ]
@@ -99,17 +99,17 @@ const CATEGORIES = [
     name:'E-mail e newsletter',
     tools:[
       {
-        ico:'🐝',
+        ico:'B',
         name:'Beehiiv',
         desc:'A plataforma de newsletter favorita dos criadores modernos. Monetização, analytics e crescimento integrados.',
-        stars:'★★★★★',
+        stars:'Avaliação editorial',
         aff:true
       },
       {
-        ico:'✉️',
+        ico:'C',
         name:'ConvertKit',
         desc:'Email marketing focado em criadores. Automações, landing pages e segmentação avançada.',
-        stars:'★★★★☆',
+        stars:'Avaliação editorial',
         aff:true
       },
     ]
@@ -119,8 +119,8 @@ const CATEGORIES = [
     num:'06',
     name:'SEO & Analytics',
     tools:[
-      {ico:'📊',name:'Semrush',desc:'Suite completa de SEO, pesquisa de palavras-chave e inteligência competitiva. Padrão da indústria.',stars:'★★★★★',aff:true,href:'https://www.semrush.com/'},
-      {ico:'🔎',name:'Ahrefs',desc:'Análise de links externos e pesquisa de conteúdo. Preferida por profissionais de SEO em estratégias de crescimento orgânico.',stars:'★★★★★',aff:true,href:'https://ahrefs.com/'},
+      {ico:'',name:'Semrush',desc:'Suite completa de SEO, pesquisa de palavras-chave e inteligência competitiva. Padrão da indústria.',stars:'Avaliação editorial',aff:true,href:'https://www.semrush.com/'},
+      {ico:'',name:'Ahrefs',desc:'Análise de links externos e pesquisa de conteúdo. Preferida por profissionais de SEO em estratégias de crescimento orgânico.',stars:'Avaliação editorial',aff:true,href:'https://ahrefs.com/'},
     ]
   },
   {
@@ -128,9 +128,9 @@ const CATEGORIES = [
     num:'07',
     name:'Criação de Conteúdo',
     tools:[
-      {ico:'🎙️',name:'Descript',desc:'Edição de áudio e vídeo baseada em texto. Transcreve automaticamente e edita como se fosse um doc.',stars:'★★★★★',aff:true,href:'https://www.descript.com/'},
-      {ico:'🎬',name:'CapCut',desc:'Edição de vídeo com IA para mobile e desktop. Legendas automáticas, templates e efeitos em segundos.',stars:'★★★★☆',aff:false,href:'https://www.capcut.com/'},
-      {ico:'🎭',name:'Canva',desc:'Design acessível para tudo. Com IA generativa, gera imagens, apresentações e posts em minutos.',stars:'★★★★☆',aff:true,href:'https://www.canva.com/'},
+      {ico:'️',name:'Descript',desc:'Edição de áudio e vídeo baseada em texto. Transcreve automaticamente e edita como se fosse um doc.',stars:'Avaliação editorial',aff:true,href:'https://www.descript.com/'},
+      {ico:'',name:'CapCut',desc:'Edição de vídeo com IA para mobile e desktop. Legendas automáticas, templates e efeitos em segundos.',stars:'Avaliação editorial',aff:false,href:'https://www.capcut.com/'},
+      {ico:'',name:'Canva',desc:'Design acessível para tudo. Com IA generativa, gera imagens, apresentações e posts em minutos.',stars:'Avaliação editorial',aff:true,href:'https://www.canva.com/'},
     ]
   },
   {
@@ -138,10 +138,10 @@ const CATEGORIES = [
     num:'08',
     name:'Desenvolvimento',
     tools:[
-      {ico:'🚂',name:'Railway',desc:'Deploy de apps e APIs em segundos. O Heroku moderno — sem fricção, com escala automática.',stars:'★★★★★',aff:true,href:'https://railway.app/'},
-      {ico:'▲',name:'Vercel',desc:'Plataforma de deploy para front-end e full-stack. Padrão para apps Next.js e projetos Jamstack.',stars:'★★★★★',aff:false,href:'https://vercel.com/'},
-      {ico:'⚡',name:'Supabase',desc:'Backend open source com banco de dados, auth e storage. Alternativa ao Firebase com mais controle.',stars:'★★★★★',aff:true,href:'https://supabase.com/'},
-      {ico:'💡',name:'Replit',desc:'IDE na nuvem para prototipagem rápida. Ideal para testar ideias e projetos com IA sem setup.',stars:'★★★★☆',aff:true,href:'https://replit.com/'},
+      {ico:'',name:'Railway',desc:'Deploy de apps e APIs em segundos. O Heroku moderno — sem fricção, com escala automática.',stars:'Avaliação editorial',aff:true,href:'https://railway.app/'},
+      {ico:'▲',name:'Vercel',desc:'Plataforma de deploy para front-end e full-stack. Padrão para apps Next.js e projetos Jamstack.',stars:'Avaliação editorial',aff:false,href:'https://vercel.com/'},
+      {ico:'⚡',name:'Supabase',desc:'Backend open source com banco de dados, auth e storage. Alternativa ao Firebase com mais controle.',stars:'Avaliação editorial',aff:true,href:'https://supabase.com/'},
+      {ico:'',name:'Replit',desc:'IDE na nuvem para prototipagem rápida. Ideal para testar ideias e projetos com IA sem setup.',stars:'Avaliação editorial',aff:true,href:'https://replit.com/'},
     ]
   },
   {
@@ -149,8 +149,8 @@ const CATEGORIES = [
     num:'09',
     name:'Formulários',
     tools:[
-      {ico:'📋',name:'Tally',desc:'Formulários bonitos e gratuitos. Interface limpa, integrações nativas e plano free generoso.',stars:'★★★★★',aff:true,href:'https://tally.so/'},
-      {ico:'📐',name:'Typeform',desc:'Formulários conversacionais com alta taxa de resposta. Ideal para pesquisas e onboarding.',stars:'★★★★☆',aff:true,href:'https://www.typeform.com/'},
+      {ico:'',name:'Tally',desc:'Formulários bonitos e gratuitos. Interface limpa, integrações nativas e plano free generoso.',stars:'Avaliação editorial',aff:true,href:'https://tally.so/'},
+      {ico:'',name:'Typeform',desc:'Formulários conversacionais com alta taxa de resposta. Ideal para pesquisas e onboarding.',stars:'Avaliação editorial',aff:true,href:'https://www.typeform.com/'},
     ]
   },
 ];

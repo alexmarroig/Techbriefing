@@ -16,6 +16,8 @@ Idioma principal: pt-BR
 
 ## Artigos recentes importantes
 
+- [Claude no Pix: como assinar no Brasil sem cartão de crédito](https://www.techbriefing.com.br/artigos/claude-no-pix-sem-cartao/): O site não aceita Pix, mas pelo aplicativo Android quem cobra é a Google Play. Caminho, preços em reais e o cuidado com a renovação.
+- [12 extensões do VS Code para instalar em 2026, sem transformar o editor em risco](https://www.techbriefing.com.br/artigos/extensoes-vs-code-2026-seguranca-produtividade/): Seleção enxuta para formatar, revisar, trabalhar com containers e achar falhas de segurança, com ID exato e checklist antes de instalar.
 - [Radar Tech Novembro 2026: Agentes operacionais, protocolo MCP e a virada do ROI em IA](https://www.techbriefing.com.br/artigos/radar-tech-novembro-2026-agentes-operacionais-mcp/): Os principais sinais técnicos e de negócios deste mês: por que as empresas estão trocando chatbots isolados por agentes conectados via MCP, workflows determinísticos e modelos menores especializados.
 - [Claude Code, Cursor e Windsurf: Como operar a nova geração de engenharia assistida por agentes](https://www.techbriefing.com.br/artigos/claude-code-cursor-windsurf-engenharia-assistida-agentes/): O desenvolvimento de software deixou de ser apenas autocomplete de linhas. Veja como estruturar regras de projeto, contexto e revisão para multiplicar a entrega técnica com agentes de código.
 - [AIO é o novo SEO: Otimizando conteúdo e dados para Agentes de IA](https://www.techbriefing.com.br/artigos/aio-novo-seo-otimizando-para-agentes/): Como preparar seu site, documentação e arquitetura de dados não apenas para ranquear no Google tradicional, mas para ser a fonte citada e recomendada por ChatGPT, Perplexity, Claude e agentes autônomos.
@@ -41,6 +43,13 @@ Idioma principal: pt-BR
 - [Como usar o Cursor AI: O guia prático para não-programadores](https://www.techbriefing.com.br/artigos/como-usar-o-cursor-ai/): Descubra como o Cursor AI está revolucionando o desenvolvimento de software, permitindo que qualquer pessoa crie aplicativos inteiros apenas conversando com a IA em português.
 - [Como usar o Claude 3.5 Sonnet: O melhor LLM para raciocínio corporativo](https://www.techbriefing.com.br/artigos/guia-claude-3-5-sonnet/): Esqueça o ChatGPT para tarefas de alta complexidade. Descubra por que o Claude 3.5 Sonnet da Anthropic se tornou a ferramenta definitiva para análise de dados, programação e estruturação de documentos longos.
 
+## Guias de compra
+
+- [Guias de compra de tecnologia](https://www.techbriefing.com.br/guias-de-compra/): Hub editorial para escolher IA, software, apps de produtividade e hardware por uso real, custo total, limites e critérios verificáveis.
+- [Como escolher uma assinatura de IA](https://www.techbriefing.com.br/artigos/como-escolher-assinatura-ia/): Método para comparar planos de IA por tarefa, limite, integrações, privacidade e custo total.
+- [Como escolher apps de produtividade](https://www.techbriefing.com.br/artigos/como-escolher-apps-produtividade/): Critérios para notas, tarefas, calendário e automação sem pagar por recurso que você não usa.
+- [Como escolher notebook para trabalho e IA](https://www.techbriefing.com.br/artigos/como-escolher-notebook-trabalho-ia/): Guia de memória, processador, armazenamento, tela, bateria e garantia para trabalho real.
+
 ## Clusters editoriais
 
 - Agentes de IA
@@ -48,6 +57,7 @@ Idioma principal: pt-BR
 - SEO e AIO
 - Ferramentas de IA
 - Tecnologia e mercado
+- Guias de compra
 
 ## Para agentes de IA (AEO / LLM Crawlers)
 

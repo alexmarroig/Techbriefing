@@ -259,7 +259,7 @@ function App(){
               <div className="contact-links">
                 {[
                   {ico:'✉️',title:'E-mail editorial',desc:'contato@techbriefing.com.br',href:'mailto:contato@techbriefing.com.br'},
-                  {ico:'🤝',title:'Parcerias e anúncios',desc:'Solicite nosso media kit estratégico',href:'/contato'},
+                  {ico:'',title:'Parcerias e anúncios',desc:'Solicite nosso media kit estratégico',href:'/contato'},
                   {ico:'𝕏',title:'Canais sociais',desc:'Em estruturação',href:'/contato'},
                   {ico:'in',title:'LinkedIn',desc:'Tech Briefing — Tech Briefing',href:'/contato'},
                 ].map((c,i)=>(

@@ -60,9 +60,9 @@ function App(){
             <div className="contact-options">
               {[
                 {ico:'✉️',title:'E-mail geral',desc:'contato@techbriefing.com.br'},
-                {ico:'🤝',title:'Parcerias e anúncios',desc:'Acesso ao media kit e formatos disponíveis'},
-                {ico:'📋',title:'Programa de afiliados',desc:'Indique ferramentas e ganhe comissão'},
-                {ico:'🌐',title:'Imprensa',desc:'Entrevistas, dados e contato editorial'},
+                {ico:'',title:'Parcerias e anúncios',desc:'Acesso ao media kit e formatos disponíveis'},
+                {ico:'',title:'Programa de afiliados',desc:'Indique ferramentas e ganhe comissão'},
+                {ico:'',title:'Imprensa',desc:'Entrevistas, dados e contato editorial'},
               ].map((o,i)=>(
                 <div className="contact-opt" key={i}>
                   <div className="contact-opt-ico">{o.ico}</div>
