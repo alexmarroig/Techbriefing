@@ -438,6 +438,19 @@ function ManualsSection(){
   );
 }
 
+function BuyingGuidesSection(){
+  const items=[
+    ['IA e software','Qual assinatura de IA vale o seu dinheiro?','Compare limite, modelo, integrações e custo total antes de assinar.','/artigos/como-escolher-assinatura-ia/'],
+    ['Produtividade','Apps para organizar trabalho sem virar refém','Critérios para escolher notas, tarefas e automação que você realmente usa.','/artigos/como-escolher-apps-produtividade/'],
+    ['Hardware','Notebook para trabalho e IA: o que olhar','Memória, processador, tela e garantia explicados sem ficha técnica vazia.','/artigos/como-escolher-notebook-trabalho-ia/'],
+  ];
+  return (<section className="buying-guides"><div className="wrap">
+    <SH num="06" label="Guias de Compra" more="Ver todos os guias" moreHref="/guias-de-compra"/>
+    <div className="buying-head"><h2>Antes de pagar, <em>compare com critério.</em></h2><p>Guias duradouros para escolher software, IA, apps e hardware pelo uso real, custo total e limite escondido. Sem ranking inventado e sem preço velho disfarçado de atual.</p></div>
+    <div className="buying-grid">{items.map(([tag,title,desc,href])=>(<a className="buying-card" href={href} key={href}><span>{tag}</span><strong>{title}</strong><p>{desc}</p><b>Ler guia →</b></a>))}</div>
+    <style>{`.buying-guides{padding:72px 0;background:#eef4ff}.buying-head{max-width:760px;margin:28px 0}.buying-head h2{font-size:clamp(30px,4vw,48px);line-height:1.08;margin:0 0 14px;color:#0f172a}.buying-head p{font-size:17px;line-height:1.7;color:#334155}.buying-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.buying-card{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid #dbeafe;border-radius:20px;padding:26px;text-decoration:none;box-shadow:0 12px 32px rgba(37,99,235,.08)}.buying-card span{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2563eb}.buying-card strong{font-size:22px;line-height:1.25;color:#0f172a}.buying-card p{margin:0;line-height:1.65;color:#475569}.buying-card b{margin-top:auto;color:#1d4ed8}@media(max-width:900px){.buying-grid{grid-template-columns:1fr}}`}</style>
+  </div></section>);
+}
 function ToolsSection({tweaks}){
   return (
     <section className="tools">
@@ -630,6 +643,7 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
       <CategoriesSection/>
       <ManualsSection/>
       <GuidesSection/>
+      <BuyingGuidesSection/>
       <ToolsSection tweaks={tweaks}/>
       <NewsletterSection/>
     </>
