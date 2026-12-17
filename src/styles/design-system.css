@@ -200,3 +200,27 @@ main{display:block;width:100%}
  .latest-small-grid{grid-template-columns:minmax(0,1fr)!important}
  .sh-label{white-space:normal!important}
 }
+
+/* === Correção visual guias/home 16/12 (conferência com olho) === */
+.buy{overflow-x:clip!important}
+.buy .hero{width:min(1240px,calc(100% - 40px))!important;max-width:1240px!important;margin:24px auto 0!important;padding:clamp(2.5rem,5vw,4rem) clamp(1.5rem,4vw,3rem)!important;box-sizing:border-box!important;overflow:visible!important}
+.buy .hero>*{max-width:100%!important;box-sizing:border-box}
+.buy .method{background:#0f2a5c!important;color:#fff!important}
+.buy .method h2,.buy .method li strong{color:#fff!important}
+.buy .method li span{color:#dbeafe!important}
+.buy .method .eyebrow{color:#93c5fd!important}
+.latest-top-row,.latest-small-grid,.feature-grid,.tools-grid,.guides-grid,.buying-grid,.rank-grid,.manual-grid{gap:1.5rem!important}
+.latest-lead-card,.latest-secondary-card,.latest-small-card,.tool-card,.guide-row,.rank-card,.manual-track-card,.buying-card{padding:1.5rem!important;box-sizing:border-box!important}
+.latest-lead-card>*:last-child,.latest-secondary-card>*:last-child,.latest-small-card>*:last-child{margin-bottom:0!important}
+.mega-menu{background:#fff!important;color:#0f172a!important;border:1px solid #dbe3f0!important;box-shadow:0 24px 50px -24px rgba(15,23,42,.35)!important;max-height:min(70vh,560px);overflow:auto;z-index:80}
+.mega-menu a,.mega-menu p,.mega-menu span{color:#334155!important}
+.mega-menu .mega-title{color:#1d4ed8!important}
+[class*="popup"],[class*="Popup"]{background:#fff!important;color:#0f172a!important;border:1px solid #dbe3f0!important;box-shadow:0 24px 50px -24px rgba(15,23,42,.4)!important;max-width:min(400px,calc(100vw - 2rem))!important;box-sizing:border-box}
+[class*="popup"] p,[class*="Popup"] p{color:#334155!important}
+.footer{padding-bottom:6rem!important}
+@media(max-width:640px){
+ .buy .hero{width:calc(100% - 24px)!important;padding:2rem 1.25rem!important}
+ .buy .actions a{width:100%;justify-content:center}
+ .latest-top-row,.latest-small-grid,.feature-grid,.tools-grid,.guides-grid,.buying-grid{gap:1rem!important}
+ .mega-menu{position:static!important;max-height:none;box-shadow:none!important}
+}

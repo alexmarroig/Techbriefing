@@ -197,7 +197,7 @@ function FeatureSection(){
                 <span className="feature-meta-sep">—</span>
                 <span>{FEATURED.date}</span>
                 <span className="feature-meta-sep">—</span>
-                <span>{FEATURED.readTime} de leitura</span>
+                <span>{String(FEATURED.readTime).replace(/ de leitura$/,'')} de leitura</span>
               </div>
 
               <a href={FEATURED.href} className="arrow-link">Ler artigo completo →</a>
@@ -273,7 +273,7 @@ function RecentArticlesSection({ articles = [] }) {
               </div>
               <h2 className="latest-lead-title">{lead.title}</h2>
               <p className="latest-lead-desc">{lead.description}</p>
-              <span className="latest-readtime">{lead.readTime} de leitura</span>
+              <span className="latest-readtime">{String(lead.readTime).replace(/ de leitura$/,'')} de leitura</span>
             </div>
           </a>
 
