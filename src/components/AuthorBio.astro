@@ -1,97 +1,34 @@
 ---
 const { author: rawAuthor } = Astro.props;
 const author = rawAuthor || 'Equipe Tech Briefing';
-
+const isTeam = author.toLowerCase().includes('equipe') || author.toLowerCase().includes('tech briefing');
 let avatarSrc = null;
-if (author.toLowerCase().includes('thiago')) {
-  avatarSrc = '/images/avatars/thiago.png';
-} else if (author.toLowerCase().includes('alex')) {
-  avatarSrc = '/images/avatars/alex.png';
-} else if (author.toLowerCase().includes('lucas')) {
-  avatarSrc = '/images/avatars/lucas.png';
-}
+if (author.toLowerCase().includes('thiago')) avatarSrc = '/images/avatars/thiago.png';
+else if (author.toLowerCase().includes('alex')) avatarSrc = '/images/avatars/alex.png';
+else if (author.toLowerCase().includes('lucas')) avatarSrc = '/images/avatars/lucas.png';
+const initials = isTeam ? 'TB' : author.split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part.charAt(0)).join('').toUpperCase();
 ---
-
 <div class="author-bio">
-  <div class="author-bio-avatar">
-    {avatarSrc ? <img src={avatarSrc} alt={`Foto de ${author}`} width="90" height="90" style="width:100%;height:100%;object-fit:cover;border-radius:11px;"/> : (author.startsWith('Lucas') ? 'LF' : author.charAt(0))}
+  <div class="author-bio-avatar" aria-hidden="true">
+    {avatarSrc ? <img src={avatarSrc} alt="" width="72" height="72" /> : <span>{initials}</span>}
   </div>
   <div class="author-bio-content">
-    <div class="author-bio-label">Especialista em Operações de IA</div>
+    <div class="author-bio-label">{isTeam ? 'Redação' : 'Autor'}</div>
     <div class="author-bio-name">{author}</div>
-    <p class="author-bio-text">
-      {author.startsWith('Lucas')
-        ? `${author} é estrategista de operações e editor do TechBriefing. Com foco em ROI operacional, documenta como integrar agentes, automações e LLMs em fluxos de trabalho reais para escalar a produtividade profissional.`
-        : "Especialista técnico focado em aplicação prática de IA, colaborando com o TechBriefing para entregar análises baseadas em testes reais e implementações de mercado."}
-    </p>
-    <div class="author-bio-links">
-      <a href="/metodologia">Como avaliamos o conteúdo →</a>
-    </div>
+    <p class="author-bio-text">{isTeam
+      ? 'A redação do Tech Briefing filtra as notícias de tecnologia e IA, explica o que mudou e mostra como aplicar no trabalho, com fontes e critério editorial.'
+      : `${author} escreve para o Tech Briefing sobre tecnologia aplicada, com foco em uso real, custo total e limites de cada ferramenta.`}</p>
+    <div class="author-bio-links"><a href="/metodologia-editorial/">Como avaliamos o conteúdo →</a></div>
   </div>
 </div>
-
 <style>
-  .author-bio {
-    display: flex;
-    gap: 32px;
-    padding: 56px 40px;
-    margin-top: 80px;
-    background: var(--bg-2);
-    border-radius: 20px;
-    border: 1px solid var(--line-s);
-    align-items: center;
-  }
-  .author-bio-avatar {
-    flex-shrink: 0;
-    width: 90px;
-    height: 90px;
-    background: var(--bg-1);
-    border: 1px solid var(--line-s);
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--serif);
-    font-size: 28px;
-    color: var(--amber);
-  }
-  .author-bio-label {
-    font-family: var(--mono);
-    font-size: 10px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--amber);
-    margin-bottom: 8px;
-  }
-  .author-bio-name {
-    font-family: var(--serif);
-    font-size: 24px;
-    font-weight: 700;
-    color: var(--text-1);
-    margin-bottom: 12px;
-    letter-spacing: -0.01em;
-  }
-  .author-bio-text {
-    font-size: 15px;
-    line-height: 1.7;
-    color: var(--text-2);
-    margin-bottom: 16px;
-    max-width: 520px;
-  }
-  .author-bio-links a {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--text-3);
-    text-decoration: underline;
-    text-underline-offset: 4px;
-    transition: color 0.2s ease;
-  }
-  .author-bio-links a:hover {
-    color: var(--amber);
-  }
-  @media(max-width: 640px) {
-    .author-bio { flex-direction: column; text-align: center; padding: 32px 20px; }
-    .author-bio-text { margin-left: auto; margin-right: auto; }
-  }
+  .author-bio{display:flex;gap:24px;padding:28px;margin-top:56px;background:#fff;border-radius:20px;border:1px solid #dbe3f0;align-items:center}
+  .author-bio-avatar{flex-shrink:0;width:72px;height:72px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#2563eb,#4338ca);color:#fff;font-family:'Space Grotesk','Inter',sans-serif;font-size:24px;font-weight:700}
+  .author-bio-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .author-bio-label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#1d4ed8;margin-bottom:6px}
+  .author-bio-name{font-family:'Space Grotesk','Inter',sans-serif;font-size:24px;font-weight:700;color:#0f172a;margin-bottom:8px;letter-spacing:-.01em}
+  .author-bio-text{font-size:16px;line-height:1.7;color:#334155;margin:0 0 12px;max-width:560px}
+  .author-bio-links a{font-size:15px;font-weight:700;color:#1d4ed8;text-decoration:underline;text-underline-offset:4px}
+  .author-bio-links a:hover{color:#4338ca}
+  @media(max-width:640px){.author-bio{flex-direction:column;text-align:center;padding:28px 22px}.author-bio-text{margin-inline:auto}}
 </style>

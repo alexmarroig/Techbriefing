@@ -98,7 +98,6 @@ function formatArticleDate(date, opts = { day: '2-digit', month: 'short' }) {
 function SH({num, label, more, moreHref}){
   return (
     <div className="sh">
-      <span className="sh-num">{num}</span>
       <div className="sh-rule"/>
       <span className="sh-label">{label}</span>
       {more && (
@@ -298,7 +297,7 @@ function RecentArticlesSection({ articles = [] }) {
                     <span className="latest-meta-date">{formatArticleDate(article.date)}</span>
                   </div>
                   <h3 className="latest-secondary-title">{article.title}</h3>
-                  <span className="latest-readtime">{article.readTime}</span>
+                  <span className="latest-readtime">{String(article.readTime).replace(/ de leitura$/,'')} de leitura</span>
                 </div>
               </a>
             ))}
@@ -327,7 +326,7 @@ function RecentArticlesSection({ articles = [] }) {
                     </span>
                   </div>
                   <h3 className="latest-small-title">{article.title}</h3>
-                  <span className="latest-readtime">{article.readTime}</span>
+                  <span className="latest-readtime">{String(article.readTime).replace(/ de leitura$/,'')} de leitura</span>
                 </div>
               </a>
             ))}

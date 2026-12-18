@@ -172,7 +172,7 @@ if (faqJsonLd) schemas.push(faqJsonLd);
         <div class="seo-meta">
           <span class="author-link">{author}</span>
           <span>{formattedDate}</span>
-          <span>{readTime} de leitura</span>
+          <span>{String(readTime).replace(/ de leitura$/, '')} de leitura</span>
         </div>
       </header>
 
@@ -185,6 +185,18 @@ if (faqJsonLd) schemas.push(faqJsonLd);
       <div class="seo-layout">
         <div class="seo-content">
           {LocalContent ? <LocalContent /> : (body ? <PortableTextRenderer value={body} /> : null)}
+          {faq && faq.length > 0 && (
+            <section class="article-faq" aria-label="Perguntas frequentes">
+              <h2>Perguntas frequentes</h2>
+              {faq.map((item: any) => (
+                <details>
+                  <summary>{item.question}</summary>
+                  <p>{item.answer}</p>
+                </details>
+              ))}
+            </section>
+          )}
+
           {isSourceBasedTeamNews ? (
             <p>Notícia preparada pela Equipe Tech Briefing com base nas fontes indicadas no texto.</p>
           ) : <AuthorBio author={author} />}
