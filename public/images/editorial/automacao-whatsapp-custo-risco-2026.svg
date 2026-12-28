@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Custo e risco de bloqueio na automação de WhatsApp">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#123a6d"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect x="140" y="100" width="560" height="340" rx="36" fill="#ffffff" opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.5"/>
+<polygon points="300,440 300,540 430,440" fill="#ffffff" opacity="0.08"/>
+<circle cx="290" cy="270" r="26" fill="#7dd3fc"/><circle cx="420" cy="270" r="26" fill="#7dd3fc"/><circle cx="550" cy="270" r="26" fill="#f5c451"/>
+<polygon points="880,150 1010,380 750,380" fill="#f5c451"/>
+<text x="880" y="345" text-anchor="middle" font-family="Arial" font-size="120" font-weight="700" fill="#0b1f3a">!</text>
+<polyline points="760,490 850,440 930,465 1030,400" fill="none" stroke="#7dd3fc" stroke-width="10" stroke-linecap="round"/>
+<text x="140" y="590" font-family="Arial" font-size="34" fill="#eaf4ff">Custo por conversa e risco de perder o número</text>
+</svg>
