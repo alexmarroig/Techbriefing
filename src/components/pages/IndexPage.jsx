@@ -73,10 +73,10 @@ const MANUAL_TRACKS = [
 ];
 
 const RANKING = [
-  {n:'01',name:'Claude 3.5 Sonnet',sub:'Raciocínio avançado e código',score:'9.8',gold:true,href:'/artigos/guia-claude-3-5-sonnet/'},
-  {n:'02',name:'GPT-4o',sub:'Multimodal, versátil',score:'9.5',gold:false,href:'/comparativos/chatgpt-vs-claude/'},
-  {n:'03',name:'Gemini 1.5 Pro',sub:'Contexto longo (2M tokens)',score:'9.3',gold:false,href:'/comparativos/chatgpt-vs-gemini/'},
-  {n:'04',name:'DeepSeek-V3',sub:'Custo-benefício imbatível',score:'9.0',gold:false,href:'/artigos/comparativo-frameworks-agentes-ia-2026/'},
+  {n:'01',name:'Custo por uso real',sub:'Mensalidade dividida pelo que você aproveitou',score:'Critério',gold:true,href:'/artigos/quanto-custa-agente-ia-pequena-empresa/'},
+  {n:'02',name:'Tempo até o primeiro resultado',sub:'Implantação, teste e ajuste entram na conta',score:'Critério',gold:false,href:'/artigos/como-precificar-automacao-ia-freelancer/'},
+  {n:'03',name:'Limite e risco',sub:'Onde a ferramenta falha e quem revisa',score:'Critério',gold:false,href:'/artigos/como-escolher-assinatura-ia-custo-por-uso/'},
+  {n:'04',name:'Saída sem aprisionamento',sub:'Exportar dados e cancelar sem perder o trabalho',score:'Critério',gold:false,href:'/arquivo'},
 ];
 
 const TOOLS = [
@@ -119,16 +119,15 @@ function Hero(){
         <div className="hero-eyebrow">
           <span className="hero-eyebrow-mark">Tech Briefing</span>
           <div className="hero-eyebrow-rule"/>
-          <span className="hero-eyebrow-tag">Últimas notícias de tecnologia e IA</span>
+          <span className="hero-eyebrow-tag">Inteligência artificial aplicada a negócios, sem hype</span>
         </div>
 
         <h1 className="hero-h1">
-          Você bem informado.<br/>Tecnologia aplicada com <em>método.</em>
+          Inteligência artificial aplicada<br/>com <em>conta aberta.</em>
         </h1>
 
         <p className="hero-sub">
-          As últimas notícias de tecnologia e inteligência artificial, filtradas e explicadas
-          para você entender o que mudou, por que importa e como aplicar no seu trabalho.
+          Quanto custa, quanto rende e onde quebra. Guias de IA, automação e ferramentas com custo por uso, limites reais e próximo passo para o seu trabalho.
         </p>
 
         <div className="hero-actions">
@@ -337,6 +336,32 @@ function RecentArticlesSection({ articles = [] }) {
   );
 }
 
+function EditorialRhythmSection(){
+  const days=[
+    {day:'Segunda',kind:'Conta aberta',title:'Quanto custa agente de IA para pequena empresa',desc:'Mensalidade, implantação, conversa resolvida e o custo que a página de preços esconde.',href:'/artigos/quanto-custa-agente-ia-pequena-empresa/'},
+    {day:'Quarta',kind:'Guia prático',title:'Como precificar automação com IA como freelancer',desc:'Projeto, mensalidade e manutenção separados, com margem para o imprevisto real.',href:'/artigos/como-precificar-automacao-ia-freelancer/'},
+    {day:'Sexta',kind:'Decisão',title:'Como escolher assinatura de IA pelo custo por uso',desc:'Treze meses de fatura, uso semanal e o corte certo antes da renovação anual.',href:'/artigos/como-escolher-assinatura-ia-custo-por-uso/'},
+  ];
+  return (
+    <section className="editorial-rhythm" aria-label="Ritmo editorial do Tech Briefing">
+      <div className="wrap">
+        <SH label="Ritmo editorial: três leituras por semana" more="Arquivo completo" moreHref="/arquivo"/>
+        <p className="rhythm-intro">Segunda a conta, quarta a execução, sexta a decisão. Cada texto nasce de uma pergunta específica de busca e termina com o que fazer, o que evitar e quanto custa errar.</p>
+        <div className="rhythm-grid">
+          {days.map((d)=>(
+            <a className="rhythm-card" href={d.href} key={d.day}>
+              <span className="rhythm-day">{d.day} · {d.kind}</span>
+              <strong>{d.title}</strong>
+              <span>{d.desc}</span>
+              <span className="rhythm-link">Ler agora →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CategoriesSection(){
   return (
     <section className="categories">
@@ -380,7 +405,7 @@ function GuidesSection(){
 
           <div className="rank-card">
             <div className="rank-head">
-              <span className="rank-head-title">Ranking LLMs — 2026</span>
+              <span className="rank-head-title">Como avaliamos antes de recomendar</span>
               <span className="pill c">Top Agentes</span>
             </div>
 
@@ -639,6 +664,7 @@ function App({ articles = [], tools = [], apps = [], ebooks = [] }){
       <FeatureSection/>
       <TrustSection/>
       <RecentArticlesSection articles={latestArticles}/>
+      <EditorialRhythmSection/>
       <CategoriesSection/>
       <ManualsSection/>
       <GuidesSection/>
