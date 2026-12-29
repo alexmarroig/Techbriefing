@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Pacote mensal de design sem virar funcionário barato">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset="1" stop-color="#123a6e"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect x="150" y="80" width="560" height="340" rx="32" fill="#ffffff" opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.5"/>
+<g font-family="Arial" font-size="36" fill="#eaf4ff"><text x="230" y="165">Capacidade reservada</text><text x="230" y="245">Teto escrito</text><text x="230" y="325">Custo por peça</text></g>
+<g stroke="#f5c451" stroke-width="9" fill="none" stroke-linecap="round"><polyline points="175,150 195,170 225,130"/><polyline points="175,230 195,250 225,210"/><polyline points="175,310 195,330 225,290"/></g>
+<circle cx="900" cy="250" r="110" fill="none" stroke="#f5c451" stroke-width="20"/>
+<text x="900" y="278" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#eaf4ff">R$</text>
+<text x="140" y="500" font-family="Arial" font-size="40" font-weight="700" fill="#eaf4ff">Pacote mensal de design</text>
+<text x="140" y="552" font-family="Arial" font-size="28" fill="#bcd7f5">Recorrência com teto, preço e limite escritos</text>
+</svg>
